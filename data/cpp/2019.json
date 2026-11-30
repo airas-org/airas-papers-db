@@ -138,6 +138,18 @@
     "paper_url": "https://doi.org/10.1145/3293880.3294106"
   },
   {
+    "id": "10.1145/3293880.3294089",
+    "title": "A formal proof of Hensel's lemma over the p-adic integers",
+    "authors": [
+      "Robert Y. Lewis"
+    ],
+    "abstract": "The field of p-adic numbers ℚp and the ring of p-adic integers ℤp are essential constructions of modern number theory. Hensel’s lemma, described by Gouvêa as the “most important algebraic property of the p-adic numbers,” shows the existence of roots of polynomials over ℤp provided an initial seed point. The theorem can be proved for the p-adics with significantly weaker hypotheses than for general rings. We construct ℚp and ℤp in the Lean proof assistant, with various associated algebraic properties, and formally prove a strong form of Hensel’s lemma. The proof lies at the intersection of algebraic and analytic reasoning and demonstrates how the Lean mathematical library handles such a heterogeneous topic.",
+    "topic": "",
+    "conference": "cpp",
+    "year": 2019,
+    "paper_url": "https://doi.org/10.1145/3293880.3294089"
+  },
+  {
     "id": "10.1145/3293880.3294100",
     "title": "A verified prover based on ordered resolution",
     "authors": [
@@ -150,6 +162,19 @@
     "conference": "cpp",
     "year": 2019,
     "paper_url": "https://doi.org/10.1145/3293880.3294100"
+  },
+  {
+    "id": "10.1145/3293880.3294105",
+    "title": "A verified protocol buffer compiler",
+    "authors": [
+      "Qianchuan Ye",
+      "Benjamin Delaware"
+    ],
+    "abstract": "The code responsible for serializing and deserializing untrusted external data is a vital component of any software that communicates with the outside world, as any bugs in these components can compromise the entire system. This is particularly true for verified systems which rely on trusted code to process external data, as any defects in the parsing code can invalidate any formal proofs about the system. One way to reduce the trusted code base of these systems is to use interface generators like Protocol Buffer and ASN.1 to generate serializers and deserializers from data descriptors. Of course, these generators are not immune to bugs. In this work, we formally verify a compiler for a realistic subset of the popular Protocol Buffer serialization format using the Coq proof assistant, proving once and for all the correctness of every generated serializer and deserializer. One of the challenges we had to overcome was the extreme flexibility of the Protocol Buffer format: the same source data can be encoded in an infinite number of ways, and the deserializer must faithfully recover the original source value from each. We have validated our verified system using the official conformance tests.",
+    "topic": "",
+    "conference": "cpp",
+    "year": 2019,
+    "paper_url": "https://doi.org/10.1145/3293880.3294105"
   },
   {
     "id": "10.1145/3293880.3294094",
@@ -166,19 +191,6 @@
     "paper_url": "https://doi.org/10.1145/3293880.3294094"
   },
   {
-    "id": "10.1145/3293880.3294105",
-    "title": "A verified protocol buffer compiler",
-    "authors": [
-      "Qianchuan Ye",
-      "Benjamin Delaware"
-    ],
-    "abstract": "The code responsible for serializing and deserializing untrusted external data is a vital component of any software that communicates with the outside world, as any bugs in these components can compromise the entire system. This is particularly true for verified systems which rely on trusted code to process external data, as any defects in the parsing code can invalidate any formal proofs about the system. One way to reduce the trusted code base of these systems is to use interface generators like Protocol Buffer and ASN.1 to generate serializers and deserializers from data descriptors. Of course, these generators are not immune to bugs. In this work, we formally verify a compiler for a realistic subset of the popular Protocol Buffer serialization format using the Coq proof assistant, proving once and for all the correctness of every generated serializer and deserializer. One of the challenges we had to overcome was the extreme flexibility of the Protocol Buffer format: the same source data can be encoded in an infinite number of ways, and the deserializer must faithfully recover the original source value from each. We have validated our verified system using the official conformance tests.",
-    "topic": "",
-    "conference": "cpp",
-    "year": 2019,
-    "paper_url": "https://doi.org/10.1145/3293880.3294105"
-  },
-  {
     "id": "10.1145/3293880.3294103",
     "title": "Formal verification of a program obfuscation based on mixed Boolean-arithmetic expressions",
     "authors": [
@@ -192,16 +204,19 @@
     "paper_url": "https://doi.org/10.1145/3293880.3294103"
   },
   {
-    "id": "10.1145/3293880.3294089",
-    "title": "A formal proof of Hensel's lemma over the p-adic integers",
+    "id": "10.1145/3293880.3294097",
+    "title": "Call-by-push-value in Coq: operational, equational, and denotational theory",
     "authors": [
-      "Robert Y. Lewis"
+      "Yannick Forster",
+      "Steven Schäfer",
+      "Simon Spies",
+      "Kathrin Stark"
     ],
-    "abstract": "The field of p-adic numbers ℚp and the ring of p-adic integers ℤp are essential constructions of modern number theory. Hensel’s lemma, described by Gouvêa as the “most important algebraic property of the p-adic numbers,” shows the existence of roots of polynomials over ℤp provided an initial seed point. The theorem can be proved for the p-adics with significantly weaker hypotheses than for general rings. We construct ℚp and ℤp in the Lean proof assistant, with various associated algebraic properties, and formally prove a strong form of Hensel’s lemma. The proof lies at the intersection of algebraic and analytic reasoning and demonstrates how the Lean mathematical library handles such a heterogeneous topic.",
+    "abstract": "Call-by-push-value (CBPV) is an idealised calculus for functional and imperative programming, introduced as a subsuming paradigm for both call-by-value (CBV) and call-by-name (CBN). We formalise weak and strong operational semantics for (effect-free) CBPV, define its equational theory, and verify adequacy for the standard set/algebra denotational semantics. Furthermore, we prove normalisation of the standard reduction, confluence of strong reduction, strong normalisation using Kripke logical relations, and soundness of the equational theory using logical equivalence. We adapt and verify the known translations from CBV and CBN into CBPV for strong reduction. This yields, for instance, proofs of strong normalisation and confluence for the full λ-calculus with sums and products. Thanks to the automation provided by Coq and the Autosubst 2 framework, there is little formalisation overhead compared to detailed paper proofs.",
     "topic": "",
     "conference": "cpp",
     "year": 2019,
-    "paper_url": "https://doi.org/10.1145/3293880.3294089"
+    "paper_url": "https://doi.org/10.1145/3293880.3294097"
   },
   {
     "id": "10.1145/3293880.3294091",
@@ -228,21 +243,6 @@
     "conference": "cpp",
     "year": 2019,
     "paper_url": "https://doi.org/10.1145/3293880.3294087"
-  },
-  {
-    "id": "10.1145/3293880.3294097",
-    "title": "Call-by-push-value in Coq: operational, equational, and denotational theory",
-    "authors": [
-      "Yannick Forster",
-      "Steven Schäfer",
-      "Simon Spies",
-      "Kathrin Stark"
-    ],
-    "abstract": "Call-by-push-value (CBPV) is an idealised calculus for functional and imperative programming, introduced as a subsuming paradigm for both call-by-value (CBV) and call-by-name (CBN). We formalise weak and strong operational semantics for (effect-free) CBPV, define its equational theory, and verify adequacy for the standard set/algebra denotational semantics. Furthermore, we prove normalisation of the standard reduction, confluence of strong reduction, strong normalisation using Kripke logical relations, and soundness of the equational theory using logical equivalence. We adapt and verify the known translations from CBV and CBN into CBPV for strong reduction. This yields, for instance, proofs of strong normalisation and confluence for the full λ-calculus with sums and products. Thanks to the automation provided by Coq and the Autosubst 2 framework, there is little formalisation overhead compared to detailed paper proofs.",
-    "topic": "",
-    "conference": "cpp",
-    "year": 2019,
-    "paper_url": "https://doi.org/10.1145/3293880.3294097"
   },
   {
     "id": "10.1145/3293880.3294107",

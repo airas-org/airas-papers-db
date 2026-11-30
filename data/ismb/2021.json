@@ -455,6 +455,152 @@
     "paper_url": "https://doi.org/10.1093/bioinformatics/btab284"
   },
   {
+    "id": "10.1093/bioinformatics/btab336",
+    "title": "Investigation of REFINED CNN ensemble learning for anti-cancer drug sensitivity prediction",
+    "authors": [
+      "Bazgir O",
+      "Ghosh S",
+      "Pal R"
+    ],
+    "abstract": "<h4>Motivation</h4>Anti-cancer drug sensitivity prediction using deep learning models for individual cell line is a significant challenge in personalized medicine. Recently developed REFINED (REpresentation of Features as Images with NEighborhood Dependencies) CNN (Convolutional Neural Network)-based models have shown promising results in improving drug sensitivity prediction. The primary idea behind REFINED-CNN is representing high dimensional vectors as compact images with spatial correlations that can benefit from CNN architectures. However, the mapping from a high dimensional vector to a compact 2D image depends on the a priori choice of the distance metric and projection scheme with limited empirical procedures guiding these choices.<h4>Results</h4>In this article, we consider an ensemble of REFINED-CNN built under different choices of distance metrics and/or projection schemes that can improve upon a single projection based REFINED-CNN model. Results, illustrated using NCI60 and NCI-ALMANAC databases, demonstrate that the ensemble approaches can provide significant improvement in prediction performance as compared to individual models. We also develop the theoretical framework for combining different distance metrics to arrive at a single 2D mapping. Results demonstrated that distance-averaged REFINED-CNN produced comparable performance as obtained from stacking REFINED-CNN ensemble but with significantly lower computational cost.<h4>Availability and implementation</h4>The source code, scripts, and data used in the paper have been deposited in GitHub (https://github.com/omidbazgirTTU/IntegratedREFINED).<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2021,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btab336"
+  },
+  {
+    "id": "10.1093/bioinformatics/btab271",
+    "title": "KG4SL: knowledge graph neural network for synthetic lethality prediction in human cancers",
+    "authors": [
+      "Wang S",
+      "Xu F",
+      "Li Y",
+      "Wang J",
+      "Zhang K",
+      "Liu Y",
+      "Wu M",
+      "Zheng J"
+    ],
+    "abstract": "<h4>Motivation</h4>Synthetic lethality (SL) is a promising gold mine for the discovery of anti-cancer drug targets. Wet-lab screening of SL pairs is afflicted with high cost, batch-effect, and off-target problems. Current computational methods for SL prediction include gene knock-out simulation, knowledge-based data mining and machine learning methods. Most of the existing methods tend to assume that SL pairs are independent of each other, without taking into account the shared biological mechanisms underlying the SL pairs. Although several methods have incorporated genomic and proteomic data to aid SL prediction, these methods involve manual feature engineering that heavily relies on domain knowledge.<h4>Results</h4>Here, we propose a novel graph neural network (GNN)-based model, named KG4SL, by incorporating knowledge graph (KG) message-passing into SL prediction. The KG was constructed using 11 kinds of entities including genes, compounds, diseases, biological processes and 24 kinds of relationships that could be pertinent to SL. The integration of KG can help harness the independence issue and circumvent manual feature engineering by conducting message-passing on the KG. Our model outperformed all the state-of-the-art baselines in area under the curve, area under precision-recall curve and F1. Extensive experiments, including the comparison of our model with an unsupervised TransE model, a vanilla graph convolutional network model, and their combination, demonstrated the significant impact of incorporating KG into GNN for SL prediction.<h4>Availability and implementation</h4>: KG4SL is freely available at https://github.com/JieZheng-ShanghaiTech/KG4SL.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2021,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btab271"
+  },
+  {
+    "id": "10.1093/bioinformatics/btab295",
+    "title": "A novel constrained genetic algorithm-based Boolean network inference method from steady-state gene expression data",
+    "authors": [
+      "Trinh HC",
+      "Kwon YK"
+    ],
+    "abstract": "<h4>Motivation</h4>It is a challenging problem in systems biology to infer both the network structure and dynamics of a gene regulatory network from steady-state gene expression data. Some methods based on Boolean or differential equation models have been proposed but they were not efficient in inference of large-scale networks. Therefore, it is necessary to develop a method to infer the network structure and dynamics accurately on large-scale networks using steady-state expression.<h4>Results</h4>In this study, we propose a novel constrained genetic algorithm-based Boolean network inference (CGA-BNI) method where a Boolean canalyzing update rule scheme was employed to capture coarse-grained dynamics. Given steady-state gene expression data as an input, CGA-BNI identifies a set of path consistency-based constraints by comparing the gene expression level between the wild-type and the mutant experiments. It then searches Boolean networks which satisfy the constraints and induce attractors most similar to steady-state expressions. We devised a heuristic mutation operation for faster convergence and implemented a parallel evaluation routine for execution time reduction. Through extensive simulations on the artificial and the real gene expression datasets, CGA-BNI showed better performance than four other existing methods in terms of both structural and dynamics prediction accuracies. Taken together, CGA-BNI is a promising tool to predict both the structure and the dynamics of a gene regulatory network when a highest accuracy is needed at the cost of sacrificing the execution time.<h4>Availability and implementation</h4>Source code and data are freely available at https://github.com/csclab/CGA-BNI.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2021,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btab295"
+  },
+  {
+    "id": "10.1093/bioinformatics/btab307",
+    "title": "Data-driven speciation tree prior for better species divergence times in calibration-poor molecular phylogenies",
+    "authors": [
+      "Tao Q",
+      "Barba-Montoya J",
+      "Kumar S"
+    ],
+    "abstract": "<h4>Motivation</h4>Precise time calibrations needed to estimate ages of species divergence are not always available due to fossil records' incompleteness. Consequently, clock calibrations available for Bayesian dating analyses can be few and diffused, i.e. phylogenies are calibration-poor, impeding reliable inference of the timetree of life. We examined the role of speciation birth-death (BD) tree prior on Bayesian node age estimates in calibration-poor phylogenies and tested the usefulness of an informative, data-driven tree prior to enhancing the accuracy and precision of estimated times.<h4>Results</h4>We present a simple method to estimate parameters of the BD tree prior from the molecular phylogeny for use in Bayesian dating analyses. The use of a data-driven birth-death (ddBD) tree prior leads to improvement in Bayesian node age estimates for calibration-poor phylogenies. We show that the ddBD tree prior, along with only a few well-constrained calibrations, can produce excellent node ages and credibility intervals, whereas the use of an uninformative, uniform (flat) tree prior may require more calibrations. Relaxed clock dating with ddBD tree prior also produced better results than a flat tree prior when using diffused node calibrations. We also suggest using ddBD tree priors to improve the detection of outliers and influential calibrations in cross-validation analyses.These results have practical applications because the ddBD tree prior reduces the number of well-constrained calibrations necessary to obtain reliable node age estimates. This would help address key impediments in building the grand timetree of life, revealing the process of speciation and elucidating the dynamics of biological diversification.<h4>Availability and implementation</h4>An R module for computing the ddBD tree prior, simulated datasets and empirical datasets are available at https://github.com/cathyqqtao/ddBD-tree-prior.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2021,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btab307"
+  },
+  {
+    "id": "10.1093/bioinformatics/btab296",
+    "title": "Graph transformation for enzymatic mechanisms",
+    "authors": [
+      "Andersen JL",
+      "Fagerberg R",
+      "Flamm C",
+      "Fontana W",
+      "Kolčák J",
+      "Laurent CVFP",
+      "Merkle D",
+      "Nøjgaard N"
+    ],
+    "abstract": "<h4>Motivation</h4>The design of enzymes is as challenging as it is consequential for making chemical synthesis in medical and industrial applications more efficient, cost-effective and environmentally friendly. While several aspects of this complex problem are computationally assisted, the drafting of catalytic mechanisms, i.e. the specification of the chemical steps-and hence intermediate states-that the enzyme is meant to implement, is largely left to human expertise. The ability to capture specific chemistries of multistep catalysis in a fashion that enables its computational construction and design is therefore highly desirable and would equally impact the elucidation of existing enzymatic reactions whose mechanisms are unknown.<h4>Results</h4>We use the mathematical framework of graph transformation to express the distinction between rules and reactions in chemistry. We derive about 1000 rules for amino acid side chain chemistry from the M-CSA database, a curated repository of enzymatic mechanisms. Using graph transformation, we are able to propose hundreds of hypothetical catalytic mechanisms for a large number of unrelated reactions in the Rhea database. We analyze these mechanisms to find that they combine in chemically sound fashion individual steps from a variety of known multistep mechanisms, showing that plausible novel mechanisms for catalysis can be constructed computationally.<h4>Availability and implementation</h4>The source code of the initial prototype of our approach is available at https://github.com/Nojgaard/mechsearch.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2021,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btab296"
+  },
+  {
+    "id": "10.1093/bioinformatics/btab298",
+    "title": "stPlus: a reference-based method for the accurate enhancement of spatial transcriptomics",
+    "authors": [
+      "Shengquan C",
+      "Boheng Z",
+      "Xiaoyang C",
+      "Xuegong Z",
+      "Rui J"
+    ],
+    "abstract": "<h4>Motivation</h4>Single-cell RNA sequencing (scRNA-seq) techniques have revolutionized the investigation of transcriptomic landscape in individual cells. Recent advancements in spatial transcriptomic technologies further enable gene expression profiling and spatial organization mapping of cells simultaneously. Among the technologies, imaging-based methods can offer higher spatial resolutions, while they are limited by either the small number of genes imaged or the low gene detection sensitivity. Although several methods have been proposed for enhancing spatially resolved transcriptomics, inadequate accuracy of gene expression prediction and insufficient ability of cell-population identification still impede the applications of these methods.<h4>Results</h4>We propose stPlus, a reference-based method that leverages information in scRNA-seq data to enhance spatial transcriptomics. Based on an auto-encoder with a carefully tailored loss function, stPlus performs joint embedding and predicts spatial gene expression via a weighted k-nearest-neighbor. stPlus outperforms baseline methods with higher gene-wise and cell-wise Spearman correlation coefficients. We also introduce a clustering-based approach to assess the enhancement performance systematically. Using the data enhanced by stPlus, cell populations can be better identified than using the measured data. The predicted expression of genes unique to scRNA-seq data can also well characterize spatial cell heterogeneity. Besides, stPlus is robust and scalable to datasets of diverse gene detection sensitivity levels, sample sizes and number of spatially measured genes. We anticipate stPlus will facilitate the analysis of spatial transcriptomics.<h4>Availability and implementation</h4>stPlus with detailed documents is freely accessible at http://health.tsinghua.edu.cn/software/stPlus/ and the source code is openly available on https://github.com/xy-chen16/stPlus.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2021,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btab298"
+  },
+  {
+    "id": "10.1093/bioinformatics/btab290",
+    "title": "'Single-subject studies'-derived analyses unveil altered biomechanisms between very small cohorts: implications for rare diseases",
+    "authors": [
+      "Aberasturi D",
+      "Pouladi N",
+      "Zaim SR",
+      "Kenost C",
+      "Berghout J",
+      "Piegorsch WW",
+      "Lussier YA"
+    ],
+    "abstract": "<h4>Motivation</h4>Identifying altered transcripts between very small human cohorts is particularly challenging and is compounded by the low accrual rate of human subjects in rare diseases or sub-stratified common disorders. Yet, single-subject studies (S3) can compare paired transcriptome samples drawn from the same patient under two conditions (e.g. treated versus pre-treatment) and suggest patient-specific responsive biomechanisms based on the overrepresentation of functionally defined gene sets. These improve statistical power by: (i) reducing the total features tested and (ii) relaxing the requirement of within-cohort uniformity at the transcript level. We propose Inter-N-of-1, a novel method, to identify meaningful differences between very small cohorts by using the effect size of 'single-subject-study'-derived responsive biological mechanisms.<h4>Results</h4>In each subject, Inter-N-of-1 requires applying previously published S3-type N-of-1-pathways MixEnrich to two paired samples (e.g. diseased versus unaffected tissues) for determining patient-specific enriched genes sets: Odds Ratios (S3-OR) and S3-variance using Gene Ontology Biological Processes. To evaluate small cohorts, we calculated the precision and recall of Inter-N-of-1 and that of a control method (GLM+EGS) when comparing two cohorts of decreasing sizes (from 20 versus 20 to 2 versus 2) in a comprehensive six-parameter simulation and in a proof-of-concept clinical dataset. In simulations, the Inter-N-of-1 median precision and recall are > 90% and >75% in cohorts of 3 versus 3 distinct subjects (regardless of the parameter values), whereas conventional methods outperform Inter-N-of-1 at sample sizes 9 versus 9 and larger. Similar results were obtained in the clinical proof-of-concept dataset.<h4>Availability and implementation</h4>R software is available at Lussierlab.net/BSSD.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2021,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btab290"
+  },
+  {
+    "id": "10.1093/bioinformatics/btab297",
+    "title": "Model learning to identify systemic regulators of the peripheral circadian clock",
+    "authors": [
+      "Martinelli J",
+      "Dulong S",
+      "Li XM",
+      "Teboul M",
+      "Soliman S",
+      "Lévi F",
+      "Fages F",
+      "Ballesta A"
+    ],
+    "abstract": "<h4>Motivation</h4>Personalized medicine aims at providing patient-tailored therapeutics based on multi-type data toward improved treatment outcomes. Chronotherapy that consists in adapting drug administration to the patient's circadian rhythms may be improved by such approach. Recent clinical studies demonstrated large variability in patients' circadian coordination and optimal drug timing. Consequently, new eHealth platforms allow the monitoring of circadian biomarkers in individual patients through wearable technologies (rest-activity, body temperature), blood or salivary samples (melatonin, cortisol) and daily questionnaires (food intake, symptoms). A current clinical challenge involves designing a methodology predicting from circadian biomarkers the patient peripheral circadian clocks and associated optimal drug timing. The mammalian circadian timing system being largely conserved between mouse and humans yet with phase opposition, the study was developed using available mouse datasets.<h4>Results</h4>We investigated at the molecular scale the influence of systemic regulators (e.g. temperature, hormones) on peripheral clocks, through a model learning approach involving systems biology models based on ordinary differential equations. Using as prior knowledge our existing circadian clock model, we derived an approximation for the action of systemic regulators on the expression of three core-clock genes: Bmal1, Per2 and Rev-Erbα. These time profiles were then fitted with a population of models, based on linear regression. Best models involved a modulation of either Bmal1 or Per2 transcription most likely by temperature or nutrient exposure cycles. This agreed with biological knowledge on temperature-dependent control of Per2 transcription. The strengths of systemic regulations were found to be significantly different according to mouse sex and genetic background.<h4>Availability and implementation</h4>https://gitlab.inria.fr/julmarti/model-learning-mb21eccb.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2021,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btab297"
+  },
+  {
+    "id": "10.1093/bioinformatics/btab293",
+    "title": "Bacteriophage classification for assembled contigs using graph convolutional network",
+    "authors": [
+      "Shang J",
+      "Jiang J",
+      "Sun Y"
+    ],
+    "abstract": "<h4>Motivation</h4>Bacteriophages (aka phages), which mainly infect bacteria, play key roles in the biology of microbes. As the most abundant biological entities on the planet, the number of discovered phages is only the tip of the iceberg. Recently, many new phages have been revealed using high-throughput sequencing, particularly metagenomic sequencing. Compared to the fast accumulation of phage-like sequences, there is a serious lag in taxonomic classification of phages. High diversity, abundance and limited known phages pose great challenges for taxonomic analysis. In particular, alignment-based tools have difficulty in classifying fast accumulating contigs assembled from metagenomic data.<h4>Results</h4>In this work, we present a novel semi-supervised learning model, named PhaGCN, to conduct taxonomic classification for phage contigs. In this learning model, we construct a knowledge graph by combining the DNA sequence features learned by convolutional neural network and protein sequence similarity gained from gene-sharing network. Then we apply graph convolutional network to utilize both the labeled and unlabeled samples in training to enhance the learning ability. We tested PhaGCN on both simulated and real sequencing data. The results clearly show that our method competes favorably against available phage classification tools.<h4>Availability and implementation</h4>The source code of PhaGCN is available via: https://github.com/KennthShang/PhaGCN.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2021,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btab293"
+  },
+  {
     "id": "10.1093/bioinformatics/btab300",
     "title": "Thermodynamic modeling reveals widespread multivalent binding by RNA-binding proteins",
     "authors": [
@@ -722,151 +868,5 @@
     "conference": "ismb",
     "year": 2021,
     "paper_url": "https://doi.org/10.1093/bioinformatics/btab294"
-  },
-  {
-    "id": "10.1093/bioinformatics/btab336",
-    "title": "Investigation of REFINED CNN ensemble learning for anti-cancer drug sensitivity prediction",
-    "authors": [
-      "Bazgir O",
-      "Ghosh S",
-      "Pal R"
-    ],
-    "abstract": "<h4>Motivation</h4>Anti-cancer drug sensitivity prediction using deep learning models for individual cell line is a significant challenge in personalized medicine. Recently developed REFINED (REpresentation of Features as Images with NEighborhood Dependencies) CNN (Convolutional Neural Network)-based models have shown promising results in improving drug sensitivity prediction. The primary idea behind REFINED-CNN is representing high dimensional vectors as compact images with spatial correlations that can benefit from CNN architectures. However, the mapping from a high dimensional vector to a compact 2D image depends on the a priori choice of the distance metric and projection scheme with limited empirical procedures guiding these choices.<h4>Results</h4>In this article, we consider an ensemble of REFINED-CNN built under different choices of distance metrics and/or projection schemes that can improve upon a single projection based REFINED-CNN model. Results, illustrated using NCI60 and NCI-ALMANAC databases, demonstrate that the ensemble approaches can provide significant improvement in prediction performance as compared to individual models. We also develop the theoretical framework for combining different distance metrics to arrive at a single 2D mapping. Results demonstrated that distance-averaged REFINED-CNN produced comparable performance as obtained from stacking REFINED-CNN ensemble but with significantly lower computational cost.<h4>Availability and implementation</h4>The source code, scripts, and data used in the paper have been deposited in GitHub (https://github.com/omidbazgirTTU/IntegratedREFINED).<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2021,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btab336"
-  },
-  {
-    "id": "10.1093/bioinformatics/btab271",
-    "title": "KG4SL: knowledge graph neural network for synthetic lethality prediction in human cancers",
-    "authors": [
-      "Wang S",
-      "Xu F",
-      "Li Y",
-      "Wang J",
-      "Zhang K",
-      "Liu Y",
-      "Wu M",
-      "Zheng J"
-    ],
-    "abstract": "<h4>Motivation</h4>Synthetic lethality (SL) is a promising gold mine for the discovery of anti-cancer drug targets. Wet-lab screening of SL pairs is afflicted with high cost, batch-effect, and off-target problems. Current computational methods for SL prediction include gene knock-out simulation, knowledge-based data mining and machine learning methods. Most of the existing methods tend to assume that SL pairs are independent of each other, without taking into account the shared biological mechanisms underlying the SL pairs. Although several methods have incorporated genomic and proteomic data to aid SL prediction, these methods involve manual feature engineering that heavily relies on domain knowledge.<h4>Results</h4>Here, we propose a novel graph neural network (GNN)-based model, named KG4SL, by incorporating knowledge graph (KG) message-passing into SL prediction. The KG was constructed using 11 kinds of entities including genes, compounds, diseases, biological processes and 24 kinds of relationships that could be pertinent to SL. The integration of KG can help harness the independence issue and circumvent manual feature engineering by conducting message-passing on the KG. Our model outperformed all the state-of-the-art baselines in area under the curve, area under precision-recall curve and F1. Extensive experiments, including the comparison of our model with an unsupervised TransE model, a vanilla graph convolutional network model, and their combination, demonstrated the significant impact of incorporating KG into GNN for SL prediction.<h4>Availability and implementation</h4>: KG4SL is freely available at https://github.com/JieZheng-ShanghaiTech/KG4SL.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2021,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btab271"
-  },
-  {
-    "id": "10.1093/bioinformatics/btab295",
-    "title": "A novel constrained genetic algorithm-based Boolean network inference method from steady-state gene expression data",
-    "authors": [
-      "Trinh HC",
-      "Kwon YK"
-    ],
-    "abstract": "<h4>Motivation</h4>It is a challenging problem in systems biology to infer both the network structure and dynamics of a gene regulatory network from steady-state gene expression data. Some methods based on Boolean or differential equation models have been proposed but they were not efficient in inference of large-scale networks. Therefore, it is necessary to develop a method to infer the network structure and dynamics accurately on large-scale networks using steady-state expression.<h4>Results</h4>In this study, we propose a novel constrained genetic algorithm-based Boolean network inference (CGA-BNI) method where a Boolean canalyzing update rule scheme was employed to capture coarse-grained dynamics. Given steady-state gene expression data as an input, CGA-BNI identifies a set of path consistency-based constraints by comparing the gene expression level between the wild-type and the mutant experiments. It then searches Boolean networks which satisfy the constraints and induce attractors most similar to steady-state expressions. We devised a heuristic mutation operation for faster convergence and implemented a parallel evaluation routine for execution time reduction. Through extensive simulations on the artificial and the real gene expression datasets, CGA-BNI showed better performance than four other existing methods in terms of both structural and dynamics prediction accuracies. Taken together, CGA-BNI is a promising tool to predict both the structure and the dynamics of a gene regulatory network when a highest accuracy is needed at the cost of sacrificing the execution time.<h4>Availability and implementation</h4>Source code and data are freely available at https://github.com/csclab/CGA-BNI.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2021,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btab295"
-  },
-  {
-    "id": "10.1093/bioinformatics/btab307",
-    "title": "Data-driven speciation tree prior for better species divergence times in calibration-poor molecular phylogenies",
-    "authors": [
-      "Tao Q",
-      "Barba-Montoya J",
-      "Kumar S"
-    ],
-    "abstract": "<h4>Motivation</h4>Precise time calibrations needed to estimate ages of species divergence are not always available due to fossil records' incompleteness. Consequently, clock calibrations available for Bayesian dating analyses can be few and diffused, i.e. phylogenies are calibration-poor, impeding reliable inference of the timetree of life. We examined the role of speciation birth-death (BD) tree prior on Bayesian node age estimates in calibration-poor phylogenies and tested the usefulness of an informative, data-driven tree prior to enhancing the accuracy and precision of estimated times.<h4>Results</h4>We present a simple method to estimate parameters of the BD tree prior from the molecular phylogeny for use in Bayesian dating analyses. The use of a data-driven birth-death (ddBD) tree prior leads to improvement in Bayesian node age estimates for calibration-poor phylogenies. We show that the ddBD tree prior, along with only a few well-constrained calibrations, can produce excellent node ages and credibility intervals, whereas the use of an uninformative, uniform (flat) tree prior may require more calibrations. Relaxed clock dating with ddBD tree prior also produced better results than a flat tree prior when using diffused node calibrations. We also suggest using ddBD tree priors to improve the detection of outliers and influential calibrations in cross-validation analyses.These results have practical applications because the ddBD tree prior reduces the number of well-constrained calibrations necessary to obtain reliable node age estimates. This would help address key impediments in building the grand timetree of life, revealing the process of speciation and elucidating the dynamics of biological diversification.<h4>Availability and implementation</h4>An R module for computing the ddBD tree prior, simulated datasets and empirical datasets are available at https://github.com/cathyqqtao/ddBD-tree-prior.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2021,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btab307"
-  },
-  {
-    "id": "10.1093/bioinformatics/btab296",
-    "title": "Graph transformation for enzymatic mechanisms",
-    "authors": [
-      "Andersen JL",
-      "Fagerberg R",
-      "Flamm C",
-      "Fontana W",
-      "Kolčák J",
-      "Laurent CVFP",
-      "Merkle D",
-      "Nøjgaard N"
-    ],
-    "abstract": "<h4>Motivation</h4>The design of enzymes is as challenging as it is consequential for making chemical synthesis in medical and industrial applications more efficient, cost-effective and environmentally friendly. While several aspects of this complex problem are computationally assisted, the drafting of catalytic mechanisms, i.e. the specification of the chemical steps-and hence intermediate states-that the enzyme is meant to implement, is largely left to human expertise. The ability to capture specific chemistries of multistep catalysis in a fashion that enables its computational construction and design is therefore highly desirable and would equally impact the elucidation of existing enzymatic reactions whose mechanisms are unknown.<h4>Results</h4>We use the mathematical framework of graph transformation to express the distinction between rules and reactions in chemistry. We derive about 1000 rules for amino acid side chain chemistry from the M-CSA database, a curated repository of enzymatic mechanisms. Using graph transformation, we are able to propose hundreds of hypothetical catalytic mechanisms for a large number of unrelated reactions in the Rhea database. We analyze these mechanisms to find that they combine in chemically sound fashion individual steps from a variety of known multistep mechanisms, showing that plausible novel mechanisms for catalysis can be constructed computationally.<h4>Availability and implementation</h4>The source code of the initial prototype of our approach is available at https://github.com/Nojgaard/mechsearch.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2021,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btab296"
-  },
-  {
-    "id": "10.1093/bioinformatics/btab298",
-    "title": "stPlus: a reference-based method for the accurate enhancement of spatial transcriptomics",
-    "authors": [
-      "Shengquan C",
-      "Boheng Z",
-      "Xiaoyang C",
-      "Xuegong Z",
-      "Rui J"
-    ],
-    "abstract": "<h4>Motivation</h4>Single-cell RNA sequencing (scRNA-seq) techniques have revolutionized the investigation of transcriptomic landscape in individual cells. Recent advancements in spatial transcriptomic technologies further enable gene expression profiling and spatial organization mapping of cells simultaneously. Among the technologies, imaging-based methods can offer higher spatial resolutions, while they are limited by either the small number of genes imaged or the low gene detection sensitivity. Although several methods have been proposed for enhancing spatially resolved transcriptomics, inadequate accuracy of gene expression prediction and insufficient ability of cell-population identification still impede the applications of these methods.<h4>Results</h4>We propose stPlus, a reference-based method that leverages information in scRNA-seq data to enhance spatial transcriptomics. Based on an auto-encoder with a carefully tailored loss function, stPlus performs joint embedding and predicts spatial gene expression via a weighted k-nearest-neighbor. stPlus outperforms baseline methods with higher gene-wise and cell-wise Spearman correlation coefficients. We also introduce a clustering-based approach to assess the enhancement performance systematically. Using the data enhanced by stPlus, cell populations can be better identified than using the measured data. The predicted expression of genes unique to scRNA-seq data can also well characterize spatial cell heterogeneity. Besides, stPlus is robust and scalable to datasets of diverse gene detection sensitivity levels, sample sizes and number of spatially measured genes. We anticipate stPlus will facilitate the analysis of spatial transcriptomics.<h4>Availability and implementation</h4>stPlus with detailed documents is freely accessible at http://health.tsinghua.edu.cn/software/stPlus/ and the source code is openly available on https://github.com/xy-chen16/stPlus.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2021,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btab298"
-  },
-  {
-    "id": "10.1093/bioinformatics/btab290",
-    "title": "'Single-subject studies'-derived analyses unveil altered biomechanisms between very small cohorts: implications for rare diseases",
-    "authors": [
-      "Aberasturi D",
-      "Pouladi N",
-      "Zaim SR",
-      "Kenost C",
-      "Berghout J",
-      "Piegorsch WW",
-      "Lussier YA"
-    ],
-    "abstract": "<h4>Motivation</h4>Identifying altered transcripts between very small human cohorts is particularly challenging and is compounded by the low accrual rate of human subjects in rare diseases or sub-stratified common disorders. Yet, single-subject studies (S3) can compare paired transcriptome samples drawn from the same patient under two conditions (e.g. treated versus pre-treatment) and suggest patient-specific responsive biomechanisms based on the overrepresentation of functionally defined gene sets. These improve statistical power by: (i) reducing the total features tested and (ii) relaxing the requirement of within-cohort uniformity at the transcript level. We propose Inter-N-of-1, a novel method, to identify meaningful differences between very small cohorts by using the effect size of 'single-subject-study'-derived responsive biological mechanisms.<h4>Results</h4>In each subject, Inter-N-of-1 requires applying previously published S3-type N-of-1-pathways MixEnrich to two paired samples (e.g. diseased versus unaffected tissues) for determining patient-specific enriched genes sets: Odds Ratios (S3-OR) and S3-variance using Gene Ontology Biological Processes. To evaluate small cohorts, we calculated the precision and recall of Inter-N-of-1 and that of a control method (GLM+EGS) when comparing two cohorts of decreasing sizes (from 20 versus 20 to 2 versus 2) in a comprehensive six-parameter simulation and in a proof-of-concept clinical dataset. In simulations, the Inter-N-of-1 median precision and recall are > 90% and >75% in cohorts of 3 versus 3 distinct subjects (regardless of the parameter values), whereas conventional methods outperform Inter-N-of-1 at sample sizes 9 versus 9 and larger. Similar results were obtained in the clinical proof-of-concept dataset.<h4>Availability and implementation</h4>R software is available at Lussierlab.net/BSSD.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2021,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btab290"
-  },
-  {
-    "id": "10.1093/bioinformatics/btab297",
-    "title": "Model learning to identify systemic regulators of the peripheral circadian clock",
-    "authors": [
-      "Martinelli J",
-      "Dulong S",
-      "Li XM",
-      "Teboul M",
-      "Soliman S",
-      "Lévi F",
-      "Fages F",
-      "Ballesta A"
-    ],
-    "abstract": "<h4>Motivation</h4>Personalized medicine aims at providing patient-tailored therapeutics based on multi-type data toward improved treatment outcomes. Chronotherapy that consists in adapting drug administration to the patient's circadian rhythms may be improved by such approach. Recent clinical studies demonstrated large variability in patients' circadian coordination and optimal drug timing. Consequently, new eHealth platforms allow the monitoring of circadian biomarkers in individual patients through wearable technologies (rest-activity, body temperature), blood or salivary samples (melatonin, cortisol) and daily questionnaires (food intake, symptoms). A current clinical challenge involves designing a methodology predicting from circadian biomarkers the patient peripheral circadian clocks and associated optimal drug timing. The mammalian circadian timing system being largely conserved between mouse and humans yet with phase opposition, the study was developed using available mouse datasets.<h4>Results</h4>We investigated at the molecular scale the influence of systemic regulators (e.g. temperature, hormones) on peripheral clocks, through a model learning approach involving systems biology models based on ordinary differential equations. Using as prior knowledge our existing circadian clock model, we derived an approximation for the action of systemic regulators on the expression of three core-clock genes: Bmal1, Per2 and Rev-Erbα. These time profiles were then fitted with a population of models, based on linear regression. Best models involved a modulation of either Bmal1 or Per2 transcription most likely by temperature or nutrient exposure cycles. This agreed with biological knowledge on temperature-dependent control of Per2 transcription. The strengths of systemic regulations were found to be significantly different according to mouse sex and genetic background.<h4>Availability and implementation</h4>https://gitlab.inria.fr/julmarti/model-learning-mb21eccb.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2021,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btab297"
-  },
-  {
-    "id": "10.1093/bioinformatics/btab293",
-    "title": "Bacteriophage classification for assembled contigs using graph convolutional network",
-    "authors": [
-      "Shang J",
-      "Jiang J",
-      "Sun Y"
-    ],
-    "abstract": "<h4>Motivation</h4>Bacteriophages (aka phages), which mainly infect bacteria, play key roles in the biology of microbes. As the most abundant biological entities on the planet, the number of discovered phages is only the tip of the iceberg. Recently, many new phages have been revealed using high-throughput sequencing, particularly metagenomic sequencing. Compared to the fast accumulation of phage-like sequences, there is a serious lag in taxonomic classification of phages. High diversity, abundance and limited known phages pose great challenges for taxonomic analysis. In particular, alignment-based tools have difficulty in classifying fast accumulating contigs assembled from metagenomic data.<h4>Results</h4>In this work, we present a novel semi-supervised learning model, named PhaGCN, to conduct taxonomic classification for phage contigs. In this learning model, we construct a knowledge graph by combining the DNA sequence features learned by convolutional neural network and protein sequence similarity gained from gene-sharing network. Then we apply graph convolutional network to utilize both the labeled and unlabeled samples in training to enhance the learning ability. We tested PhaGCN on both simulated and real sequencing data. The results clearly show that our method competes favorably against available phage classification tools.<h4>Availability and implementation</h4>The source code of PhaGCN is available via: https://github.com/KennthShang/PhaGCN.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2021,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btab293"
   }
 ]

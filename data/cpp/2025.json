@@ -65,20 +65,6 @@
     "paper_url": "https://doi.org/10.1145/3703595.3705875"
   },
   {
-    "id": "10.1145/3703595.3705890",
-    "title": "Monadic Interpreters for Concurrent Memory Models",
-    "authors": [
-      "Nicolas Chappe",
-      "Ludovic Henrio",
-      "Yannick Zakowski"
-    ],
-    "abstract": "Monadic interpreters have gained attention as a powerful tool for modeling and reasoning about first order languages. In particular in the Coq ecosystem, the Choice Tree (CTree) library provides generic tools to craft such interpreters in presence of divergence, stateful effects, failure, and non-determinism. This monadic approach allows the definition of semantics for programming languages that are modular in its effects, compositional w.r.t. its syntax, and executable. This paper demonstrates the use of CTrees to formalize a semantics for concurrency and weak memory models. We instantiate the approach over a minimal concurrent subset of LLVM IR. Our semantics is built in successive stages, interpreting each aspect of the semantics separately. In particular, a stage encodes multi-threading as an interleaving semantics, and another implements a weak memory model that supports various LLVM memory orderings. Furthermore, the modularity of the approach makes it possible to plug a different source language or memory model by changing a single interpretation phase. By leveraging the notions of (bi)similarity on CTrees, we establish the equational theory of our constructions, show how to transport equivalences through our layered construction, and prove simulation results between memory models. Finally, our model is executable, hence the semantics can be tested by extraction to OCaml.",
-    "topic": "",
-    "conference": "cpp",
-    "year": 2025,
-    "paper_url": "https://doi.org/10.1145/3703595.3705890"
-  },
-  {
     "id": "10.1145/3703595.3705877",
     "title": "Tactic Script Optimisation for Aesop",
     "authors": [
@@ -106,6 +92,20 @@
     "paper_url": "https://doi.org/10.1145/3703595.3705888"
   },
   {
+    "id": "10.1145/3703595.3705890",
+    "title": "Monadic Interpreters for Concurrent Memory Models",
+    "authors": [
+      "Nicolas Chappe",
+      "Ludovic Henrio",
+      "Yannick Zakowski"
+    ],
+    "abstract": "Monadic interpreters have gained attention as a powerful tool for modeling and reasoning about first order languages. In particular in the Coq ecosystem, the Choice Tree (CTree) library provides generic tools to craft such interpreters in presence of divergence, stateful effects, failure, and non-determinism. This monadic approach allows the definition of semantics for programming languages that are modular in its effects, compositional w.r.t. its syntax, and executable. This paper demonstrates the use of CTrees to formalize a semantics for concurrency and weak memory models. We instantiate the approach over a minimal concurrent subset of LLVM IR. Our semantics is built in successive stages, interpreting each aspect of the semantics separately. In particular, a stage encodes multi-threading as an interleaving semantics, and another implements a weak memory model that supports various LLVM memory orderings. Furthermore, the modularity of the approach makes it possible to plug a different source language or memory model by changing a single interpretation phase. By leveraging the notions of (bi)similarity on CTrees, we establish the equational theory of our constructions, show how to transport equivalences through our layered construction, and prove simulation results between memory models. Finally, our model is executable, hence the semantics can be tested by extraction to OCaml.",
+    "topic": "",
+    "conference": "cpp",
+    "year": 2025,
+    "paper_url": "https://doi.org/10.1145/3703595.3705890"
+  },
+  {
     "id": "10.1145/3703595.3710846",
     "title": "CRIS: The Power of Imagination in Specification and Verification (Invited Talk)",
     "authors": [
@@ -129,35 +129,6 @@
     "conference": "cpp",
     "year": 2025,
     "paper_url": "https://doi.org/10.1145/3703595.3705887"
-  },
-  {
-    "id": "10.1145/3703595.3705883",
-    "title": "Formalized Burrows-Wheeler Transform",
-    "authors": [
-      "Louis Cheung",
-      "Alistair Moffat",
-      "Christine Rizkallah"
-    ],
-    "abstract": "The Burrows-Wheeler transform (BWT) is an invertible lossless transformation that permutes input sequences into alternate sequences of the same length that frequently contain long localized regions that involve clusters consisting of just a few distinct symbols, and sometimes also include long runs of same-symbol repetitions. As a consequence, the BWT is used in a wide range of tools, from everyday file compression software, such as bzip2, to highly sophisticated bioinformatics tools, such as DNA sequencers, where an efficient encoding of genomic sequences is essential. As such, ensuring the correctness of the BWT is critical. In this paper, we present the first formal verification of both the BWT and its inverse. Our verification efforts are conducted in Isabelle/HOL. Building on a recent formalization of the suffix array construction algorithm, we provide a mechanized proof of correctness, invertibility, and termination for both transformations. By doing so, we address the gap in the formal verification of compression algorithms, ensuring that the BWT can be safely deployed in critical applications such as genomic data analysis. This work thereby also provides the necessary foundation for verifying the various algorithms for compression and text search that operate on BWT-transformed sequences.",
-    "topic": "",
-    "conference": "cpp",
-    "year": 2025,
-    "paper_url": "https://doi.org/10.1145/3703595.3705883"
-  },
-  {
-    "id": "10.1145/3703595.3705873",
-    "title": "Intrinsically Correct Sorting in Cubical Agda",
-    "authors": [
-      "Cass Alexandru",
-      "Vikraman Choudhury",
-      "Jurriaan Rot",
-      "Niels van der Weide"
-    ],
-    "abstract": "The paper \"Sorting with Bialgebras and Distributive Laws\" by Hinze et al. uses the framework of bialgebraic semantics to define sorting algorithms. From distributive laws between functors they construct pairs of sorting algorithms using both folds and unfolds. Pairs of sorting algorithms arising this way include insertion/selection sort and quick/tree sort. We extend this work to define intrinsically correct variants in cubical Agda. Our key idea is to index our data types by multisets, which concisely captures that a sorting algorithm terminates with an ordered permutation of its input list. By lifting bialgebraic semantics to the indexed setting, we obtain the correctness of sorting algorithms purely from the distributive law.",
-    "topic": "",
-    "conference": "cpp",
-    "year": 2025,
-    "paper_url": "https://doi.org/10.1145/3703595.3705873"
   },
   {
     "id": "10.1145/3703595.3705876",
@@ -190,6 +161,35 @@
     "conference": "cpp",
     "year": 2025,
     "paper_url": "https://doi.org/10.1145/3703595.3705878"
+  },
+  {
+    "id": "10.1145/3703595.3705883",
+    "title": "Formalized Burrows-Wheeler Transform",
+    "authors": [
+      "Louis Cheung",
+      "Alistair Moffat",
+      "Christine Rizkallah"
+    ],
+    "abstract": "The Burrows-Wheeler transform (BWT) is an invertible lossless transformation that permutes input sequences into alternate sequences of the same length that frequently contain long localized regions that involve clusters consisting of just a few distinct symbols, and sometimes also include long runs of same-symbol repetitions. As a consequence, the BWT is used in a wide range of tools, from everyday file compression software, such as bzip2, to highly sophisticated bioinformatics tools, such as DNA sequencers, where an efficient encoding of genomic sequences is essential. As such, ensuring the correctness of the BWT is critical. In this paper, we present the first formal verification of both the BWT and its inverse. Our verification efforts are conducted in Isabelle/HOL. Building on a recent formalization of the suffix array construction algorithm, we provide a mechanized proof of correctness, invertibility, and termination for both transformations. By doing so, we address the gap in the formal verification of compression algorithms, ensuring that the BWT can be safely deployed in critical applications such as genomic data analysis. This work thereby also provides the necessary foundation for verifying the various algorithms for compression and text search that operate on BWT-transformed sequences.",
+    "topic": "",
+    "conference": "cpp",
+    "year": 2025,
+    "paper_url": "https://doi.org/10.1145/3703595.3705883"
+  },
+  {
+    "id": "10.1145/3703595.3705873",
+    "title": "Intrinsically Correct Sorting in Cubical Agda",
+    "authors": [
+      "Cass Alexandru",
+      "Vikraman Choudhury",
+      "Jurriaan Rot",
+      "Niels van der Weide"
+    ],
+    "abstract": "The paper \"Sorting with Bialgebras and Distributive Laws\" by Hinze et al. uses the framework of bialgebraic semantics to define sorting algorithms. From distributive laws between functors they construct pairs of sorting algorithms using both folds and unfolds. Pairs of sorting algorithms arising this way include insertion/selection sort and quick/tree sort. We extend this work to define intrinsically correct variants in cubical Agda. Our key idea is to index our data types by multisets, which concisely captures that a sorting algorithm terminates with an ordered permutation of its input list. By lifting bialgebraic semantics to the indexed setting, we obtain the correctness of sorting algorithms purely from the distributive law.",
+    "topic": "",
+    "conference": "cpp",
+    "year": 2025,
+    "paper_url": "https://doi.org/10.1145/3703595.3705873"
   },
   {
     "id": "10.1145/3703595.3710845",
@@ -261,20 +261,6 @@
     "paper_url": "https://doi.org/10.1145/3703595.3705889"
   },
   {
-    "id": "10.1145/3703595.3705872",
-    "title": "Nominal Matching Logic with Fixpoints",
-    "authors": [
-      "Mircea Sebe",
-      "Maribel Fernández",
-      "James Cheney"
-    ],
-    "abstract": "Matching logic is the foundation of the K semantic environment for the specification of programming languages and automated generation of evaluators and verification tools. NLML is a formalization of nominal logic, which facilitates specification and reasoning about languages with binders, as a matching logic theory. Many properties of interest are inductive, and to prove them an induction principle modulo alpha-equality is required. In this paper we show that an alpha-structural Induction Principle for any nominal binding signature can be derived in an extension of NLML with set variables and fixpoint operators. We illustrate the use of the principle to prove properties of the λ-calculus, the computation model underlying functional programming languages. The techniques generalize to other languages with binders. The proofs have been written in and generated using Metamath Zero.",
-    "topic": "",
-    "conference": "cpp",
-    "year": 2025,
-    "paper_url": "https://doi.org/10.1145/3703595.3705872"
-  },
-  {
     "id": "10.1145/3703595.3705880",
     "title": "Formally Verified Hardening of C Programs against Hardware Fault Injection",
     "authors": [
@@ -302,5 +288,19 @@
     "conference": "cpp",
     "year": 2025,
     "paper_url": "https://doi.org/10.1145/3703595.3705884"
+  },
+  {
+    "id": "10.1145/3703595.3705872",
+    "title": "Nominal Matching Logic with Fixpoints",
+    "authors": [
+      "Mircea Sebe",
+      "Maribel Fernández",
+      "James Cheney"
+    ],
+    "abstract": "Matching logic is the foundation of the K semantic environment for the specification of programming languages and automated generation of evaluators and verification tools. NLML is a formalization of nominal logic, which facilitates specification and reasoning about languages with binders, as a matching logic theory. Many properties of interest are inductive, and to prove them an induction principle modulo alpha-equality is required. In this paper we show that an alpha-structural Induction Principle for any nominal binding signature can be derived in an extension of NLML with set variables and fixpoint operators. We illustrate the use of the principle to prove properties of the λ-calculus, the computation model underlying functional programming languages. The techniques generalize to other languages with binders. The proofs have been written in and generated using Metamath Zero.",
+    "topic": "",
+    "conference": "cpp",
+    "year": 2025,
+    "paper_url": "https://doi.org/10.1145/3703595.3705872"
   }
 ]

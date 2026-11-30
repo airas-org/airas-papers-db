@@ -57,6 +57,18 @@
     "paper_url": "https://doi.org/10.1145/3290329"
   },
   {
+    "id": "10.1145/3290333",
+    "title": "Modalities, cohesion, and information flow",
+    "authors": [
+      "G. A. Kavvos"
+    ],
+    "abstract": "It is informally understood that the purpose of modal type constructors in programming calculi is to control the flow of information between types. In order to lend rigorous support to this idea, we study the category of classified sets, a variant of a denotational semantics for information flow proposed by Abadi et al. We use classified sets to prove multiple noninterference theorems for modalities of a monadic and comonadic flavour. The common machinery behind our theorems stems from the the fact that classified sets are a (weak) model of Lawvere's theory of axiomatic cohesion. In the process, we show how cohesion can be used for reasoning about multi-modal settings. This leads to the conclusion that cohesion is a particularly useful setting for the study of both information flow, but also modalities in type theory and programming languages at large.",
+    "topic": "",
+    "conference": "popl",
+    "year": 2019,
+    "paper_url": "https://doi.org/10.1145/3290333"
+  },
+  {
     "id": "10.1145/3290338",
     "title": "Diagrammatic algebra: from linear to concurrent systems",
     "authors": [
@@ -188,6 +200,21 @@
     "paper_url": "https://doi.org/10.1145/3290377"
   },
   {
+    "id": "10.1145/3290379",
+    "title": "JaVerT 2.0: compositional symbolic execution for JavaScript",
+    "authors": [
+      "José Fragoso Santos",
+      "Petar Maksimović",
+      "Gabriela Sampaio",
+      "Philippa Gardner"
+    ],
+    "abstract": "We propose a novel, unified approach to the development of compositional symbolic execution tools, bridging the gap between classical symbolic execution and compositional program reasoning based on separation logic. Using this approach, we build JaVerT 2.0, a symbolic analysis tool for JavaScript that follows the language semantics without simplifications. JaVerT 2.0 supports whole-program symbolic testing, verification, and, for the first time, automatic compositional testing based on bi-abduction. The meta-theory underpinning JaVerT 2.0 is developed modularly, streamlining the proofs and informing the implementation. Our explicit treatment of symbolic execution errors allows us to give meaningful feedback to the developer during whole-program symbolic testing and guides the inference of resource of the bi-abductive execution. We evaluate the performance of JaVerT 2.0 on a number of JavaScript data-structure libraries, demonstrating: the scalability of our whole-program symbolic testing; an improvement over the state-of-the-art in JavaScript verification; and the feasibility of automatic compositional testing for JavaScript.",
+    "topic": "",
+    "conference": "popl",
+    "year": 2019,
+    "paper_url": "https://doi.org/10.1145/3290379"
+  },
+  {
     "id": "10.1145/3290384",
     "title": "ISA semantics for ARMv8-a, RISC-v, and CHERI-MIPS",
     "authors": [
@@ -211,6 +238,19 @@
     "conference": "popl",
     "year": 2019,
     "paper_url": "https://doi.org/10.1145/3290384"
+  },
+  {
+    "id": "10.1145/3290385",
+    "title": "Structuring the synthesis of heap-manipulating programs",
+    "authors": [
+      "Nadia Polikarpova",
+      "Ilya Sergey"
+    ],
+    "abstract": "This paper describes a deductive approach to synthesizing imperative programs with pointers from declarative specifications expressed in Separation Logic. Our synthesis algorithm takes as input a pair of assertions—a pre- and a postcondition—which describe two states of the symbolic heap, and derives a program that transforms one state into the other, guided by the shape of the heap. Our approach to program synthesis is grounded in proof theory: we introduce the novel framework of Synthetic Separation Logic (SSL), which generalises the classical notion of heap entailment P ⊢ Q to incorporate a possibility of transforming a heap satisfying an assertion P into a heap satisfying an assertion Q . A synthesized program represents a proof term for a transforming entailment statement P ↝ Q , and the synthesis procedure corresponds to a proof search. The derived programs are, thus, correct by construction, in the sense that they satisfy the ascribed pre/postconditions, and are accompanied by complete proof derivations, which can be checked independently.\nWe have implemented a proof search engine for SSL in a form of the program synthesizer called SuSLik. For efficiency, the engine exploits properties of SSL rules, such as invertibility and commutativity of rule applications on separate heaps, to prune the space of derivations it has to consider. We explain and showcase the use of SSL on characteristic examples, describe the design of SuSLik, and report on our experience of using it to synthesize a series of benchmark programs manipulating heap-based linked data structures.",
+    "topic": "",
+    "conference": "popl",
+    "year": 2019,
+    "paper_url": "https://doi.org/10.1145/3290385"
   },
   {
     "id": "10.1145/3290387",
@@ -430,18 +470,6 @@
     "conference": "popl",
     "year": 2019,
     "paper_url": "https://doi.org/10.1145/3290332"
-  },
-  {
-    "id": "10.1145/3290333",
-    "title": "Modalities, cohesion, and information flow",
-    "authors": [
-      "G. A. Kavvos"
-    ],
-    "abstract": "It is informally understood that the purpose of modal type constructors in programming calculi is to control the flow of information between types. In order to lend rigorous support to this idea, we study the category of classified sets, a variant of a denotational semantics for information flow proposed by Abadi et al. We use classified sets to prove multiple noninterference theorems for modalities of a monadic and comonadic flavour. The common machinery behind our theorems stems from the the fact that classified sets are a (weak) model of Lawvere's theory of axiomatic cohesion. In the process, we show how cohesion can be used for reasoning about multi-modal settings. This leads to the conclusion that cohesion is a particularly useful setting for the study of both information flow, but also modalities in type theory and programming languages at large.",
-    "topic": "",
-    "conference": "popl",
-    "year": 2019,
-    "paper_url": "https://doi.org/10.1145/3290333"
   },
   {
     "id": "10.1145/3290334",
@@ -967,21 +995,6 @@
     "paper_url": "https://doi.org/10.1145/3290378"
   },
   {
-    "id": "10.1145/3290379",
-    "title": "JaVerT 2.0: compositional symbolic execution for JavaScript",
-    "authors": [
-      "José Fragoso Santos",
-      "Petar Maksimović",
-      "Gabriela Sampaio",
-      "Philippa Gardner"
-    ],
-    "abstract": "We propose a novel, unified approach to the development of compositional symbolic execution tools, bridging the gap between classical symbolic execution and compositional program reasoning based on separation logic. Using this approach, we build JaVerT 2.0, a symbolic analysis tool for JavaScript that follows the language semantics without simplifications. JaVerT 2.0 supports whole-program symbolic testing, verification, and, for the first time, automatic compositional testing based on bi-abduction. The meta-theory underpinning JaVerT 2.0 is developed modularly, streamlining the proofs and informing the implementation. Our explicit treatment of symbolic execution errors allows us to give meaningful feedback to the developer during whole-program symbolic testing and guides the inference of resource of the bi-abductive execution. We evaluate the performance of JaVerT 2.0 on a number of JavaScript data-structure libraries, demonstrating: the scalability of our whole-program symbolic testing; an improvement over the state-of-the-art in JavaScript verification; and the feasibility of automatic compositional testing for JavaScript.",
-    "topic": "",
-    "conference": "popl",
-    "year": 2019,
-    "paper_url": "https://doi.org/10.1145/3290379"
-  },
-  {
     "id": "10.1145/3290380",
     "title": "Exploring C semantics and pointer provenance",
     "authors": [
@@ -1041,19 +1054,6 @@
     "conference": "popl",
     "year": 2019,
     "paper_url": "https://doi.org/10.1145/3290383"
-  },
-  {
-    "id": "10.1145/3290385",
-    "title": "Structuring the synthesis of heap-manipulating programs",
-    "authors": [
-      "Nadia Polikarpova",
-      "Ilya Sergey"
-    ],
-    "abstract": "This paper describes a deductive approach to synthesizing imperative programs with pointers from declarative specifications expressed in Separation Logic. Our synthesis algorithm takes as input a pair of assertions—a pre- and a postcondition—which describe two states of the symbolic heap, and derives a program that transforms one state into the other, guided by the shape of the heap. Our approach to program synthesis is grounded in proof theory: we introduce the novel framework of Synthetic Separation Logic (SSL), which generalises the classical notion of heap entailment P ⊢ Q to incorporate a possibility of transforming a heap satisfying an assertion P into a heap satisfying an assertion Q . A synthesized program represents a proof term for a transforming entailment statement P ↝ Q , and the synthesis procedure corresponds to a proof search. The derived programs are, thus, correct by construction, in the sense that they satisfy the ascribed pre/postconditions, and are accompanied by complete proof derivations, which can be checked independently.\nWe have implemented a proof search engine for SSL in a form of the program synthesizer called SuSLik. For efficiency, the engine exploits properties of SSL rules, such as invertibility and commutativity of rule applications on separate heaps, to prune the space of derivations it has to consider. We explain and showcase the use of SSL on characteristic examples, describe the design of SuSLik, and report on our experience of using it to synthesize a series of benchmark programs manipulating heap-based linked data structures.",
-    "topic": "",
-    "conference": "popl",
-    "year": 2019,
-    "paper_url": "https://doi.org/10.1145/3290385"
   },
   {
     "id": "10.1145/3290386",
