@@ -25,6 +25,32 @@
     "paper_url": "https://doi.org/10.1145/3293880.3294088"
   },
   {
+    "id": "10.1145/3293880.3294096",
+    "title": "Certified undecidability of intuitionistic linear logic via binary stack machines and Minsky machines",
+    "authors": [
+      "Yannick Forster",
+      "Dominique Larchey-Wendling"
+    ],
+    "abstract": "We formally prove the undecidability of entailment in intuitionistic linear logic in Coq. We reduce the Post correspondence problem (PCP) via binary stack machines and Minsky machines to intuitionistic linear logic. The reductions rely on several technically involved formalisations, amongst them a binary stack machine simulator for PCP, a verified low-level compiler for instruction-based languages and a soundness proof for intuitionistic linear logic with respect to trivial phase semantics. We exploit the computability of all functions definable in constructive type theory and thus do not have to rely on a concrete model of computation, enabling the reduction proofs to focus on correctness properties.",
+    "topic": "",
+    "conference": "cpp",
+    "year": 2019,
+    "paper_url": "https://doi.org/10.1145/3293880.3294096"
+  },
+  {
+    "id": "10.1145/3293880.3294093",
+    "title": "Smooth manifolds and types to sets for linear algebra in Isabelle/HOL",
+    "authors": [
+      "Fabian Immler",
+      "Bohua Zhan"
+    ],
+    "abstract": "We formalize the definition and basic properties of smooth manifolds in Isabelle/HOL. Concepts covered include partition of unity, tangent and cotangent spaces, and the fundamental theorem for line integrals. We also construct some concrete manifolds such as spheres and projective spaces. The formalization makes extensive use of the existing libraries for topology and analysis. The existing library for linear algebra is not flexible enough for our needs. We therefore set up the first systematic and large scale application of ``types to sets''. It allows us to automatically transform the existing (type based) library of linear algebra to one with explicit carrier sets.",
+    "topic": "",
+    "conference": "cpp",
+    "year": 2019,
+    "paper_url": "https://doi.org/10.1145/3293880.3294093"
+  },
+  {
     "id": "10.1145/3293880.3294101",
     "title": "Autosubst 2: reasoning with multi-sorted de Bruijn terms and vector substitutions",
     "authors": [
@@ -62,32 +88,6 @@
     "conference": "cpp",
     "year": 2019,
     "paper_url": "https://doi.org/10.1145/3293880.3294090"
-  },
-  {
-    "id": "10.1145/3293880.3294096",
-    "title": "Certified undecidability of intuitionistic linear logic via binary stack machines and Minsky machines",
-    "authors": [
-      "Yannick Forster",
-      "Dominique Larchey-Wendling"
-    ],
-    "abstract": "We formally prove the undecidability of entailment in intuitionistic linear logic in Coq. We reduce the Post correspondence problem (PCP) via binary stack machines and Minsky machines to intuitionistic linear logic. The reductions rely on several technically involved formalisations, amongst them a binary stack machine simulator for PCP, a verified low-level compiler for instruction-based languages and a soundness proof for intuitionistic linear logic with respect to trivial phase semantics. We exploit the computability of all functions definable in constructive type theory and thus do not have to rely on a concrete model of computation, enabling the reduction proofs to focus on correctness properties.",
-    "topic": "",
-    "conference": "cpp",
-    "year": 2019,
-    "paper_url": "https://doi.org/10.1145/3293880.3294096"
-  },
-  {
-    "id": "10.1145/3293880.3294093",
-    "title": "Smooth manifolds and types to sets for linear algebra in Isabelle/HOL",
-    "authors": [
-      "Fabian Immler",
-      "Bohua Zhan"
-    ],
-    "abstract": "We formalize the definition and basic properties of smooth manifolds in Isabelle/HOL. Concepts covered include partition of unity, tangent and cotangent spaces, and the fundamental theorem for line integrals. We also construct some concrete manifolds such as spheres and projective spaces. The formalization makes extensive use of the existing libraries for topology and analysis. The existing library for linear algebra is not flexible enough for our needs. We therefore set up the first systematic and large scale application of ``types to sets''. It allows us to automatically transform the existing (type based) library of linear algebra to one with explicit carrier sets.",
-    "topic": "",
-    "conference": "cpp",
-    "year": 2019,
-    "paper_url": "https://doi.org/10.1145/3293880.3294093"
   },
   {
     "id": "10.1145/3293880.3294098",
@@ -164,6 +164,19 @@
     "paper_url": "https://doi.org/10.1145/3293880.3294100"
   },
   {
+    "id": "10.1145/3293880.3294103",
+    "title": "Formal verification of a program obfuscation based on mixed Boolean-arithmetic expressions",
+    "authors": [
+      "Sandrine Blazy",
+      "Rémi Hutin"
+    ],
+    "abstract": "The insertion of expressions mixing arithmetic operators and bitwise boolean operators is a widespread protection of sensitive data in source programs. This recent advanced obfuscation technique is one of the less studied among program obfuscations even if it is commonly found in binary code. In this paper, we formally verify in Coq this data obfuscation. It operates over a generic notion of mixed boolean-arithmetic expressions and on properties of bitwise operators operating over machine integers. Our obfuscation performs two kinds of program transformations: rewriting of expressions and insertion of modular inverses. To facilitate its proof of correctness, we define boolean semantic tables, a data structure inspired from truth tables. Our obfuscation is integrated into the CompCert formally verified compiler where it operates over Clight programs. The automatic extraction of our program obfuscator into OCaml yields a program with competitive results.",
+    "topic": "",
+    "conference": "cpp",
+    "year": 2019,
+    "paper_url": "https://doi.org/10.1145/3293880.3294103"
+  },
+  {
     "id": "10.1145/3293880.3294105",
     "title": "A verified protocol buffer compiler",
     "authors": [
@@ -189,19 +202,6 @@
     "conference": "cpp",
     "year": 2019,
     "paper_url": "https://doi.org/10.1145/3293880.3294094"
-  },
-  {
-    "id": "10.1145/3293880.3294103",
-    "title": "Formal verification of a program obfuscation based on mixed Boolean-arithmetic expressions",
-    "authors": [
-      "Sandrine Blazy",
-      "Rémi Hutin"
-    ],
-    "abstract": "The insertion of expressions mixing arithmetic operators and bitwise boolean operators is a widespread protection of sensitive data in source programs. This recent advanced obfuscation technique is one of the less studied among program obfuscations even if it is commonly found in binary code. In this paper, we formally verify in Coq this data obfuscation. It operates over a generic notion of mixed boolean-arithmetic expressions and on properties of bitwise operators operating over machine integers. Our obfuscation performs two kinds of program transformations: rewriting of expressions and insertion of modular inverses. To facilitate its proof of correctness, we define boolean semantic tables, a data structure inspired from truth tables. Our obfuscation is integrated into the CompCert formally verified compiler where it operates over Clight programs. The automatic extraction of our program obfuscator into OCaml yields a program with competitive results.",
-    "topic": "",
-    "conference": "cpp",
-    "year": 2019,
-    "paper_url": "https://doi.org/10.1145/3293880.3294103"
   },
   {
     "id": "10.1145/3293880.3294097",
@@ -245,19 +245,6 @@
     "paper_url": "https://doi.org/10.1145/3293880.3294087"
   },
   {
-    "id": "10.1145/3293880.3294107",
-    "title": "A Coq mechanised formal semantics for realistic SQL queries: formally reconciling SQL and bag relational algebra",
-    "authors": [
-      "Véronique Benzaken",
-      "Évelyne Contejean"
-    ],
-    "abstract": "In this article, we provide a Coq mechanised, executable, formal semantics for a realistic fragment of SQL consisting of \"select [distinct] from where group by having\" queries with null values, functions, aggregates, quantifiers and nested potentially correlated sub-queries. Relying on the Coq extraction mechanism to Ocaml, we further produce a Coq certified semantic analyser for a SQL compiler. We then relate this fragment to a Coq formalised (extended) relational algebra that enjoys a bag semantics hence recovering all well-known algebraic equivalences upon which are based most of compilation optimisations. By doing so, we provide the first formally mechanised proof of the equivalence of SQL and extended relational algebra.",
-    "topic": "",
-    "conference": "cpp",
-    "year": 2019,
-    "paper_url": "https://doi.org/10.1145/3293880.3294107"
-  },
-  {
     "id": "10.1145/3293880.3294102",
     "title": "Formally verified big step semantics out of x86-64 binaries",
     "authors": [
@@ -270,6 +257,19 @@
     "conference": "cpp",
     "year": 2019,
     "paper_url": "https://doi.org/10.1145/3293880.3294102"
+  },
+  {
+    "id": "10.1145/3293880.3294107",
+    "title": "A Coq mechanised formal semantics for realistic SQL queries: formally reconciling SQL and bag relational algebra",
+    "authors": [
+      "Véronique Benzaken",
+      "Évelyne Contejean"
+    ],
+    "abstract": "In this article, we provide a Coq mechanised, executable, formal semantics for a realistic fragment of SQL consisting of \"select [distinct] from where group by having\" queries with null values, functions, aggregates, quantifiers and nested potentially correlated sub-queries. Relying on the Coq extraction mechanism to Ocaml, we further produce a Coq certified semantic analyser for a SQL compiler. We then relate this fragment to a Coq formalised (extended) relational algebra that enjoys a bag semantics hence recovering all well-known algebraic equivalences upon which are based most of compilation optimisations. By doing so, we provide the first formally mechanised proof of the equivalence of SQL and extended relational algebra.",
+    "topic": "",
+    "conference": "cpp",
+    "year": 2019,
+    "paper_url": "https://doi.org/10.1145/3293880.3294107"
   },
   {
     "id": "10.1145/3293880.3294095",

@@ -1,5 +1,161 @@
 [
   {
+    "id": "10.1093/bioinformatics/btaa489",
+    "title": "Phylogenetic double placement of mixed samples",
+    "authors": [
+      "Balaban M",
+      "Mirarab S"
+    ],
+    "abstract": "<h4>Motivation</h4>Consider a simple computational problem. The inputs are (i) the set of mixed reads generated from a sample that combines two organisms and (ii) separate sets of reads for several reference genomes of known origins. The goal is to find the two organisms that constitute the mixed sample. When constituents are absent from the reference set, we seek to phylogenetically position them with respect to the underlying tree of the reference species. This simple yet fundamental problem (which we call phylogenetic double-placement) has enjoyed surprisingly little attention in the literature. As genome skimming (low-pass sequencing of genomes at low coverage, precluding assembly) becomes more prevalent, this problem finds wide-ranging applications in areas as varied as biodiversity research, food production and provenance, and evolutionary reconstruction.<h4>Results</h4>We introduce a model that relates distances between a mixed sample and reference species to the distances between constituents and reference species. Our model is based on Jaccard indices computed between each sample represented as k-mer sets. The model, built on several assumptions and approximations, allows us to formalize the phylogenetic double-placement problem as a non-convex optimization problem that decomposes mixture distances and performs phylogenetic placement simultaneously. Using a variety of techniques, we are able to solve this optimization problem numerically. We test the resulting method, called MIxed Sample Analysis tool (MISA), on a varied set of simulated and biological datasets. Despite all the assumptions used, the method performs remarkably well in practice.<h4>Availability and implementation</h4>The software and data are available at https://github.com/balabanmetin/misa and https://github.com/balabanmetin/misa-data.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2020,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa489"
+  },
+  {
+    "id": "10.1093/bioinformatics/btaa439",
+    "title": "Network-based characterization of disease-disease relationships in terms of drugs and therapeutic targets",
+    "authors": [
+      "Iida M",
+      "Iwata M",
+      "Yamanishi Y"
+    ],
+    "abstract": "<h4>Motivation</h4>Disease states are distinguished from each other in terms of differing clinical phenotypes, but characteristic molecular features are often common to various diseases. Similarities between diseases can be explained by characteristic gene expression patterns. However, most disease-disease relationships remain uncharacterized.<h4>Results</h4>In this study, we proposed a novel approach for network-based characterization of disease-disease relationships in terms of drugs and therapeutic targets. We performed large-scale analyses of omics data and molecular interaction networks for 79 diseases, including adrenoleukodystrophy, leukaemia, Alzheimer's disease, asthma, atopic dermatitis, breast cancer, cystic fibrosis and inflammatory bowel disease. We quantified disease-disease similarities based on proximities of abnormally expressed genes in various molecular networks, and showed that similarities between diseases could be explained by characteristic molecular network topologies. Furthermore, we developed a kernel matrix regression algorithm to predict the commonalities of drugs and therapeutic targets among diseases. Our comprehensive prediction strategy indicated many new associations among phenotypically diverse diseases.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2020,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa439"
+  },
+  {
+    "id": "10.1093/bioinformatics/btaa474",
+    "title": "BIRD: identifying cell doublets via biallelic expression from single cells",
+    "authors": [
+      "Wainer-Katsir K",
+      "Linial M"
+    ],
+    "abstract": "<h4>Summary</h4>Current technologies for single-cell transcriptomics allow thousands of cells to be analyzed in a single experiment. The increased scale of these methods raises the risk of cell doublets contamination. Available tools and algorithms for identifying doublets and estimating their occurrence in single-cell experimental data focus on doublets of different species, cell types or individuals. In this study, we analyze transcriptomic data from single cells having an identical genetic background. We claim that the ratio of monoallelic to biallelic expression provides a discriminating power toward doublets' identification. We present a pipeline called BIallelic Ratio for Doublets (BIRD) that relies on heterologous genetic variations, from single-cell RNA sequencing. For each dataset, doublets were artificially created from the actual data and used to train a predictive model. BIRD was applied on Smart-seq data from 163 primary fibroblast single cells. The model achieved 100% accuracy in annotating the randomly simulated doublets. Bonafide doublets were verified based on a biallelic expression signal amongst X-chromosome of female fibroblasts. Data from 10X Genomics microfluidics of human peripheral blood cells achieved in average 83% (±3.7%) accuracy, and an area under the curve of 0.88 (±0.04) for a collection of ∼13 300 single cells. BIRD addresses instances of doublets, which were formed from cell mixtures of identical genetic background and cell identity. Maximal performance is achieved for high-coverage data from Smart-seq. Success in identifying doublets is data specific which varies according to the experimental methodology, genomic diversity between haplotypes, sequence coverage and depth.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2020,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa474"
+  },
+  {
+    "id": "10.1093/bioinformatics/btaa444",
+    "title": "FastMulRFS: fast and accurate species tree estimation under generic gene duplication and loss models",
+    "authors": [
+      "Molloy EK",
+      "Warnow T"
+    ],
+    "abstract": "<h4>Motivation</h4>Species tree estimation is a basic part of biological research but can be challenging because of gene duplication and loss (GDL), which results in genes that can appear more than once in a given genome. All common approaches in phylogenomic studies either reduce available data or are error-prone, and thus, scalable methods that do not discard data and have high accuracy on large heterogeneous datasets are needed.<h4>Results</h4>We present FastMulRFS, a polynomial-time method for estimating species trees without knowledge of orthology. We prove that FastMulRFS is statistically consistent under a generic model of GDL when adversarial GDL does not occur. Our extensive simulation study shows that FastMulRFS matches the accuracy of MulRF (which tries to solve the same optimization problem) and has better accuracy than prior methods, including ASTRAL-multi (the only method to date that has been proven statistically consistent under GDL), while being much faster than both methods.<h4>Availability and impementation</h4>FastMulRFS is available on Github (https://github.com/ekmolloy/fastmulrfs).<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2020,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa444"
+  },
+  {
+    "id": "10.1093/bioinformatics/btaa454",
+    "title": "The string decomposition problem and its applications to centromere analysis and assembly",
+    "authors": [
+      "Dvorkina T",
+      "Bzikadze AV",
+      "Pevzner PA"
+    ],
+    "abstract": "<h4>Motivation</h4>Recent attempts to assemble extra-long tandem repeats (such as centromeres) faced the challenge of translating long error-prone reads from the nucleotide alphabet into the alphabet of repeat units. Human centromeres represent a particularly complex type of high-order repeats (HORs) formed by chromosome-specific monomers. Given a set of all human monomers, translating a read from a centromere into the monomer alphabet is modeled as the String Decomposition Problem. The accurate translation of reads into the monomer alphabet turns the notoriously difficult problem of assembling centromeres from reads (in the nucleotide alphabet) into a more tractable problem of assembling centromeres from translated reads.<h4>Results</h4>We describe a StringDecomposer (SD) algorithm for solving this problem, benchmark it on the set of long error-prone Oxford Nanopore reads generated by the Telomere-to-Telomere consortium and identify a novel (rare) monomer that extends the set of known X-chromosome specific monomers. Our identification of a novel monomer emphasizes the importance of identification of all (even rare) monomers for future centromere assembly efforts and evolutionary studies. To further analyze novel monomers, we applied SD to the set of recently generated long accurate Pacific Biosciences HiFi reads. This analysis revealed that the set of known human monomers and HORs remains incomplete. SD opens a possibility to generate a complete set of human monomers and HORs for using in the ongoing efforts to generate the complete assembly of the human genome.<h4>Availability and implementation</h4>StringDecomposer is publicly available on https://github.com/ablab/stringdecomposer.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2020,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa454"
+  },
+  {
+    "id": "10.1093/bioinformatics/btaa336",
+    "title": "Boosting the accuracy of protein secondary structure prediction through nearest neighbor search and method hybridization",
+    "authors": [
+      "Krieger S",
+      "Kececioglu J"
+    ],
+    "abstract": "<h4>Motivation</h4>Protein secondary structure prediction is a fundamental precursor to many bioinformatics tasks. Nearly all state-of-the-art tools when computing their secondary structure prediction do not explicitly leverage the vast number of proteins whose structure is known. Leveraging this additional information in a so-called template-based method has the potential to significantly boost prediction accuracy.<h4>Method</h4>We present a new hybrid approach to secondary structure prediction that gains the advantages of both template- and non-template-based methods. Our core template-based method is an algorithmic approach that uses metric-space nearest neighbor search over a template database of fixed-length amino acid words to determine estimated class-membership probabilities for each residue in the protein. These probabilities are then input to a dynamic programming algorithm that finds a physically valid maximum-likelihood prediction for the entire protein. Our hybrid approach exploits a novel accuracy estimator for our core method, which estimates the unknown true accuracy of its prediction, to discern when to switch between template- and non-template-based methods.<h4>Results</h4>On challenging CASP benchmarks, the resulting hybrid approach boosts the state-of-the-art Q8 accuracy by more than 2-10%, and Q3 accuracy by more than 1-3%, yielding the most accurate method currently available for both 3- and 8-state secondary structure prediction.<h4>Availability and implementation</h4>A preliminary implementation in a new tool we call Nnessy is available free for non-commercial use at http://nnessy.cs.arizona.edu.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2020,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa336"
+  },
+  {
+    "id": "10.1093/bioinformatics/btaa436",
+    "title": "Deep multiple instance learning classifies subtissue locations in mass spectrometry images from tissue-level annotations",
+    "authors": [
+      "Guo D",
+      "Föll MC",
+      "Volkmann V",
+      "Enderle-Ammour K",
+      "Bronsert P",
+      "Schilling O",
+      "Vitek O"
+    ],
+    "abstract": "<h4>Motivation</h4>Mass spectrometry imaging (MSI) characterizes the molecular composition of tissues at spatial resolution, and has a strong potential for distinguishing tissue types, or disease states. This can be achieved by supervised classification, which takes as input MSI spectra, and assigns class labels to subtissue locations. Unfortunately, developing such classifiers is hindered by the limited availability of training sets with subtissue labels as the ground truth. Subtissue labeling is prohibitively expensive, and only rough annotations of the entire tissues are typically available. Classifiers trained on data with approximate labels have sub-optimal performance.<h4>Results</h4>To alleviate this challenge, we contribute a semi-supervised approach mi-CNN. mi-CNN implements multiple instance learning with a convolutional neural network (CNN). The multiple instance aspect enables weak supervision from tissue-level annotations when classifying subtissue locations. The convolutional architecture of the CNN captures contextual dependencies between the spectral features. Evaluations on simulated and experimental datasets demonstrated that mi-CNN improved the subtissue classification as compared to traditional classifiers. We propose mi-CNN as an important step toward accurate subtissue classification in MSI, enabling rapid distinction between tissue types and disease states.<h4>Availability and implementation</h4>The data and code are available at https://github.com/Vitek-Lab/mi-CNN_MSI.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2020,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa436"
+  },
+  {
+    "id": "10.1093/bioinformatics/btaa466",
+    "title": "Benchmarking gene ontology function predictions using negative annotations",
+    "authors": [
+      "Warwick Vesztrocy A",
+      "Dessimoz C"
+    ],
+    "abstract": "<h4>Motivation</h4>With the ever-increasing number and diversity of sequenced species, the challenge to characterize genes with functional information is even more important. In most species, this characterization almost entirely relies on automated electronic methods. As such, it is critical to benchmark the various methods. The Critical Assessment of protein Function Annotation algorithms (CAFA) series of community experiments provide the most comprehensive benchmark, with a time-delayed analysis leveraging newly curated experimentally supported annotations. However, the definition of a false positive in CAFA has not fully accounted for the open world assumption (OWA), leading to a systematic underestimation of precision. The main reason for this limitation is the relative paucity of negative experimental annotations.<h4>Results</h4>This article introduces a new, OWA-compliant, benchmark based on a balanced test set of positive and negative annotations. The negative annotations are derived from expert-curated annotations of protein families on phylogenetic trees. This approach results in a large increase in the average information content of negative annotations. The benchmark has been tested using the naïve and BLAST baseline methods, as well as two orthology-based methods. This new benchmark could complement existing ones in future CAFA experiments.<h4>Availability and implementation</h4>All data, as well as code used for analysis, is available from https://lab.dessimoz.org/20_not.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2020,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa466"
+  },
+  {
+    "id": "10.1093/bioinformatics/btaa465",
+    "title": "Inference of population admixture network from local gene genealogies: a coalescent-based maximum likelihood approach",
+    "authors": [
+      "Wu Y"
+    ],
+    "abstract": "<h4>Motivation</h4>Population admixture is an important subject in population genetics. Inferring population demographic history with admixture under the so-called admixture network model from population genetic data is an established problem in genetics. Existing admixture network inference approaches work with single genetic polymorphisms. While these methods are usually very fast, they do not fully utilize the information [e.g. linkage disequilibrium (LD)] contained in population genetic data.<h4>Results</h4>In this article, we develop a new admixture network inference method called GTmix. Different from existing methods, GTmix works with local gene genealogies that can be inferred from population haplotypes. Local gene genealogies represent the evolutionary history of sampled haplotypes and contain the LD information. GTmix performs coalescent-based maximum likelihood inference of admixture networks with inferred local genealogies based on the well-known multispecies coalescent (MSC) model. GTmix utilizes various techniques to speed up the likelihood computation on the MSC model and the optimal network search. Our simulations show that GTmix can infer more accurate admixture networks with much smaller data than existing methods, even when these existing methods are given much larger data. GTmix is reasonably efficient and can analyze population genetic datasets of current interests.<h4>Availability and implementation</h4>The program GTmix is available for download at: https://github.com/yufengwudcs/GTmix.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2020,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa465"
+  },
+  {
+    "id": "10.1093/bioinformatics/btaa434",
+    "title": "Identifying diagnosis-specific genotype-phenotype associations via joint multitask sparse canonical correlation analysis and classification",
+    "authors": [
+      "Du L",
+      "Liu F",
+      "Liu K",
+      "Yao X",
+      "Risacher SL",
+      "Han J",
+      "Guo L",
+      "Saykin AJ",
+      "Shen L"
+    ],
+    "abstract": "<h4>Motivation</h4>Brain imaging genetics studies the complex associations between genotypic data such as single nucleotide polymorphisms (SNPs) and imaging quantitative traits (QTs). The neurodegenerative disorders usually exhibit the diversity and heterogeneity, originating from which different diagnostic groups might carry distinct imaging QTs, SNPs and their interactions. Sparse canonical correlation analysis (SCCA) is widely used to identify bi-multivariate genotype-phenotype associations. However, most existing SCCA methods are unsupervised, leading to an inability to identify diagnosis-specific genotype-phenotype associations.<h4>Results</h4>In this article, we propose a new joint multitask learning method, named MT-SCCALR, which absorbs the merits of both SCCA and logistic regression. MT-SCCALR learns genotype-phenotype associations of multiple tasks jointly, with each task focusing on identifying one diagnosis-specific genotype-phenotype pattern. Meanwhile, MT-SCCALR cannot only select relevant SNPs and imaging QTs for each diagnostic group alone, but also allows the selection of those shared by multiple diagnostic groups. We derive an efficient optimization algorithm whose convergence to a local optimum is guaranteed. Compared with two state-of-the-art methods, MT-SCCALR yields better or similar canonical correlation coefficients and classification performances. In addition, it owns much better discriminative canonical weight patterns of great interest than competitors. This demonstrates the power and capability of MTSCCAR in identifying diagnostically heterogeneous genotype-phenotype patterns, which would be helpful to understand the pathophysiology of brain disorders.<h4>Availability and implementation</h4>The software is publicly available at https://github.com/dulei323/MTSCCALR.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2020,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa434"
+  },
+  {
+    "id": "10.1093/bioinformatics/btaa470",
+    "title": "Copy number evolution with weighted aberrations in cancer",
+    "authors": [
+      "Zeira R",
+      "Raphael BJ"
+    ],
+    "abstract": "<h4>Motivation</h4>Copy number aberrations (CNAs), which delete or amplify large contiguous segments of the genome, are a common type of somatic mutation in cancer. Copy number profiles, representing the number of copies of each region of a genome, are readily obtained from whole-genome sequencing or microarrays. However, modeling copy number evolution is a substantial challenge, because different CNAs may overlap with one another on the genome. A recent popular model for copy number evolution is the copy number distance (CND), defined as the length of a shortest sequence of deletions and amplifications of contiguous segments that transforms one profile into the other. In the CND, all events contribute equally; however, it is well known that rates of CNAs vary by length, genomic position and type (amplification versus deletion).<h4>Results</h4>We introduce a weighted CND that allows events to have varying weights, or probabilities, based on their length, position and type. We derive an efficient algorithm to compute the weighted CND as well as the associated transformation. This algorithm is based on the observation that the constraint matrix of the underlying optimization problem is totally unimodular. We show that the weighted CND improves phylogenetic reconstruction on simulated data where CNAs occur with varying probabilities, aids in the derivation of phylogenies from ultra-low-coverage single-cell DNA sequencing data and helps estimate CNA rates in a large pan-cancer dataset.<h4>Availability and implementation</h4>Code is available at https://github.com/raphael-group/WCND.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2020,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa470"
+  },
+  {
     "id": "10.1093/bioinformatics/btaa505",
     "title": "CRISPRL and: Interpretable large-scale inference of DNA repair landscape based on a spectral approach",
     "authors": [
@@ -159,162 +315,6 @@
     "conference": "ismb",
     "year": 2020,
     "paper_url": "https://doi.org/10.1093/bioinformatics/btaa317"
-  },
-  {
-    "id": "10.1093/bioinformatics/btaa489",
-    "title": "Phylogenetic double placement of mixed samples",
-    "authors": [
-      "Balaban M",
-      "Mirarab S"
-    ],
-    "abstract": "<h4>Motivation</h4>Consider a simple computational problem. The inputs are (i) the set of mixed reads generated from a sample that combines two organisms and (ii) separate sets of reads for several reference genomes of known origins. The goal is to find the two organisms that constitute the mixed sample. When constituents are absent from the reference set, we seek to phylogenetically position them with respect to the underlying tree of the reference species. This simple yet fundamental problem (which we call phylogenetic double-placement) has enjoyed surprisingly little attention in the literature. As genome skimming (low-pass sequencing of genomes at low coverage, precluding assembly) becomes more prevalent, this problem finds wide-ranging applications in areas as varied as biodiversity research, food production and provenance, and evolutionary reconstruction.<h4>Results</h4>We introduce a model that relates distances between a mixed sample and reference species to the distances between constituents and reference species. Our model is based on Jaccard indices computed between each sample represented as k-mer sets. The model, built on several assumptions and approximations, allows us to formalize the phylogenetic double-placement problem as a non-convex optimization problem that decomposes mixture distances and performs phylogenetic placement simultaneously. Using a variety of techniques, we are able to solve this optimization problem numerically. We test the resulting method, called MIxed Sample Analysis tool (MISA), on a varied set of simulated and biological datasets. Despite all the assumptions used, the method performs remarkably well in practice.<h4>Availability and implementation</h4>The software and data are available at https://github.com/balabanmetin/misa and https://github.com/balabanmetin/misa-data.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2020,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa489"
-  },
-  {
-    "id": "10.1093/bioinformatics/btaa439",
-    "title": "Network-based characterization of disease-disease relationships in terms of drugs and therapeutic targets",
-    "authors": [
-      "Iida M",
-      "Iwata M",
-      "Yamanishi Y"
-    ],
-    "abstract": "<h4>Motivation</h4>Disease states are distinguished from each other in terms of differing clinical phenotypes, but characteristic molecular features are often common to various diseases. Similarities between diseases can be explained by characteristic gene expression patterns. However, most disease-disease relationships remain uncharacterized.<h4>Results</h4>In this study, we proposed a novel approach for network-based characterization of disease-disease relationships in terms of drugs and therapeutic targets. We performed large-scale analyses of omics data and molecular interaction networks for 79 diseases, including adrenoleukodystrophy, leukaemia, Alzheimer's disease, asthma, atopic dermatitis, breast cancer, cystic fibrosis and inflammatory bowel disease. We quantified disease-disease similarities based on proximities of abnormally expressed genes in various molecular networks, and showed that similarities between diseases could be explained by characteristic molecular network topologies. Furthermore, we developed a kernel matrix regression algorithm to predict the commonalities of drugs and therapeutic targets among diseases. Our comprehensive prediction strategy indicated many new associations among phenotypically diverse diseases.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2020,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa439"
-  },
-  {
-    "id": "10.1093/bioinformatics/btaa474",
-    "title": "BIRD: identifying cell doublets via biallelic expression from single cells",
-    "authors": [
-      "Wainer-Katsir K",
-      "Linial M"
-    ],
-    "abstract": "<h4>Summary</h4>Current technologies for single-cell transcriptomics allow thousands of cells to be analyzed in a single experiment. The increased scale of these methods raises the risk of cell doublets contamination. Available tools and algorithms for identifying doublets and estimating their occurrence in single-cell experimental data focus on doublets of different species, cell types or individuals. In this study, we analyze transcriptomic data from single cells having an identical genetic background. We claim that the ratio of monoallelic to biallelic expression provides a discriminating power toward doublets' identification. We present a pipeline called BIallelic Ratio for Doublets (BIRD) that relies on heterologous genetic variations, from single-cell RNA sequencing. For each dataset, doublets were artificially created from the actual data and used to train a predictive model. BIRD was applied on Smart-seq data from 163 primary fibroblast single cells. The model achieved 100% accuracy in annotating the randomly simulated doublets. Bonafide doublets were verified based on a biallelic expression signal amongst X-chromosome of female fibroblasts. Data from 10X Genomics microfluidics of human peripheral blood cells achieved in average 83% (±3.7%) accuracy, and an area under the curve of 0.88 (±0.04) for a collection of ∼13 300 single cells. BIRD addresses instances of doublets, which were formed from cell mixtures of identical genetic background and cell identity. Maximal performance is achieved for high-coverage data from Smart-seq. Success in identifying doublets is data specific which varies according to the experimental methodology, genomic diversity between haplotypes, sequence coverage and depth.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2020,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa474"
-  },
-  {
-    "id": "10.1093/bioinformatics/btaa444",
-    "title": "FastMulRFS: fast and accurate species tree estimation under generic gene duplication and loss models",
-    "authors": [
-      "Molloy EK",
-      "Warnow T"
-    ],
-    "abstract": "<h4>Motivation</h4>Species tree estimation is a basic part of biological research but can be challenging because of gene duplication and loss (GDL), which results in genes that can appear more than once in a given genome. All common approaches in phylogenomic studies either reduce available data or are error-prone, and thus, scalable methods that do not discard data and have high accuracy on large heterogeneous datasets are needed.<h4>Results</h4>We present FastMulRFS, a polynomial-time method for estimating species trees without knowledge of orthology. We prove that FastMulRFS is statistically consistent under a generic model of GDL when adversarial GDL does not occur. Our extensive simulation study shows that FastMulRFS matches the accuracy of MulRF (which tries to solve the same optimization problem) and has better accuracy than prior methods, including ASTRAL-multi (the only method to date that has been proven statistically consistent under GDL), while being much faster than both methods.<h4>Availability and impementation</h4>FastMulRFS is available on Github (https://github.com/ekmolloy/fastmulrfs).<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2020,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa444"
-  },
-  {
-    "id": "10.1093/bioinformatics/btaa454",
-    "title": "The string decomposition problem and its applications to centromere analysis and assembly",
-    "authors": [
-      "Dvorkina T",
-      "Bzikadze AV",
-      "Pevzner PA"
-    ],
-    "abstract": "<h4>Motivation</h4>Recent attempts to assemble extra-long tandem repeats (such as centromeres) faced the challenge of translating long error-prone reads from the nucleotide alphabet into the alphabet of repeat units. Human centromeres represent a particularly complex type of high-order repeats (HORs) formed by chromosome-specific monomers. Given a set of all human monomers, translating a read from a centromere into the monomer alphabet is modeled as the String Decomposition Problem. The accurate translation of reads into the monomer alphabet turns the notoriously difficult problem of assembling centromeres from reads (in the nucleotide alphabet) into a more tractable problem of assembling centromeres from translated reads.<h4>Results</h4>We describe a StringDecomposer (SD) algorithm for solving this problem, benchmark it on the set of long error-prone Oxford Nanopore reads generated by the Telomere-to-Telomere consortium and identify a novel (rare) monomer that extends the set of known X-chromosome specific monomers. Our identification of a novel monomer emphasizes the importance of identification of all (even rare) monomers for future centromere assembly efforts and evolutionary studies. To further analyze novel monomers, we applied SD to the set of recently generated long accurate Pacific Biosciences HiFi reads. This analysis revealed that the set of known human monomers and HORs remains incomplete. SD opens a possibility to generate a complete set of human monomers and HORs for using in the ongoing efforts to generate the complete assembly of the human genome.<h4>Availability and implementation</h4>StringDecomposer is publicly available on https://github.com/ablab/stringdecomposer.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2020,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa454"
-  },
-  {
-    "id": "10.1093/bioinformatics/btaa336",
-    "title": "Boosting the accuracy of protein secondary structure prediction through nearest neighbor search and method hybridization",
-    "authors": [
-      "Krieger S",
-      "Kececioglu J"
-    ],
-    "abstract": "<h4>Motivation</h4>Protein secondary structure prediction is a fundamental precursor to many bioinformatics tasks. Nearly all state-of-the-art tools when computing their secondary structure prediction do not explicitly leverage the vast number of proteins whose structure is known. Leveraging this additional information in a so-called template-based method has the potential to significantly boost prediction accuracy.<h4>Method</h4>We present a new hybrid approach to secondary structure prediction that gains the advantages of both template- and non-template-based methods. Our core template-based method is an algorithmic approach that uses metric-space nearest neighbor search over a template database of fixed-length amino acid words to determine estimated class-membership probabilities for each residue in the protein. These probabilities are then input to a dynamic programming algorithm that finds a physically valid maximum-likelihood prediction for the entire protein. Our hybrid approach exploits a novel accuracy estimator for our core method, which estimates the unknown true accuracy of its prediction, to discern when to switch between template- and non-template-based methods.<h4>Results</h4>On challenging CASP benchmarks, the resulting hybrid approach boosts the state-of-the-art Q8 accuracy by more than 2-10%, and Q3 accuracy by more than 1-3%, yielding the most accurate method currently available for both 3- and 8-state secondary structure prediction.<h4>Availability and implementation</h4>A preliminary implementation in a new tool we call Nnessy is available free for non-commercial use at http://nnessy.cs.arizona.edu.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2020,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa336"
-  },
-  {
-    "id": "10.1093/bioinformatics/btaa436",
-    "title": "Deep multiple instance learning classifies subtissue locations in mass spectrometry images from tissue-level annotations",
-    "authors": [
-      "Guo D",
-      "Föll MC",
-      "Volkmann V",
-      "Enderle-Ammour K",
-      "Bronsert P",
-      "Schilling O",
-      "Vitek O"
-    ],
-    "abstract": "<h4>Motivation</h4>Mass spectrometry imaging (MSI) characterizes the molecular composition of tissues at spatial resolution, and has a strong potential for distinguishing tissue types, or disease states. This can be achieved by supervised classification, which takes as input MSI spectra, and assigns class labels to subtissue locations. Unfortunately, developing such classifiers is hindered by the limited availability of training sets with subtissue labels as the ground truth. Subtissue labeling is prohibitively expensive, and only rough annotations of the entire tissues are typically available. Classifiers trained on data with approximate labels have sub-optimal performance.<h4>Results</h4>To alleviate this challenge, we contribute a semi-supervised approach mi-CNN. mi-CNN implements multiple instance learning with a convolutional neural network (CNN). The multiple instance aspect enables weak supervision from tissue-level annotations when classifying subtissue locations. The convolutional architecture of the CNN captures contextual dependencies between the spectral features. Evaluations on simulated and experimental datasets demonstrated that mi-CNN improved the subtissue classification as compared to traditional classifiers. We propose mi-CNN as an important step toward accurate subtissue classification in MSI, enabling rapid distinction between tissue types and disease states.<h4>Availability and implementation</h4>The data and code are available at https://github.com/Vitek-Lab/mi-CNN_MSI.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2020,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa436"
-  },
-  {
-    "id": "10.1093/bioinformatics/btaa466",
-    "title": "Benchmarking gene ontology function predictions using negative annotations",
-    "authors": [
-      "Warwick Vesztrocy A",
-      "Dessimoz C"
-    ],
-    "abstract": "<h4>Motivation</h4>With the ever-increasing number and diversity of sequenced species, the challenge to characterize genes with functional information is even more important. In most species, this characterization almost entirely relies on automated electronic methods. As such, it is critical to benchmark the various methods. The Critical Assessment of protein Function Annotation algorithms (CAFA) series of community experiments provide the most comprehensive benchmark, with a time-delayed analysis leveraging newly curated experimentally supported annotations. However, the definition of a false positive in CAFA has not fully accounted for the open world assumption (OWA), leading to a systematic underestimation of precision. The main reason for this limitation is the relative paucity of negative experimental annotations.<h4>Results</h4>This article introduces a new, OWA-compliant, benchmark based on a balanced test set of positive and negative annotations. The negative annotations are derived from expert-curated annotations of protein families on phylogenetic trees. This approach results in a large increase in the average information content of negative annotations. The benchmark has been tested using the naïve and BLAST baseline methods, as well as two orthology-based methods. This new benchmark could complement existing ones in future CAFA experiments.<h4>Availability and implementation</h4>All data, as well as code used for analysis, is available from https://lab.dessimoz.org/20_not.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2020,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa466"
-  },
-  {
-    "id": "10.1093/bioinformatics/btaa465",
-    "title": "Inference of population admixture network from local gene genealogies: a coalescent-based maximum likelihood approach",
-    "authors": [
-      "Wu Y"
-    ],
-    "abstract": "<h4>Motivation</h4>Population admixture is an important subject in population genetics. Inferring population demographic history with admixture under the so-called admixture network model from population genetic data is an established problem in genetics. Existing admixture network inference approaches work with single genetic polymorphisms. While these methods are usually very fast, they do not fully utilize the information [e.g. linkage disequilibrium (LD)] contained in population genetic data.<h4>Results</h4>In this article, we develop a new admixture network inference method called GTmix. Different from existing methods, GTmix works with local gene genealogies that can be inferred from population haplotypes. Local gene genealogies represent the evolutionary history of sampled haplotypes and contain the LD information. GTmix performs coalescent-based maximum likelihood inference of admixture networks with inferred local genealogies based on the well-known multispecies coalescent (MSC) model. GTmix utilizes various techniques to speed up the likelihood computation on the MSC model and the optimal network search. Our simulations show that GTmix can infer more accurate admixture networks with much smaller data than existing methods, even when these existing methods are given much larger data. GTmix is reasonably efficient and can analyze population genetic datasets of current interests.<h4>Availability and implementation</h4>The program GTmix is available for download at: https://github.com/yufengwudcs/GTmix.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2020,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa465"
-  },
-  {
-    "id": "10.1093/bioinformatics/btaa434",
-    "title": "Identifying diagnosis-specific genotype-phenotype associations via joint multitask sparse canonical correlation analysis and classification",
-    "authors": [
-      "Du L",
-      "Liu F",
-      "Liu K",
-      "Yao X",
-      "Risacher SL",
-      "Han J",
-      "Guo L",
-      "Saykin AJ",
-      "Shen L"
-    ],
-    "abstract": "<h4>Motivation</h4>Brain imaging genetics studies the complex associations between genotypic data such as single nucleotide polymorphisms (SNPs) and imaging quantitative traits (QTs). The neurodegenerative disorders usually exhibit the diversity and heterogeneity, originating from which different diagnostic groups might carry distinct imaging QTs, SNPs and their interactions. Sparse canonical correlation analysis (SCCA) is widely used to identify bi-multivariate genotype-phenotype associations. However, most existing SCCA methods are unsupervised, leading to an inability to identify diagnosis-specific genotype-phenotype associations.<h4>Results</h4>In this article, we propose a new joint multitask learning method, named MT-SCCALR, which absorbs the merits of both SCCA and logistic regression. MT-SCCALR learns genotype-phenotype associations of multiple tasks jointly, with each task focusing on identifying one diagnosis-specific genotype-phenotype pattern. Meanwhile, MT-SCCALR cannot only select relevant SNPs and imaging QTs for each diagnostic group alone, but also allows the selection of those shared by multiple diagnostic groups. We derive an efficient optimization algorithm whose convergence to a local optimum is guaranteed. Compared with two state-of-the-art methods, MT-SCCALR yields better or similar canonical correlation coefficients and classification performances. In addition, it owns much better discriminative canonical weight patterns of great interest than competitors. This demonstrates the power and capability of MTSCCAR in identifying diagnostically heterogeneous genotype-phenotype patterns, which would be helpful to understand the pathophysiology of brain disorders.<h4>Availability and implementation</h4>The software is publicly available at https://github.com/dulei323/MTSCCALR.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2020,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa434"
-  },
-  {
-    "id": "10.1093/bioinformatics/btaa470",
-    "title": "Copy number evolution with weighted aberrations in cancer",
-    "authors": [
-      "Zeira R",
-      "Raphael BJ"
-    ],
-    "abstract": "<h4>Motivation</h4>Copy number aberrations (CNAs), which delete or amplify large contiguous segments of the genome, are a common type of somatic mutation in cancer. Copy number profiles, representing the number of copies of each region of a genome, are readily obtained from whole-genome sequencing or microarrays. However, modeling copy number evolution is a substantial challenge, because different CNAs may overlap with one another on the genome. A recent popular model for copy number evolution is the copy number distance (CND), defined as the length of a shortest sequence of deletions and amplifications of contiguous segments that transforms one profile into the other. In the CND, all events contribute equally; however, it is well known that rates of CNAs vary by length, genomic position and type (amplification versus deletion).<h4>Results</h4>We introduce a weighted CND that allows events to have varying weights, or probabilities, based on their length, position and type. We derive an efficient algorithm to compute the weighted CND as well as the associated transformation. This algorithm is based on the observation that the constraint matrix of the underlying optimization problem is totally unimodular. We show that the weighted CND improves phylogenetic reconstruction on simulated data where CNAs occur with varying probabilities, aids in the derivation of phylogenies from ultra-low-coverage single-cell DNA sequencing data and helps estimate CNA rates in a large pan-cancer dataset.<h4>Availability and implementation</h4>Code is available at https://github.com/raphael-group/WCND.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2020,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa470"
   },
   {
     "id": "10.1093/bioinformatics/btaa506",
@@ -491,6 +491,169 @@
     "paper_url": "https://doi.org/10.1093/bioinformatics/btaa464"
   },
   {
+    "id": "10.1093/bioinformatics/btaa433",
+    "title": "Cancer mutational signatures representation by large-scale context embedding",
+    "authors": [
+      "Zhang Y",
+      "Xiao Y",
+      "Yang M",
+      "Ma J"
+    ],
+    "abstract": "<h4>Motivation</h4>The accumulation of somatic mutations plays critical roles in cancer development and progression. However, the global patterns of somatic mutations, especially non-coding mutations, and their roles in defining molecular subtypes of cancer have not been well characterized due to the computational challenges in analysing the complex mutational patterns.<h4>Results</h4>Here, we develop a new algorithm, called MutSpace, to effectively extract patient-specific mutational features using an embedding framework for larger sequence context. Our method is motivated by the observation that the mutation rate at megabase scale and the local mutational patterns jointly contribute to distinguishing cancer subtypes, both of which can be simultaneously captured by MutSpace. Simulation evaluations show that MutSpace can effectively characterize mutational features from known patient subgroups and achieve superior performance compared with previous methods. As a proof-of-principle, we apply MutSpace to 560 breast cancer patient samples and demonstrate that our method achieves high accuracy in subtype identification. In addition, the learned embeddings from MutSpace reflect intrinsic patterns of breast cancer subtypes and other features of genome structure and function. MutSpace is a promising new framework to better understand cancer heterogeneity based on somatic mutations.<h4>Availability and implementation</h4>Source code of MutSpace can be accessed at: https://github.com/ma-compbio/MutSpace.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2020,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa433"
+  },
+  {
+    "id": "10.1093/bioinformatics/btaa456",
+    "title": "Graph neural representational learning of RNA secondary structures for predicting RNA-protein interactions",
+    "authors": [
+      "Yan Z",
+      "Hamilton WL",
+      "Blanchette M"
+    ],
+    "abstract": "<h4>Motivation</h4>RNA-protein interactions are key effectors of post-transcriptional regulation. Significant experimental and bioinformatics efforts have been expended on characterizing protein binding mechanisms on the molecular level, and on highlighting the sequence and structural traits of RNA that impact the binding specificity for different proteins. Yet our ability to predict these interactions in silico remains relatively poor.<h4>Results</h4>In this study, we introduce RPI-Net, a graph neural network approach for RNA-protein interaction prediction. RPI-Net learns and exploits a graph representation of RNA molecules, yielding significant performance gains over existing state-of-the-art approaches. We also introduce an approach to rectify an important type of sequence bias caused by the RNase T1 enzyme used in many CLIP-Seq experiments, and we show that correcting this bias is essential in order to learn meaningful predictors and properly evaluate their accuracy. Finally, we provide new approaches to interpret the trained models and extract simple, biologically interpretable representations of the learned sequence and structural motifs.<h4>Availability and implementation</h4>Source code can be accessed at https://www.github.com/HarveyYan/RNAonGraph.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2020,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa456"
+  },
+  {
+    "id": "10.1093/bioinformatics/btaa462",
+    "title": "Improved survival analysis by learning shared genomic information from pan-cancer data",
+    "authors": [
+      "Kim S",
+      "Kim K",
+      "Choe J",
+      "Lee I",
+      "Kang J"
+    ],
+    "abstract": "<h4>Motivation</h4>Recent advances in deep learning have offered solutions to many biomedical tasks. However, there remains a challenge in applying deep learning to survival analysis using human cancer transcriptome data. As the number of genes, the input variables of survival model, is larger than the amount of available cancer patient samples, deep-learning models are prone to overfitting. To address the issue, we introduce a new deep-learning architecture called VAECox. VAECox uses transfer learning and fine tuning.<h4>Results</h4>We pre-trained a variational autoencoder on all RNA-seq data in 20 TCGA datasets and transferred the trained weights to our survival prediction model. Then we fine-tuned the transferred weights during training the survival model on each dataset. Results show that our model outperformed other previous models such as Cox Proportional Hazard with LASSO and ridge penalty and Cox-nnet on the 7 of 10 TCGA datasets in terms of C-index. The results signify that the transferred information obtained from entire cancer transcriptome data helped our survival prediction model reduce overfitting and show robust performance in unseen cancer patient samples.<h4>Availability and implementation</h4>Our implementation of VAECox is available at https://github.com/dmis-lab/VAECox.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2020,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa462"
+  },
+  {
+    "id": "10.1093/bioinformatics/btaa461",
+    "title": "Interactive visualization and analysis of morphological skeletons of brain vasculature networks with VessMorphoVis",
+    "authors": [
+      "Abdellah M",
+      "Guerrero NR",
+      "Lapere S",
+      "Coggan JS",
+      "Keller D",
+      "Coste B",
+      "Dagar S",
+      "Courcol JD",
+      "Markram H",
+      "Schürmann F"
+    ],
+    "abstract": "<h4>Motivation</h4>Accurate morphological models of brain vasculature are key to modeling and simulating cerebral blood flow in realistic vascular networks. This in silico approach is fundamental to revealing the principles of neurovascular coupling. Validating those vascular morphologies entails performing certain visual analysis tasks that cannot be accomplished with generic visualization frameworks. This limitation has a substantial impact on the accuracy of the vascular models employed in the simulation.<h4>Results</h4>We present VessMorphoVis, an integrated suite of toolboxes for interactive visualization and analysis of vast brain vascular networks represented by morphological graphs segmented originally from imaging or microscopy stacks. Our workflow leverages the outstanding potentials of Blender, aiming to establish an integrated, extensible and domain-specific framework capable of interactive visualization, analysis, repair, high-fidelity meshing and high-quality rendering of vascular morphologies. Based on the initial feedback of the users, we anticipate that our framework will be an essential component in vascular modeling and simulation in the future, filling a gap that is at present largely unfulfilled.<h4>Availability and implementation</h4>VessMorphoVis is freely available under the GNU public license on Github at https://github.com/BlueBrain/VessMorphoVis. The morphology analysis, visualization, meshing and rendering modules are implemented as an add-on for Blender 2.8 based on its Python API (application programming interface). The add-on functionality is made available to users through an intuitive graphical user interface, as well as through exhaustive configuration files calling the API via a feature-rich command line interface running Blender in background mode.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2020,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa461"
+  },
+  {
+    "id": "10.1093/bioinformatics/btaa430",
+    "title": "PEDL: extracting protein-protein associations using deep language models and distant supervision",
+    "authors": [
+      "Weber L",
+      "Thobe K",
+      "Migueles Lozano OA",
+      "Wolf J",
+      "Leser U"
+    ],
+    "abstract": "<h4>Motivation</h4>A significant portion of molecular biology investigates signalling pathways and thus depends on an up-to-date and complete resource of functional protein-protein associations (PPAs) that constitute such pathways. Despite extensive curation efforts, major pathway databases are still notoriously incomplete. Relation extraction can help to gather such pathway information from biomedical publications. Current methods for extracting PPAs typically rely exclusively on rare manually labelled data which severely limits their performance.<h4>Results</h4>We propose PPA Extraction with Deep Language (PEDL), a method for predicting PPAs from text that combines deep language models and distant supervision. Due to the reliance on distant supervision, PEDL has access to an order of magnitude more training data than methods solely relying on manually labelled annotations. We introduce three different datasets for PPA prediction and evaluate PEDL for the two subtasks of predicting PPAs between two proteins, as well as identifying the text spans stating the PPA. We compared PEDL with a recently published state-of-the-art model and found that on average PEDL performs better in both tasks on all three datasets. An expert evaluation demonstrates that PEDL can be used to predict PPAs that are missing from major pathway databases and that it correctly identifies the text spans supporting the PPA.<h4>Availability and implementation</h4>PEDL is freely available at https://github.com/leonweber/pedl. The repository also includes scripts to generate the used datasets and to reproduce the experiments from this article.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2020,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa430"
+  },
+  {
+    "id": "10.1093/bioinformatics/btaa467",
+    "title": "Artificial-cell-type aware cell-type classification in CITE-seq",
+    "authors": [
+      "Lian Q",
+      "Xin H",
+      "Ma J",
+      "Konnikova L",
+      "Chen W",
+      "Gu J",
+      "Chen K"
+    ],
+    "abstract": "<h4>Motivation</h4>Cellular Indexing of Transcriptomes and Epitopes by sequencing (CITE-seq), couples the measurement of surface marker proteins with simultaneous sequencing of mRNA at single cell level, which brings accurate cell surface phenotyping to single-cell transcriptomics. Unfortunately, multiplets in CITE-seq datasets create artificial cell types (ACT) and complicate the automation of cell surface phenotyping.<h4>Results</h4>We propose CITE-sort, an artificial-cell-type aware surface marker clustering method for CITE-seq. CITE-sort is aware of and is robust to multiplet-induced ACT. We benchmarked CITE-sort with real and simulated CITE-seq datasets and compared CITE-sort against canonical clustering methods. We show that CITE-sort produces the best clustering performance across the board. CITE-sort not only accurately identifies real biological cell types (BCT) but also consistently and reliably separates multiplet-induced artificial-cell-type droplet clusters from real BCT droplet clusters. In addition, CITE-sort organizes its clustering process with a binary tree, which facilitates easy interpretation and verification of its clustering result and simplifies cell-type annotation with domain knowledge in CITE-seq.<h4>Availability and implementation</h4>http://github.com/QiuyuLian/CITE-sort.<h4>Supplementary information</h4>Supplementary data is available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2020,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa467"
+  },
+  {
+    "id": "10.1093/bioinformatics/btaa448",
+    "title": "Terminus enables the discovery of data-driven, robust transcript groups from RNA-seq data",
+    "authors": [
+      "Sarkar H",
+      "Srivastava A",
+      "Bravo HC",
+      "Love MI",
+      "Patro R"
+    ],
+    "abstract": "<h4>Motivation</h4>Advances in sequencing technology, inference algorithms and differential testing methodology have enabled transcript-level analysis of RNA-seq data. Yet, the inherent inferential uncertainty in transcript-level abundance estimation, even among the most accurate approaches, means that robust transcript-level analysis often remains a challenge. Conversely, gene-level analysis remains a common and robust approach for understanding RNA-seq data, but it coarsens the resulting analysis to the level of genes, even if the data strongly support specific transcript-level effects.<h4>Results</h4>We introduce a new data-driven approach for grouping together transcripts in an experiment based on their inferential uncertainty. Transcripts that share large numbers of ambiguously-mapping fragments with other transcripts, in complex patterns, often cannot have their abundances confidently estimated. Yet, the total transcriptional output of that group of transcripts will have greatly reduced inferential uncertainty, thus allowing more robust and confident downstream analysis. Our approach, implemented in the tool terminus, groups together transcripts in a data-driven manner allowing transcript-level analysis where it can be confidently supported, and deriving transcriptional groups where the inferential uncertainty is too high to support a transcript-level result.<h4>Availability and implementation</h4>Terminus is implemented in Rust, and is freely available and open source. It can be obtained from https://github.com/COMBINE-lab/Terminus.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2020,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa448"
+  },
+  {
+    "id": "10.1093/bioinformatics/btaa442",
+    "title": "AITL: Adversarial Inductive Transfer Learning with input and output space adaptation for pharmacogenomics",
+    "authors": [
+      "Sharifi-Noghabi H",
+      "Peng S",
+      "Zolotareva O",
+      "Collins CC",
+      "Ester M"
+    ],
+    "abstract": "<h4>Motivation</h4>The goal of pharmacogenomics is to predict drug response in patients using their single- or multi-omics data. A major challenge is that clinical data (i.e. patients) with drug response outcome is very limited, creating a need for transfer learning to bridge the gap between large pre-clinical pharmacogenomics datasets (e.g. cancer cell lines), as a source domain, and clinical datasets as a target domain. Two major discrepancies exist between pre-clinical and clinical datasets: (i) in the input space, the gene expression data due to difference in the basic biology, and (ii) in the output space, the different measures of the drug response. Therefore, training a computational model on cell lines and testing it on patients violates the i.i.d assumption that train and test data are from the same distribution.<h4>Results</h4>We propose Adversarial Inductive Transfer Learning (AITL), a deep neural network method for addressing discrepancies in input and output space between the pre-clinical and clinical datasets. AITL takes gene expression of patients and cell lines as the input, employs adversarial domain adaptation and multi-task learning to address these discrepancies, and predicts the drug response as the output. To the best of our knowledge, AITL is the first adversarial inductive transfer learning method to address both input and output discrepancies. Experimental results indicate that AITL outperforms state-of-the-art pharmacogenomics and transfer learning baselines and may guide precision oncology more accurately.<h4>Availability and implementation</h4>https://github.com/hosseinshn/AITL.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2020,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa442"
+  },
+  {
+    "id": "10.1093/bioinformatics/btaa435",
+    "title": "Weighted minimizer sampling improves long read mapping",
+    "authors": [
+      "Jain C",
+      "Rhie A",
+      "Zhang H",
+      "Chu C",
+      "Walenz BP",
+      "Koren S",
+      "Phillippy AM"
+    ],
+    "abstract": "<h4>Motivation</h4>In this era of exponential data growth, minimizer sampling has become a standard algorithmic technique for rapid genome sequence comparison. This technique yields a sub-linear representation of sequences, enabling their comparison in reduced space and time. A key property of the minimizer technique is that if two sequences share a substring of a specified length, then they can be guaranteed to have a matching minimizer. However, because the k-mer distribution in eukaryotic genomes is highly uneven, minimizer-based tools (e.g. Minimap2, Mashmap) opt to discard the most frequently occurring minimizers from the genome to avoid excessive false positives. By doing so, the underlying guarantee is lost and accuracy is reduced in repetitive genomic regions.<h4>Results</h4>We introduce a novel weighted-minimizer sampling algorithm. A unique feature of the proposed algorithm is that it performs minimizer sampling while considering a weight for each k-mer; i.e. the higher the weight of a k-mer, the more likely it is to be selected. By down-weighting frequently occurring k-mers, we are able to meet both objectives: (i) avoid excessive false-positive matches and (ii) maintain the minimizer match guarantee. We tested our algorithm, Winnowmap, using both simulated and real long-read data and compared it to a state-of-the-art long read mapper, Minimap2. Our results demonstrate a reduction in the mapping error-rate from 0.14% to 0.06% in the recently finished human X chromosome (154.3 Mbp), and from 3.6% to 0% within the highly repetitive X centromere (3.1 Mbp). Winnowmap improves mapping accuracy within repeats and achieves these results with sparser sampling, leading to better index compression and competitive runtimes.<h4>Availability and implementation</h4>Winnowmap is built on top of the Minimap2 codebase and is available at https://github.com/marbl/winnowmap.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2020,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa435"
+  },
+  {
+    "id": "10.1093/bioinformatics/btaa404",
+    "title": "Identifiability and experimental design in perturbation studies",
+    "authors": [
+      "Gross T",
+      "Blüthgen N"
+    ],
+    "abstract": "<h4>Motivation</h4>A common strategy to infer and quantify interactions between components of a biological system is to deduce them from the network's response to targeted perturbations. Such perturbation experiments are often challenging and costly. Therefore, optimizing the experimental design is essential to achieve a meaningful characterization of biological networks. However, it remains difficult to predict which combination of perturbations allows to infer specific interaction strengths in a given network topology. Yet, such a description of identifiability is necessary to select perturbations that maximize the number of inferable parameters.<h4>Results</h4>We show analytically that the identifiability of network parameters can be determined by an intuitive maximum-flow problem. Furthermore, we used the theory of matroids to describe identifiability relationships between sets of parameters in order to build identifiable effective network models. Collectively, these results allowed to device strategies for an optimal design of the perturbation experiments. We benchmarked these strategies on a database of human pathways. Remarkably, full network identifiability was achieved, on average, with less than a third of the perturbations that are needed in a random experimental design. Moreover, we determined perturbation combinations that additionally decreased experimental effort compared to single-target perturbations. In summary, we provide a framework that allows to infer a maximal number of interaction strengths with a minimal number of perturbation experiments.<h4>Availability and implementation</h4>IdentiFlow is available at github.com/GrossTor/IdentiFlow.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2020,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa404"
+  },
+  {
     "id": "10.1093/bioinformatics/btaa504",
     "title": "MutCombinator: identification of mutated peptides allowing combinatorial mutations using nucleotide-based graph search",
     "authors": [
@@ -661,169 +824,6 @@
     "conference": "ismb",
     "year": 2020,
     "paper_url": "https://doi.org/10.1093/bioinformatics/btaa446"
-  },
-  {
-    "id": "10.1093/bioinformatics/btaa433",
-    "title": "Cancer mutational signatures representation by large-scale context embedding",
-    "authors": [
-      "Zhang Y",
-      "Xiao Y",
-      "Yang M",
-      "Ma J"
-    ],
-    "abstract": "<h4>Motivation</h4>The accumulation of somatic mutations plays critical roles in cancer development and progression. However, the global patterns of somatic mutations, especially non-coding mutations, and their roles in defining molecular subtypes of cancer have not been well characterized due to the computational challenges in analysing the complex mutational patterns.<h4>Results</h4>Here, we develop a new algorithm, called MutSpace, to effectively extract patient-specific mutational features using an embedding framework for larger sequence context. Our method is motivated by the observation that the mutation rate at megabase scale and the local mutational patterns jointly contribute to distinguishing cancer subtypes, both of which can be simultaneously captured by MutSpace. Simulation evaluations show that MutSpace can effectively characterize mutational features from known patient subgroups and achieve superior performance compared with previous methods. As a proof-of-principle, we apply MutSpace to 560 breast cancer patient samples and demonstrate that our method achieves high accuracy in subtype identification. In addition, the learned embeddings from MutSpace reflect intrinsic patterns of breast cancer subtypes and other features of genome structure and function. MutSpace is a promising new framework to better understand cancer heterogeneity based on somatic mutations.<h4>Availability and implementation</h4>Source code of MutSpace can be accessed at: https://github.com/ma-compbio/MutSpace.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2020,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa433"
-  },
-  {
-    "id": "10.1093/bioinformatics/btaa456",
-    "title": "Graph neural representational learning of RNA secondary structures for predicting RNA-protein interactions",
-    "authors": [
-      "Yan Z",
-      "Hamilton WL",
-      "Blanchette M"
-    ],
-    "abstract": "<h4>Motivation</h4>RNA-protein interactions are key effectors of post-transcriptional regulation. Significant experimental and bioinformatics efforts have been expended on characterizing protein binding mechanisms on the molecular level, and on highlighting the sequence and structural traits of RNA that impact the binding specificity for different proteins. Yet our ability to predict these interactions in silico remains relatively poor.<h4>Results</h4>In this study, we introduce RPI-Net, a graph neural network approach for RNA-protein interaction prediction. RPI-Net learns and exploits a graph representation of RNA molecules, yielding significant performance gains over existing state-of-the-art approaches. We also introduce an approach to rectify an important type of sequence bias caused by the RNase T1 enzyme used in many CLIP-Seq experiments, and we show that correcting this bias is essential in order to learn meaningful predictors and properly evaluate their accuracy. Finally, we provide new approaches to interpret the trained models and extract simple, biologically interpretable representations of the learned sequence and structural motifs.<h4>Availability and implementation</h4>Source code can be accessed at https://www.github.com/HarveyYan/RNAonGraph.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2020,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa456"
-  },
-  {
-    "id": "10.1093/bioinformatics/btaa462",
-    "title": "Improved survival analysis by learning shared genomic information from pan-cancer data",
-    "authors": [
-      "Kim S",
-      "Kim K",
-      "Choe J",
-      "Lee I",
-      "Kang J"
-    ],
-    "abstract": "<h4>Motivation</h4>Recent advances in deep learning have offered solutions to many biomedical tasks. However, there remains a challenge in applying deep learning to survival analysis using human cancer transcriptome data. As the number of genes, the input variables of survival model, is larger than the amount of available cancer patient samples, deep-learning models are prone to overfitting. To address the issue, we introduce a new deep-learning architecture called VAECox. VAECox uses transfer learning and fine tuning.<h4>Results</h4>We pre-trained a variational autoencoder on all RNA-seq data in 20 TCGA datasets and transferred the trained weights to our survival prediction model. Then we fine-tuned the transferred weights during training the survival model on each dataset. Results show that our model outperformed other previous models such as Cox Proportional Hazard with LASSO and ridge penalty and Cox-nnet on the 7 of 10 TCGA datasets in terms of C-index. The results signify that the transferred information obtained from entire cancer transcriptome data helped our survival prediction model reduce overfitting and show robust performance in unseen cancer patient samples.<h4>Availability and implementation</h4>Our implementation of VAECox is available at https://github.com/dmis-lab/VAECox.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2020,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa462"
-  },
-  {
-    "id": "10.1093/bioinformatics/btaa461",
-    "title": "Interactive visualization and analysis of morphological skeletons of brain vasculature networks with VessMorphoVis",
-    "authors": [
-      "Abdellah M",
-      "Guerrero NR",
-      "Lapere S",
-      "Coggan JS",
-      "Keller D",
-      "Coste B",
-      "Dagar S",
-      "Courcol JD",
-      "Markram H",
-      "Schürmann F"
-    ],
-    "abstract": "<h4>Motivation</h4>Accurate morphological models of brain vasculature are key to modeling and simulating cerebral blood flow in realistic vascular networks. This in silico approach is fundamental to revealing the principles of neurovascular coupling. Validating those vascular morphologies entails performing certain visual analysis tasks that cannot be accomplished with generic visualization frameworks. This limitation has a substantial impact on the accuracy of the vascular models employed in the simulation.<h4>Results</h4>We present VessMorphoVis, an integrated suite of toolboxes for interactive visualization and analysis of vast brain vascular networks represented by morphological graphs segmented originally from imaging or microscopy stacks. Our workflow leverages the outstanding potentials of Blender, aiming to establish an integrated, extensible and domain-specific framework capable of interactive visualization, analysis, repair, high-fidelity meshing and high-quality rendering of vascular morphologies. Based on the initial feedback of the users, we anticipate that our framework will be an essential component in vascular modeling and simulation in the future, filling a gap that is at present largely unfulfilled.<h4>Availability and implementation</h4>VessMorphoVis is freely available under the GNU public license on Github at https://github.com/BlueBrain/VessMorphoVis. The morphology analysis, visualization, meshing and rendering modules are implemented as an add-on for Blender 2.8 based on its Python API (application programming interface). The add-on functionality is made available to users through an intuitive graphical user interface, as well as through exhaustive configuration files calling the API via a feature-rich command line interface running Blender in background mode.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2020,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa461"
-  },
-  {
-    "id": "10.1093/bioinformatics/btaa430",
-    "title": "PEDL: extracting protein-protein associations using deep language models and distant supervision",
-    "authors": [
-      "Weber L",
-      "Thobe K",
-      "Migueles Lozano OA",
-      "Wolf J",
-      "Leser U"
-    ],
-    "abstract": "<h4>Motivation</h4>A significant portion of molecular biology investigates signalling pathways and thus depends on an up-to-date and complete resource of functional protein-protein associations (PPAs) that constitute such pathways. Despite extensive curation efforts, major pathway databases are still notoriously incomplete. Relation extraction can help to gather such pathway information from biomedical publications. Current methods for extracting PPAs typically rely exclusively on rare manually labelled data which severely limits their performance.<h4>Results</h4>We propose PPA Extraction with Deep Language (PEDL), a method for predicting PPAs from text that combines deep language models and distant supervision. Due to the reliance on distant supervision, PEDL has access to an order of magnitude more training data than methods solely relying on manually labelled annotations. We introduce three different datasets for PPA prediction and evaluate PEDL for the two subtasks of predicting PPAs between two proteins, as well as identifying the text spans stating the PPA. We compared PEDL with a recently published state-of-the-art model and found that on average PEDL performs better in both tasks on all three datasets. An expert evaluation demonstrates that PEDL can be used to predict PPAs that are missing from major pathway databases and that it correctly identifies the text spans supporting the PPA.<h4>Availability and implementation</h4>PEDL is freely available at https://github.com/leonweber/pedl. The repository also includes scripts to generate the used datasets and to reproduce the experiments from this article.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2020,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa430"
-  },
-  {
-    "id": "10.1093/bioinformatics/btaa467",
-    "title": "Artificial-cell-type aware cell-type classification in CITE-seq",
-    "authors": [
-      "Lian Q",
-      "Xin H",
-      "Ma J",
-      "Konnikova L",
-      "Chen W",
-      "Gu J",
-      "Chen K"
-    ],
-    "abstract": "<h4>Motivation</h4>Cellular Indexing of Transcriptomes and Epitopes by sequencing (CITE-seq), couples the measurement of surface marker proteins with simultaneous sequencing of mRNA at single cell level, which brings accurate cell surface phenotyping to single-cell transcriptomics. Unfortunately, multiplets in CITE-seq datasets create artificial cell types (ACT) and complicate the automation of cell surface phenotyping.<h4>Results</h4>We propose CITE-sort, an artificial-cell-type aware surface marker clustering method for CITE-seq. CITE-sort is aware of and is robust to multiplet-induced ACT. We benchmarked CITE-sort with real and simulated CITE-seq datasets and compared CITE-sort against canonical clustering methods. We show that CITE-sort produces the best clustering performance across the board. CITE-sort not only accurately identifies real biological cell types (BCT) but also consistently and reliably separates multiplet-induced artificial-cell-type droplet clusters from real BCT droplet clusters. In addition, CITE-sort organizes its clustering process with a binary tree, which facilitates easy interpretation and verification of its clustering result and simplifies cell-type annotation with domain knowledge in CITE-seq.<h4>Availability and implementation</h4>http://github.com/QiuyuLian/CITE-sort.<h4>Supplementary information</h4>Supplementary data is available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2020,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa467"
-  },
-  {
-    "id": "10.1093/bioinformatics/btaa448",
-    "title": "Terminus enables the discovery of data-driven, robust transcript groups from RNA-seq data",
-    "authors": [
-      "Sarkar H",
-      "Srivastava A",
-      "Bravo HC",
-      "Love MI",
-      "Patro R"
-    ],
-    "abstract": "<h4>Motivation</h4>Advances in sequencing technology, inference algorithms and differential testing methodology have enabled transcript-level analysis of RNA-seq data. Yet, the inherent inferential uncertainty in transcript-level abundance estimation, even among the most accurate approaches, means that robust transcript-level analysis often remains a challenge. Conversely, gene-level analysis remains a common and robust approach for understanding RNA-seq data, but it coarsens the resulting analysis to the level of genes, even if the data strongly support specific transcript-level effects.<h4>Results</h4>We introduce a new data-driven approach for grouping together transcripts in an experiment based on their inferential uncertainty. Transcripts that share large numbers of ambiguously-mapping fragments with other transcripts, in complex patterns, often cannot have their abundances confidently estimated. Yet, the total transcriptional output of that group of transcripts will have greatly reduced inferential uncertainty, thus allowing more robust and confident downstream analysis. Our approach, implemented in the tool terminus, groups together transcripts in a data-driven manner allowing transcript-level analysis where it can be confidently supported, and deriving transcriptional groups where the inferential uncertainty is too high to support a transcript-level result.<h4>Availability and implementation</h4>Terminus is implemented in Rust, and is freely available and open source. It can be obtained from https://github.com/COMBINE-lab/Terminus.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2020,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa448"
-  },
-  {
-    "id": "10.1093/bioinformatics/btaa442",
-    "title": "AITL: Adversarial Inductive Transfer Learning with input and output space adaptation for pharmacogenomics",
-    "authors": [
-      "Sharifi-Noghabi H",
-      "Peng S",
-      "Zolotareva O",
-      "Collins CC",
-      "Ester M"
-    ],
-    "abstract": "<h4>Motivation</h4>The goal of pharmacogenomics is to predict drug response in patients using their single- or multi-omics data. A major challenge is that clinical data (i.e. patients) with drug response outcome is very limited, creating a need for transfer learning to bridge the gap between large pre-clinical pharmacogenomics datasets (e.g. cancer cell lines), as a source domain, and clinical datasets as a target domain. Two major discrepancies exist between pre-clinical and clinical datasets: (i) in the input space, the gene expression data due to difference in the basic biology, and (ii) in the output space, the different measures of the drug response. Therefore, training a computational model on cell lines and testing it on patients violates the i.i.d assumption that train and test data are from the same distribution.<h4>Results</h4>We propose Adversarial Inductive Transfer Learning (AITL), a deep neural network method for addressing discrepancies in input and output space between the pre-clinical and clinical datasets. AITL takes gene expression of patients and cell lines as the input, employs adversarial domain adaptation and multi-task learning to address these discrepancies, and predicts the drug response as the output. To the best of our knowledge, AITL is the first adversarial inductive transfer learning method to address both input and output discrepancies. Experimental results indicate that AITL outperforms state-of-the-art pharmacogenomics and transfer learning baselines and may guide precision oncology more accurately.<h4>Availability and implementation</h4>https://github.com/hosseinshn/AITL.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2020,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa442"
-  },
-  {
-    "id": "10.1093/bioinformatics/btaa435",
-    "title": "Weighted minimizer sampling improves long read mapping",
-    "authors": [
-      "Jain C",
-      "Rhie A",
-      "Zhang H",
-      "Chu C",
-      "Walenz BP",
-      "Koren S",
-      "Phillippy AM"
-    ],
-    "abstract": "<h4>Motivation</h4>In this era of exponential data growth, minimizer sampling has become a standard algorithmic technique for rapid genome sequence comparison. This technique yields a sub-linear representation of sequences, enabling their comparison in reduced space and time. A key property of the minimizer technique is that if two sequences share a substring of a specified length, then they can be guaranteed to have a matching minimizer. However, because the k-mer distribution in eukaryotic genomes is highly uneven, minimizer-based tools (e.g. Minimap2, Mashmap) opt to discard the most frequently occurring minimizers from the genome to avoid excessive false positives. By doing so, the underlying guarantee is lost and accuracy is reduced in repetitive genomic regions.<h4>Results</h4>We introduce a novel weighted-minimizer sampling algorithm. A unique feature of the proposed algorithm is that it performs minimizer sampling while considering a weight for each k-mer; i.e. the higher the weight of a k-mer, the more likely it is to be selected. By down-weighting frequently occurring k-mers, we are able to meet both objectives: (i) avoid excessive false-positive matches and (ii) maintain the minimizer match guarantee. We tested our algorithm, Winnowmap, using both simulated and real long-read data and compared it to a state-of-the-art long read mapper, Minimap2. Our results demonstrate a reduction in the mapping error-rate from 0.14% to 0.06% in the recently finished human X chromosome (154.3 Mbp), and from 3.6% to 0% within the highly repetitive X centromere (3.1 Mbp). Winnowmap improves mapping accuracy within repeats and achieves these results with sparser sampling, leading to better index compression and competitive runtimes.<h4>Availability and implementation</h4>Winnowmap is built on top of the Minimap2 codebase and is available at https://github.com/marbl/winnowmap.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2020,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa435"
-  },
-  {
-    "id": "10.1093/bioinformatics/btaa404",
-    "title": "Identifiability and experimental design in perturbation studies",
-    "authors": [
-      "Gross T",
-      "Blüthgen N"
-    ],
-    "abstract": "<h4>Motivation</h4>A common strategy to infer and quantify interactions between components of a biological system is to deduce them from the network's response to targeted perturbations. Such perturbation experiments are often challenging and costly. Therefore, optimizing the experimental design is essential to achieve a meaningful characterization of biological networks. However, it remains difficult to predict which combination of perturbations allows to infer specific interaction strengths in a given network topology. Yet, such a description of identifiability is necessary to select perturbations that maximize the number of inferable parameters.<h4>Results</h4>We show analytically that the identifiability of network parameters can be determined by an intuitive maximum-flow problem. Furthermore, we used the theory of matroids to describe identifiability relationships between sets of parameters in order to build identifiable effective network models. Collectively, these results allowed to device strategies for an optimal design of the perturbation experiments. We benchmarked these strategies on a database of human pathways. Remarkably, full network identifiability was achieved, on average, with less than a third of the perturbations that are needed in a random experimental design. Moreover, we determined perturbation combinations that additionally decreased experimental effort compared to single-target perturbations. In summary, we provide a framework that allows to infer a maximal number of interaction strengths with a minimal number of perturbation experiments.<h4>Availability and implementation</h4>IdentiFlow is available at github.com/GrossTor/IdentiFlow.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2020,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btaa404"
   },
   {
     "id": "10.1093/bioinformatics/btaa503",

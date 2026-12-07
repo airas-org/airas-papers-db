@@ -42,19 +42,6 @@
     "paper_url": "https://doi.org/10.1145/3437992.3439933"
   },
   {
-    "id": "10.1145/3437992.3439935",
-    "title": "An Isabelle/HOL formalization of AProVE’s termination method for LLVM IR",
-    "authors": [
-      "Max W. Haslbeck",
-      "René Thiemann"
-    ],
-    "abstract": "AProVE is a powerful termination prover for various programming languages, including a termination analysis method for imperative programs specified in the LLVM intermediate representation (IR). The method internally works in three steps: first, it transforms LLVM IR code into a symbolic execution graph; second, the graph is translated into an integer transition system; finally, termination of the transition sys- tem is proved by the back end of AProVE. Since AProVE is unverified software, our aim is to increase its reliability by certifying the generated proofs. To this end, we require formal semantics of all program representations, i.e., for LLVM IR, for symbolic execution graphs and for inte- ger transition systems. As the latter is already available, we define the former ones. We note that our semantics for LLVM IR use arithmetic with unbounded integers. We further verify the first and the second step of AProVE’s termination method, including verified algorithms to check concrete proofs. Since the third step can already be certified, we obtain a complete formally verified method for certifying AProVE’s termination proofs of LLVM IR programs. The whole formalization has been done in Isabelle/HOL and our certifier is available as a Haskell program via code generation.",
-    "topic": "",
-    "conference": "cpp",
-    "year": 2021,
-    "paper_url": "https://doi.org/10.1145/3437992.3439935"
-  },
-  {
     "id": "10.1145/3437992.3439918",
     "title": "A verified decision procedure for the first-order theory of rewriting for linear variable-separated rewrite systems",
     "authors": [
@@ -81,6 +68,19 @@
     "conference": "cpp",
     "year": 2021,
     "paper_url": "https://doi.org/10.1145/3437992.3439931"
+  },
+  {
+    "id": "10.1145/3437992.3439935",
+    "title": "An Isabelle/HOL formalization of AProVE’s termination method for LLVM IR",
+    "authors": [
+      "Max W. Haslbeck",
+      "René Thiemann"
+    ],
+    "abstract": "AProVE is a powerful termination prover for various programming languages, including a termination analysis method for imperative programs specified in the LLVM intermediate representation (IR). The method internally works in three steps: first, it transforms LLVM IR code into a symbolic execution graph; second, the graph is translated into an integer transition system; finally, termination of the transition sys- tem is proved by the back end of AProVE. Since AProVE is unverified software, our aim is to increase its reliability by certifying the generated proofs. To this end, we require formal semantics of all program representations, i.e., for LLVM IR, for symbolic execution graphs and for inte- ger transition systems. As the latter is already available, we define the former ones. We note that our semantics for LLVM IR use arithmetic with unbounded integers. We further verify the first and the second step of AProVE’s termination method, including verified algorithms to check concrete proofs. Since the third step can already be certified, we obtain a complete formally verified method for certifying AProVE’s termination proofs of LLVM IR programs. The whole formalization has been done in Isabelle/HOL and our certifier is available as a Haskell program via code generation.",
+    "topic": "",
+    "conference": "cpp",
+    "year": 2021,
+    "paper_url": "https://doi.org/10.1145/3437992.3439935"
   },
   {
     "id": "10.1145/3437992.3439932",
@@ -137,6 +137,22 @@
     "paper_url": "https://doi.org/10.1145/3437992.3439912"
   },
   {
+    "id": "10.1145/3437992.3439925",
+    "title": "Lassie: HOL4 tactics by example",
+    "authors": [
+      "Heiko Becker",
+      "Nathaniel Bos",
+      "Ivan Gavran",
+      "Eva Darulova",
+      "Rupak Majumdar"
+    ],
+    "abstract": "Proof engineering efforts using interactive theorem proving have yielded several impressive projects in software systems and mathematics. A key obstacle to such efforts is the requirement that the domain expert is also an expert in the low-level details in constructing the proof in a theorem prover. In particular, the user needs to select a sequence of tactics that lead to a successful proof, a task that in general requires knowledge of the exact names and use of a large set of tactics. We present Lassie, a tactic framework for the HOL4 theorem prover that allows individual users to define their own tactic language by example and give frequently used tactics or tactic combinations easier-to-remember names. The core of Lassie is an extensible semantic parser, which allows the user to interactively extend the tactic language through a process of definitional generalization. Defining tactics in Lassie thus does not require any knowledge in implementing custom tactics, while proofs written in Lassie retain the correctness guarantees provided by the HOL4 system. We show through case studies how Lassie can be used in small and larger proofs by novice and more experienced interactive theorem prover users, and how we envision it to ease the learning curve in a HOL4 tutorial.",
+    "topic": "",
+    "conference": "cpp",
+    "year": 2021,
+    "paper_url": "https://doi.org/10.1145/3437992.3439925"
+  },
+  {
     "id": "10.1145/3437992.3439919",
     "title": "Formalizing the ring of Witt vectors",
     "authors": [
@@ -162,22 +178,6 @@
     "conference": "cpp",
     "year": 2021,
     "paper_url": "https://doi.org/10.1145/3437992.3439913"
-  },
-  {
-    "id": "10.1145/3437992.3439925",
-    "title": "Lassie: HOL4 tactics by example",
-    "authors": [
-      "Heiko Becker",
-      "Nathaniel Bos",
-      "Ivan Gavran",
-      "Eva Darulova",
-      "Rupak Majumdar"
-    ],
-    "abstract": "Proof engineering efforts using interactive theorem proving have yielded several impressive projects in software systems and mathematics. A key obstacle to such efforts is the requirement that the domain expert is also an expert in the low-level details in constructing the proof in a theorem prover. In particular, the user needs to select a sequence of tactics that lead to a successful proof, a task that in general requires knowledge of the exact names and use of a large set of tactics. We present Lassie, a tactic framework for the HOL4 theorem prover that allows individual users to define their own tactic language by example and give frequently used tactics or tactic combinations easier-to-remember names. The core of Lassie is an extensible semantic parser, which allows the user to interactively extend the tactic language through a process of definitional generalization. Defining tactics in Lassie thus does not require any knowledge in implementing custom tactics, while proofs written in Lassie retain the correctness guarantees provided by the HOL4 system. We show through case studies how Lassie can be used in small and larger proofs by novice and more experienced interactive theorem prover users, and how we envision it to ease the learning curve in a HOL4 tutorial.",
-    "topic": "",
-    "conference": "cpp",
-    "year": 2021,
-    "paper_url": "https://doi.org/10.1145/3437992.3439925"
   },
   {
     "id": "10.1145/3437992.3439914",
@@ -278,16 +278,17 @@
     "paper_url": "https://doi.org/10.1145/3437992.3439911"
   },
   {
-    "id": "10.1145/3437992.3439926",
-    "title": "An anti-locally-nameless approach to formalizing quantifiers",
+    "id": "10.1145/3437992.3439922",
+    "title": "Formalizing category theory in Agda",
     "authors": [
-      "Olivier Laurent"
+      "Jason Z. S. Hu",
+      "Jacques Carette"
     ],
-    "abstract": "We investigate the possibility of formalizing quantifiers in proof theory while avoiding, as far as possible, the use of true binding structures, α-equivalence or variable renamings. We propose a solution with two kinds of variables in terms and formulas, as originally done by Gentzen. In this way formulas are first-order structures, and we are able to avoid capture problems in substitutions. However at the level of proofs and proof manipulations, some binding structure seems unavoidable. We give a representation with de Bruijn indices for proof rules which does not impact the formula representation and keeps the whole set of definitions first-order.",
+    "abstract": "The generality and pervasiveness of category theory in modern mathematics makes it a frequent and useful target of formalization. It is however quite challenging to formalize, for a variety of reasons. Agda currently (i.e. in 2020) does not have a standard, working formalization of category theory. We document our work on solving this dilemma. The formalization revealed a number of potential design choices, and we present, motivate and explain the ones we picked. In particular, we find that alternative definitions or alternative proofs from those found in standard textbooks can be advantageous, as well as \"fit\" Agda's type theory more smoothly. Some definitions regarded as equivalent in standard textbooks turn out to make different \"universe level\" assumptions, with some being more polymorphic than others. We also pay close attention to engineering issues so that the library integrates well with Agda's own standard library, as well as being compatible with as many of supported type theories in Agda as possible.",
     "topic": "",
     "conference": "cpp",
     "year": 2021,
-    "paper_url": "https://doi.org/10.1145/3437992.3439926"
+    "paper_url": "https://doi.org/10.1145/3437992.3439922"
   },
   {
     "id": "10.1145/3437992.3439923",
@@ -330,6 +331,18 @@
     "paper_url": "https://doi.org/10.1145/3437992.3439930"
   },
   {
+    "id": "10.1145/3437992.3439926",
+    "title": "An anti-locally-nameless approach to formalizing quantifiers",
+    "authors": [
+      "Olivier Laurent"
+    ],
+    "abstract": "We investigate the possibility of formalizing quantifiers in proof theory while avoiding, as far as possible, the use of true binding structures, α-equivalence or variable renamings. We propose a solution with two kinds of variables in terms and formulas, as originally done by Gentzen. In this way formulas are first-order structures, and we are able to avoid capture problems in substitutions. However at the level of proofs and proof manipulations, some binding structure seems unavoidable. We give a representation with de Bruijn indices for proof rules which does not impact the formula representation and keeps the whole set of definitions first-order.",
+    "topic": "",
+    "conference": "cpp",
+    "year": 2021,
+    "paper_url": "https://doi.org/10.1145/3437992.3439926"
+  },
+  {
     "id": "10.1145/3437992.3439910",
     "title": "Teaching algorithms and data structures with a proof assistant (invited talk)",
     "authors": [
@@ -340,18 +353,5 @@
     "conference": "cpp",
     "year": 2021,
     "paper_url": "https://doi.org/10.1145/3437992.3439910"
-  },
-  {
-    "id": "10.1145/3437992.3439922",
-    "title": "Formalizing category theory in Agda",
-    "authors": [
-      "Jason Z. S. Hu",
-      "Jacques Carette"
-    ],
-    "abstract": "The generality and pervasiveness of category theory in modern mathematics makes it a frequent and useful target of formalization. It is however quite challenging to formalize, for a variety of reasons. Agda currently (i.e. in 2020) does not have a standard, working formalization of category theory. We document our work on solving this dilemma. The formalization revealed a number of potential design choices, and we present, motivate and explain the ones we picked. In particular, we find that alternative definitions or alternative proofs from those found in standard textbooks can be advantageous, as well as \"fit\" Agda's type theory more smoothly. Some definitions regarded as equivalent in standard textbooks turn out to make different \"universe level\" assumptions, with some being more polymorphic than others. We also pay close attention to engineering issues so that the library integrates well with Agda's own standard library, as well as being compatible with as many of supported type theories in Agda as possible.",
-    "topic": "",
-    "conference": "cpp",
-    "year": 2021,
-    "paper_url": "https://doi.org/10.1145/3437992.3439922"
   }
 ]

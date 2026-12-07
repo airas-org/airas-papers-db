@@ -150,18 +150,35 @@
     "paper_url": "https://doi.org/10.1145/3573105.3575688"
   },
   {
-    "id": "10.1145/3573105.3575681",
-    "title": "Mechanised Semantics for Gated Static Single Assignment",
+    "id": "10.1145/3573105.3575676",
+    "title": "Compositional Pre-processing for Automated Reasoning in Dependent Type Theory",
     "authors": [
-      "Yann Herklotz",
-      "Delphine Demange",
-      "Sandrine Blazy"
+      "Valentin Blot",
+      "Denis Cousineau",
+      "Enzo Crance",
+      "Louise Dubois de Prisque",
+      "Chantal Keller",
+      "Assia Mahboubi",
+      "Pierre Vial"
     ],
-    "abstract": "The Gated Static Single Assignment (GSA) form was proposed by Ottenstein et al. in 1990, as an intermediate representation for implementing advanced static analyses and optimisation passes in compilers. Compared to SSA, GSA records additional data dependencies and provides more context, making optimisations more effective and allowing one to reason about programs as data-flow graphs. Many practical implementations have been proposed that follow, more or less faithfully, Ottenstein et al.'s seminal paper. But many discrepancies remain between these, depending on the kind of dependencies they are supposed to track and to leverage in analyses and code optimisations. In this paper, we present a formal semantics for GSA, mechanised in Coq. In particular, we clarify the nature and the purpose of gates in GSA, and define control-flow insensitive semantics for them. We provide a specification that can be used as a reference description for GSA. We also specify a translation from SSA to GSA and prove that this specification is semantics-preserving. We demonstrate that the approach is practical by implementing the specification as a validated translation within the CompCertSSA verified compiler.",
+    "abstract": "In the context of interactive theorem provers based on a dependent type theory, automation tactics (dedicated decision procedures, call of automated solvers, ...) are often limited to goals which are exactly in some expected logical fragment. This very often prevents users from applying these tactics in other contexts, even similar ones. This paper discusses the design and the implementation of pre-processing operations for automating formal proofs in the Coq proof assistant. It presents the implementation of a wide variety of predictible, atomic goal transformations, which can be composed in various ways to target different backends. A gallery of examples illustrates how it helps to expand significantly the power of automation engines.",
     "topic": "",
     "conference": "cpp",
     "year": 2023,
-    "paper_url": "https://doi.org/10.1145/3573105.3575681"
+    "paper_url": "https://doi.org/10.1145/3573105.3575676"
+  },
+  {
+    "id": "10.1145/3573105.3575668",
+    "title": "Formalizing and Computing Propositional Quantifiers",
+    "authors": [
+      "Hugo Férée",
+      "Sam van Gool"
+    ],
+    "abstract": "A surprising result of Pitts (1992) says that propositional quantifiers are definable internally in intuitionistic propositional logic (IPC). The main contribution of this paper is to provide a formalization of Pitts’ result in the Coq proof assistant, and thus a verified implementation of Pitts’ construction. We in addition provide an OCaml program, extracted from the Coq formalization, which computes propositional formulas that realize intuitionistic versions of ∃ p φ and ∀ p φ from p and φ.",
+    "topic": "",
+    "conference": "cpp",
+    "year": 2023,
+    "paper_url": "https://doi.org/10.1145/3573105.3575668"
   },
   {
     "id": "10.1145/3573105.3575687",
@@ -194,6 +211,20 @@
     "conference": "cpp",
     "year": 2023,
     "paper_url": "https://doi.org/10.1145/3573105.3575667"
+  },
+  {
+    "id": "10.1145/3573105.3575681",
+    "title": "Mechanised Semantics for Gated Static Single Assignment",
+    "authors": [
+      "Yann Herklotz",
+      "Delphine Demange",
+      "Sandrine Blazy"
+    ],
+    "abstract": "The Gated Static Single Assignment (GSA) form was proposed by Ottenstein et al. in 1990, as an intermediate representation for implementing advanced static analyses and optimisation passes in compilers. Compared to SSA, GSA records additional data dependencies and provides more context, making optimisations more effective and allowing one to reason about programs as data-flow graphs. Many practical implementations have been proposed that follow, more or less faithfully, Ottenstein et al.'s seminal paper. But many discrepancies remain between these, depending on the kind of dependencies they are supposed to track and to leverage in analyses and code optimisations. In this paper, we present a formal semantics for GSA, mechanised in Coq. In particular, we clarify the nature and the purpose of gates in GSA, and define control-flow insensitive semantics for them. We provide a specification that can be used as a reference description for GSA. We also specify a translation from SSA to GSA and prove that this specification is semantics-preserving. We demonstrate that the approach is practical by implementing the specification as a validated translation within the CompCertSSA verified compiler.",
+    "topic": "",
+    "conference": "cpp",
+    "year": 2023,
+    "paper_url": "https://doi.org/10.1145/3573105.3575681"
   },
   {
     "id": "10.1145/3573105.3575684",
@@ -245,37 +276,6 @@
     "paper_url": "https://doi.org/10.1145/3573105.3575690"
   },
   {
-    "id": "10.1145/3573105.3575676",
-    "title": "Compositional Pre-processing for Automated Reasoning in Dependent Type Theory",
-    "authors": [
-      "Valentin Blot",
-      "Denis Cousineau",
-      "Enzo Crance",
-      "Louise Dubois de Prisque",
-      "Chantal Keller",
-      "Assia Mahboubi",
-      "Pierre Vial"
-    ],
-    "abstract": "In the context of interactive theorem provers based on a dependent type theory, automation tactics (dedicated decision procedures, call of automated solvers, ...) are often limited to goals which are exactly in some expected logical fragment. This very often prevents users from applying these tactics in other contexts, even similar ones. This paper discusses the design and the implementation of pre-processing operations for automating formal proofs in the Coq proof assistant. It presents the implementation of a wide variety of predictible, atomic goal transformations, which can be composed in various ways to target different backends. A gallery of examples illustrates how it helps to expand significantly the power of automation engines.",
-    "topic": "",
-    "conference": "cpp",
-    "year": 2023,
-    "paper_url": "https://doi.org/10.1145/3573105.3575676"
-  },
-  {
-    "id": "10.1145/3573105.3575668",
-    "title": "Formalizing and Computing Propositional Quantifiers",
-    "authors": [
-      "Hugo Férée",
-      "Sam van Gool"
-    ],
-    "abstract": "A surprising result of Pitts (1992) says that propositional quantifiers are definable internally in intuitionistic propositional logic (IPC). The main contribution of this paper is to provide a formalization of Pitts’ result in the Coq proof assistant, and thus a verified implementation of Pitts’ construction. We in addition provide an OCaml program, extracted from the Coq formalization, which computes propositional formulas that realize intuitionistic versions of ∃ p φ and ∀ p φ from p and φ.",
-    "topic": "",
-    "conference": "cpp",
-    "year": 2023,
-    "paper_url": "https://doi.org/10.1145/3573105.3575668"
-  },
-  {
     "id": "10.1145/3573105.3575669",
     "title": "A Formalized Reduction of Keller’s Conjecture",
     "authors": [
@@ -315,6 +315,19 @@
     "paper_url": "https://doi.org/10.1145/3573105.3575677"
   },
   {
+    "id": "10.1145/3573105.3575679",
+    "title": "Encoding Dependently-Typed Constructions into Simple Type Theory",
+    "authors": [
+      "Anthony Bordg",
+      "Adrián Doña Mateo"
+    ],
+    "abstract": "In this article, we show how one can formalise in type theory mathematical objects, for which dependent types are usually deemed unavoidable, using only simple types. We outline a method to encode most of the terms of Lean's dependent type theory into the simple type theory of Isabelle/HOL. Taking advantage of Isabelle's automation, we illustrate our method with the formalisation in Isabelle/HOL of a mathematical notion developed in the 1980s: strict omega-categories.",
+    "topic": "",
+    "conference": "cpp",
+    "year": 2023,
+    "paper_url": "https://doi.org/10.1145/3573105.3575679"
+  },
+  {
     "id": "10.1145/3573105.3575673",
     "title": "Verifying Term Graph Optimizations using Isabelle/HOL",
     "authors": [
@@ -327,19 +340,6 @@
     "conference": "cpp",
     "year": 2023,
     "paper_url": "https://doi.org/10.1145/3573105.3575673"
-  },
-  {
-    "id": "10.1145/3573105.3575679",
-    "title": "Encoding Dependently-Typed Constructions into Simple Type Theory",
-    "authors": [
-      "Anthony Bordg",
-      "Adrián Doña Mateo"
-    ],
-    "abstract": "In this article, we show how one can formalise in type theory mathematical objects, for which dependent types are usually deemed unavoidable, using only simple types. We outline a method to encode most of the terms of Lean's dependent type theory into the simple type theory of Isabelle/HOL. Taking advantage of Isabelle's automation, we illustrate our method with the formalisation in Isabelle/HOL of a mathematical notion developed in the 1980s: strict omega-categories.",
-    "topic": "",
-    "conference": "cpp",
-    "year": 2023,
-    "paper_url": "https://doi.org/10.1145/3573105.3575679"
   },
   {
     "id": "10.1145/3573105.3575680",
@@ -356,6 +356,18 @@
     "paper_url": "https://doi.org/10.1145/3573105.3575680"
   },
   {
+    "id": "10.1145/3573105.3575686",
+    "title": "Terms for Efficient Proof Checking and Parsing",
+    "authors": [
+      "Michael Färber"
+    ],
+    "abstract": "Proofs automatically generated by interactive or automated theorem provers are often several orders of magnitude larger than proofs written by hand. This implies significant challenges for processing such proofs efficiently. It turns out that the data structures used to encode terms have a high impact on performance. This article proposes several term data structures; in particular, heterogeneous terms for proof checking that distinguish long- and short-lived terms, and abstract terms for proof parsing. Both term data structures are implemented in the proof checker Kontroli, enabling it to parse and check proofs both sequentially and concurrently without overhead. The evaluation on three datasets exported from interactive theorem provers shows that the new term data structures significantly improve proof checking performance.",
+    "topic": "",
+    "conference": "cpp",
+    "year": 2023,
+    "paper_url": "https://doi.org/10.1145/3573105.3575686"
+  },
+  {
     "id": "10.1145/3573105.3575691",
     "title": "Semantics of Probabilistic Programs using s-Finite Kernels in Coq",
     "authors": [
@@ -368,17 +380,5 @@
     "conference": "cpp",
     "year": 2023,
     "paper_url": "https://doi.org/10.1145/3573105.3575691"
-  },
-  {
-    "id": "10.1145/3573105.3575686",
-    "title": "Terms for Efficient Proof Checking and Parsing",
-    "authors": [
-      "Michael Färber"
-    ],
-    "abstract": "Proofs automatically generated by interactive or automated theorem provers are often several orders of magnitude larger than proofs written by hand. This implies significant challenges for processing such proofs efficiently. It turns out that the data structures used to encode terms have a high impact on performance. This article proposes several term data structures; in particular, heterogeneous terms for proof checking that distinguish long- and short-lived terms, and abstract terms for proof parsing. Both term data structures are implemented in the proof checker Kontroli, enabling it to parse and check proofs both sequentially and concurrently without overhead. The evaluation on three datasets exported from interactive theorem provers shows that the new term data structures significantly improve proof checking performance.",
-    "topic": "",
-    "conference": "cpp",
-    "year": 2023,
-    "paper_url": "https://doi.org/10.1145/3573105.3575686"
   }
 ]
