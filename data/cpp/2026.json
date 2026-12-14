@@ -41,6 +41,22 @@
     "paper_url": "https://doi.org/10.1145/3779031.3779100"
   },
   {
+    "id": "10.1145/3779031.3779104",
+    "title": "Layers of Confluence for Actors",
+    "authors": [
+      "Ludovic Henrio",
+      "Einar Broch Johnsen",
+      "Åsmund Aqissiaq Arild Kløvstad",
+      "Violet Ka I Pun",
+      "Yannick Zakowski"
+    ],
+    "abstract": "This paper introduces a novel proof technique to show that parallel or distributed programs exhibit confluent behaviour, even when the execution of these programs is inherently non-deterministic. The proposed method allows us to prove the confluence of programs for which standard properties such as strong confluence or commutativity of operations do not hold. Our technique builds on a method to prove the confluence of rewrite systems by de Bruijn, which we first adapt and formalise in Rocq. This method can be seen as a specialised induction principle for proving confluence. The paper further considers how this induction principle can be used in the context of programming languages. We show how the proof method can be instantiated to establish confluence conditions for programs in a small Actor-like programming language and demonstrate the application of the method to prove the confluence of a class of programs that cannot be proven to have deterministic behaviour by standard techniques.",
+    "topic": "",
+    "conference": "cpp",
+    "year": 2026,
+    "paper_url": "https://doi.org/10.1145/3779031.3779104"
+  },
+  {
     "id": "10.1145/3779031.3779111",
     "title": "Formalization of a Proof Calculus for Incremental Linearization for Satisfiability Modulo Nonlinear Arithmetic and Transcendental Functions",
     "authors": [
@@ -59,20 +75,20 @@
     "paper_url": "https://doi.org/10.1145/3779031.3779111"
   },
   {
-    "id": "10.1145/3779031.3779104",
-    "title": "Layers of Confluence for Actors",
+    "id": "10.1145/3779031.3779088",
+    "title": "Foundational Verification of Running-Time Bounds for Interactive Programs",
     "authors": [
-      "Ludovic Henrio",
-      "Einar Broch Johnsen",
-      "Åsmund Aqissiaq Arild Kløvstad",
-      "Violet Ka I Pun",
-      "Yannick Zakowski"
+      "Andy Tockman",
+      "Pratap Singh",
+      "Andres Erbsen",
+      "Samuel Gruetter",
+      "Adam Chlipala"
     ],
-    "abstract": "This paper introduces a novel proof technique to show that parallel or distributed programs exhibit confluent behaviour, even when the execution of these programs is inherently non-deterministic. The proposed method allows us to prove the confluence of programs for which standard properties such as strong confluence or commutativity of operations do not hold. Our technique builds on a method to prove the confluence of rewrite systems by de Bruijn, which we first adapt and formalise in Rocq. This method can be seen as a specialised induction principle for proving confluence. The paper further considers how this induction principle can be used in the context of programming languages. We show how the proof method can be instantiated to establish confluence conditions for programs in a small Actor-like programming language and demonstrate the application of the method to prove the confluence of a class of programs that cannot be proven to have deterministic behaviour by standard techniques.",
+    "abstract": "Some important domains of software demand concrete bounds on how long functions may run, for instance for real-time cyberphysical systems where missed deadlines may damage industrial machinery. Such programs may interact with external devices throughout execution, where time deadlines ought to depend on, for instance, sensor readings (e.g. we only scramble to close a valve immediately when a sensor reports that a tank is about to overflow). We present the first software-development toolchain that delivers first-principles proofs of meaningful time bounds for interactive machine code, while allowing all per-application programming and verification to happen at the source-code level. We allow C-like programs to be proved against separation-logic specifications that also constrain their running time, and such proofs are composed with verification of a compiler to RISC-V machine code. All components are implemented and proved inside the Rocq proof assistant, producing final theorems whose statements depend only on machine-language formal semantics and some elementary specification constructions for describing running time. As a capstone case study, we extended a past verification (of a real microcontroller-based cyberphysical system) to bound time between arrival of network packets and actuation of an attached device.",
     "topic": "",
     "conference": "cpp",
     "year": 2026,
-    "paper_url": "https://doi.org/10.1145/3779031.3779104"
+    "paper_url": "https://doi.org/10.1145/3779031.3779088"
   },
   {
     "id": "10.1145/3779031.3779106",
@@ -131,22 +147,6 @@
     "paper_url": "https://doi.org/10.1145/3779031.3779085"
   },
   {
-    "id": "10.1145/3779031.3779088",
-    "title": "Foundational Verification of Running-Time Bounds for Interactive Programs",
-    "authors": [
-      "Andy Tockman",
-      "Pratap Singh",
-      "Andres Erbsen",
-      "Samuel Gruetter",
-      "Adam Chlipala"
-    ],
-    "abstract": "Some important domains of software demand concrete bounds on how long functions may run, for instance for real-time cyberphysical systems where missed deadlines may damage industrial machinery. Such programs may interact with external devices throughout execution, where time deadlines ought to depend on, for instance, sensor readings (e.g. we only scramble to close a valve immediately when a sensor reports that a tank is about to overflow). We present the first software-development toolchain that delivers first-principles proofs of meaningful time bounds for interactive machine code, while allowing all per-application programming and verification to happen at the source-code level. We allow C-like programs to be proved against separation-logic specifications that also constrain their running time, and such proofs are composed with verification of a compiler to RISC-V machine code. All components are implemented and proved inside the Rocq proof assistant, producing final theorems whose statements depend only on machine-language formal semantics and some elementary specification constructions for describing running time. As a capstone case study, we extended a past verification (of a real microcontroller-based cyberphysical system) to bound time between arrival of network packets and actuation of an attached device.",
-    "topic": "",
-    "conference": "cpp",
-    "year": 2026,
-    "paper_url": "https://doi.org/10.1145/3779031.3779088"
-  },
-  {
     "id": "10.1145/3779031.3779094",
     "title": "Certified Symbolic Finite Transducers: Formalization and Applications to String Analysis",
     "authors": [
@@ -191,6 +191,48 @@
     "paper_url": "https://doi.org/10.1145/3779031.3779107"
   },
   {
+    "id": "10.1145/3779031.3779090",
+    "title": "Can We Formalise Type Theory Intrinsically without Any Compromise? A Case Study in Cubical Agda",
+    "authors": [
+      "Liang-Ting Chen",
+      "Fredrik Nordvall Forsberg",
+      "Tzu-Chun Tsai"
+    ],
+    "abstract": "We present an intrinsic representation of type theory in the proof assistant Cubical Agda, inspired by Awodey’s natural models of type theory. The initial natural model is defined as quotient inductive-inductive-recursive types, leading us to a syntax accepted by Cubical Agda without using any transports, postulates, or custom rewrite rules. We formalise some meta-properties such as the standard model, normalisation by evaluation for typed terms, and strictification constructions. Since our formalisation is carried out using Cubical Agda's native support for quotient inductive types, all our constructions compute at a reasonable speed. When we try to develop more sophisticated metatheory, however, the 'transport hell' problem reappears. Ultimately, it remains a considerable struggle to develop the metatheory of type theory using an intrinsic representation that lacks strict equations. The effort required is about the same whether or not the notion of natural model is used.",
+    "topic": "",
+    "conference": "cpp",
+    "year": 2026,
+    "paper_url": "https://doi.org/10.1145/3779031.3779090"
+  },
+  {
+    "id": "10.1145/3779031.3779092",
+    "title": "Verified VCG and Verified Compiler for Dafny",
+    "authors": [
+      "Daniel Nezamabadi",
+      "Magnus O. Myreen",
+      "Yong Kiam Tan"
+    ],
+    "abstract": "Dafny is a verification-aware programming language that comes with a compiler and static program verifier. However, neither the compiler nor the verifier is proved correct; in fact, soundness bugs have been found in both tools. This paper shows that the aforementioned Dafny tools can be developed with foundational correctness guarantees. We present a functional big-step semantics for an imperative subset of Dafny and, based on this semantics, a verified verification condition generator (VCG) and a verified compiler for Dafny. The subset of Dafny we have formalized includes mutually recursive method calls, while loops, and arrays---these language features are significant enough to cover challenging examples such as McCarthy's 91 function and array-based programs that are used when teaching Dafny. The verified VCG allows one to prove functional correctness of annotated Dafny programs, while the verified compiler can be used to compile verified Dafny programs to CakeML programs. From there, one can obtain executable machine code via the (already verified) CakeML compiler, all while provably maintaining the functional correctness guarantees that were proved for the source-level Dafny programs. Our work has been mechanized in the HOL4 theorem prover.",
+    "topic": "",
+    "conference": "cpp",
+    "year": 2026,
+    "paper_url": "https://doi.org/10.1145/3779031.3779092"
+  },
+  {
+    "id": "10.1145/3779031.3779086",
+    "title": "Using Ghost Ownership to Verify Union-Find and Persistent Arrays in Rust",
+    "authors": [
+      "Arnaud Golfouse",
+      "Armaël Guéneau",
+      "Jacques-Henri Jourdan"
+    ],
+    "abstract": "The type system of Rust enforces the “shared xor mutable” principle, which forbids mutation of shared memory. This principle eases verification in Rust, but certain programs require circumventing it with the mechanism of interior mutability. Thus, supporting interior mutability in a deductive verification tool is difficult. The Verus tool demonstrated the use of ghost resources to that end. So far, this mechanism has only been applied to Verus in order to verify primarily system code. We extend the deductive verification tool Creusot with support for linear ghost resources. We show how Creusot’s full support for mutable borrows enables better specifications for primitives of linear ghost code. We apply this methodology to the verification of two data structures using sharing and mutation: union-find and persistent arrays.",
+    "topic": "",
+    "conference": "cpp",
+    "year": 2026,
+    "paper_url": "https://doi.org/10.1145/3779031.3779086"
+  },
+  {
     "id": "10.1145/3779031.3779098",
     "title": "Brack: A Verified Compiler for Scheme via CakeML",
     "authors": [
@@ -216,48 +258,6 @@
     "conference": "cpp",
     "year": 2026,
     "paper_url": "https://doi.org/10.1145/3779031.3779096"
-  },
-  {
-    "id": "10.1145/3779031.3779092",
-    "title": "Verified VCG and Verified Compiler for Dafny",
-    "authors": [
-      "Daniel Nezamabadi",
-      "Magnus O. Myreen",
-      "Yong Kiam Tan"
-    ],
-    "abstract": "Dafny is a verification-aware programming language that comes with a compiler and static program verifier. However, neither the compiler nor the verifier is proved correct; in fact, soundness bugs have been found in both tools. This paper shows that the aforementioned Dafny tools can be developed with foundational correctness guarantees. We present a functional big-step semantics for an imperative subset of Dafny and, based on this semantics, a verified verification condition generator (VCG) and a verified compiler for Dafny. The subset of Dafny we have formalized includes mutually recursive method calls, while loops, and arrays---these language features are significant enough to cover challenging examples such as McCarthy's 91 function and array-based programs that are used when teaching Dafny. The verified VCG allows one to prove functional correctness of annotated Dafny programs, while the verified compiler can be used to compile verified Dafny programs to CakeML programs. From there, one can obtain executable machine code via the (already verified) CakeML compiler, all while provably maintaining the functional correctness guarantees that were proved for the source-level Dafny programs. Our work has been mechanized in the HOL4 theorem prover.",
-    "topic": "",
-    "conference": "cpp",
-    "year": 2026,
-    "paper_url": "https://doi.org/10.1145/3779031.3779092"
-  },
-  {
-    "id": "10.1145/3779031.3779090",
-    "title": "Can We Formalise Type Theory Intrinsically without Any Compromise? A Case Study in Cubical Agda",
-    "authors": [
-      "Liang-Ting Chen",
-      "Fredrik Nordvall Forsberg",
-      "Tzu-Chun Tsai"
-    ],
-    "abstract": "We present an intrinsic representation of type theory in the proof assistant Cubical Agda, inspired by Awodey’s natural models of type theory. The initial natural model is defined as quotient inductive-inductive-recursive types, leading us to a syntax accepted by Cubical Agda without using any transports, postulates, or custom rewrite rules. We formalise some meta-properties such as the standard model, normalisation by evaluation for typed terms, and strictification constructions. Since our formalisation is carried out using Cubical Agda's native support for quotient inductive types, all our constructions compute at a reasonable speed. When we try to develop more sophisticated metatheory, however, the 'transport hell' problem reappears. Ultimately, it remains a considerable struggle to develop the metatheory of type theory using an intrinsic representation that lacks strict equations. The effort required is about the same whether or not the notion of natural model is used.",
-    "topic": "",
-    "conference": "cpp",
-    "year": 2026,
-    "paper_url": "https://doi.org/10.1145/3779031.3779090"
-  },
-  {
-    "id": "10.1145/3779031.3779086",
-    "title": "Using Ghost Ownership to Verify Union-Find and Persistent Arrays in Rust",
-    "authors": [
-      "Arnaud Golfouse",
-      "Armaël Guéneau",
-      "Jacques-Henri Jourdan"
-    ],
-    "abstract": "The type system of Rust enforces the “shared xor mutable” principle, which forbids mutation of shared memory. This principle eases verification in Rust, but certain programs require circumventing it with the mechanism of interior mutability. Thus, supporting interior mutability in a deductive verification tool is difficult. The Verus tool demonstrated the use of ghost resources to that end. So far, this mechanism has only been applied to Verus in order to verify primarily system code. We extend the deductive verification tool Creusot with support for linear ghost resources. We show how Creusot’s full support for mutable borrows enables better specifications for primitives of linear ghost code. We apply this methodology to the verification of two data structures using sharing and mutation: union-find and persistent arrays.",
-    "topic": "",
-    "conference": "cpp",
-    "year": 2026,
-    "paper_url": "https://doi.org/10.1145/3779031.3779086"
   },
   {
     "id": "10.1145/3779031.3779093",

@@ -14,159 +14,6 @@
     "paper_url": "https://doi.org/10.1093/bioinformatics/btab299"
   },
   {
-    "id": "10.1093/bioinformatics/btab291",
-    "title": "Asynchronous parallel Bayesian optimization for AI-driven cloud laboratories",
-    "authors": [
-      "Frisby TS",
-      "Gong Z",
-      "Langmead CJ"
-    ],
-    "abstract": "<h4>Motivation</h4>The recent emergence of cloud laboratories-collections of automated wet-lab instruments that are accessed remotely, presents new opportunities to apply Artificial Intelligence and Machine Learning in scientific research. Among these is the challenge of automating the process of optimizing experimental protocols to maximize data quality.<h4>Results</h4>We introduce a new deterministic algorithm, called PaRallel OptimizaTiOn for ClOud Laboratories (PROTOCOL), that improves experimental protocols via asynchronous, parallel Bayesian optimization. The algorithm achieves exponential convergence with respect to simple regret. We demonstrate PROTOCOL in both simulated and real-world cloud labs. In the simulated lab, it outperforms alternative approaches to Bayesian optimization in terms of its ability to find optimal configurations, and the number of experiments required to find the optimum. In the real-world lab, the algorithm makes progress toward the optimal setting.<h4>Data availability and implementation</h4>PROTOCOL is available as both a stand-alone Python library, and as part of a R Shiny application at https://github.com/clangmead/PROTOCOL. Data are available at the same repository.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2021,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btab291"
-  },
-  {
-    "id": "10.1093/bioinformatics/btab292",
-    "title": "Expected 10-anonymity of HyperLogLog sketches for federated queries of clinical data repositories",
-    "authors": [
-      "Tao Z",
-      "Weber GM",
-      "Yu YW"
-    ],
-    "abstract": "<h4>Motivation</h4>The rapid growth in of electronic medical records provide immense potential to researchers, but are often silo-ed at separate hospitals. As a result, federated networks have arisen, which allow simultaneously querying medical databases at a group of connected institutions. The most basic such query is the aggregate count-e.g. How many patients have diabetes? However, depending on the protocol used to estimate that total, there is always a tradeoff in the accuracy of the estimate against the risk of leaking confidential data. Prior work has shown that it is possible to empirically control that tradeoff by using the HyperLogLog (HLL) probabilistic sketch.<h4>Results</h4>In this article, we prove complementary theoretical bounds on the k-anonymity privacy risk of using HLL sketches, as well as exhibit code to efficiently compute those bounds.<h4>Availability and implementation</h4>https://github.com/tzyRachel/K-anonymity-Expectation.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2021,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btab292"
-  },
-  {
-    "id": "10.1093/bioinformatics/btab327",
-    "title": "Statistical approaches for differential expression analysis in metatranscriptomics",
-    "authors": [
-      "Zhang Y",
-      "Thompson KN",
-      "Huttenhower C",
-      "Franzosa EA"
-    ],
-    "abstract": "<h4>Motivation</h4>Metatranscriptomics (MTX) has become an increasingly practical way to profile the functional activity of microbial communities in situ. However, MTX remains underutilized due to experimental and computational limitations. The latter are complicated by non-independent changes in both RNA transcript levels and their underlying genomic DNA copies (as microbes simultaneously change their overall abundance in the population and regulate individual transcripts), genetic plasticity (as whole loci are frequently gained and lost in microbial lineages) and measurement compositionality and zero-inflation. Here, we present a systematic evaluation of and recommendations for differential expression (DE) analysis in MTX.<h4>Results</h4>We designed and assessed six statistical models for DE discovery in MTX that incorporate different combinations of DNA and RNA normalization and assumptions about the underlying changes of gene copies or species abundance within communities. We evaluated these models on multiple simulated and real multi-omic datasets. Models adjusting transcripts relative to their encoding gene copies as a covariate were significantly more accurate in identifying DE from MTX in both simulated and real datasets. Moreover, we show that when paired DNA measurements (metagenomic data) are not available, models normalizing MTX measurements within-species while also adjusting for total-species RNA balance sensitivity, specificity and interpretability of DE detection, as does filtering likely technical zeros. The efficiency and accuracy of these models pave the way for more effective MTX-based DE discovery in microbial communities.<h4>Availability and implementation</h4>The analysis code and synthetic datasets used in this evaluation are available online at http://huttenhower.sph.harvard.edu/mtx2021.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2021,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btab327"
-  },
-  {
-    "id": "10.1093/bioinformatics/btab310",
-    "title": "Disease gene prediction with privileged information and heteroscedastic dropout",
-    "authors": [
-      "Shu J",
-      "Li Y",
-      "Wang S",
-      "Xi B",
-      "Ma J"
-    ],
-    "abstract": "<h4>Motivation</h4>Recently, machine learning models have achieved tremendous success in prioritizing candidate genes for genetic diseases. These models are able to accurately quantify the similarity among disease and genes based on the intuition that similar genes are more likely to be associated with similar diseases. However, the genetic features these methods rely on are often hard to collect due to high experimental cost and various other technical limitations. Existing solutions of this problem significantly increase the risk of overfitting and decrease the generalizability of the models.<h4>Results</h4>In this work, we propose a graph neural network (GNN) version of the Learning under Privileged Information paradigm to predict new disease gene associations. Unlike previous gene prioritization approaches, our model does not require the genetic features to be the same at training and test stages. If a genetic feature is hard to measure and therefore missing at the test stage, our model could still efficiently incorporate its information during the training process. To implement this, we develop a Heteroscedastic Gaussian Dropout algorithm, where the dropout probability of the GNN model is determined by another GNN model with a mirrored GNN architecture. To evaluate our method, we compared our method with four state-of-the-art methods on the Online Mendelian Inheritance in Man dataset to prioritize candidate disease genes. Extensive evaluations show that our model could improve the prediction accuracy when all the features are available compared to other methods. More importantly, our model could make very accurate predictions when >90% of the features are missing at the test stage.<h4>Availability and implementation</h4>Our method is realized with Python 3.7 and Pytorch 1.5.0 and method and data are freely available at: https://github.com/juanshu30/Disease-Gene-Prioritization-with-Privileged-Information-and-Heteroscedastic-Dropout.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2021,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btab310"
-  },
-  {
-    "id": "10.1093/bioinformatics/btab267",
-    "title": "Advancing admixture graph estimation via maximum likelihood network orientation",
-    "authors": [
-      "Molloy EK",
-      "Durvasula A",
-      "Sankararaman S"
-    ],
-    "abstract": "<h4>Motivation</h4>Admixture, the interbreeding between previously distinct populations, is a pervasive force in evolution. The evolutionary history of populations in the presence of admixture can be modeled by augmenting phylogenetic trees with additional nodes that represent admixture events. While enabling a more faithful representation of evolutionary history, admixture graphs present formidable inferential challenges, and there is an increasing need for methods that are accurate, fully automated and computationally efficient. One key challenge arises from the size of the space of admixture graphs. Given that exhaustively evaluating all admixture graphs can be prohibitively expensive, heuristics have been developed to enable efficient search over this space. One heuristic, implemented in the popular method TreeMix, consists of adding edges to a starting tree while optimizing a suitable objective function.<h4>Results</h4>Here, we present a demographic model (with one admixed population incident to a leaf) where TreeMix and any other starting-tree-based maximum likelihood heuristic using its likelihood function is guaranteed to get stuck in a local optimum and return an incorrect network topology. To address this issue, we propose a new search strategy that we term maximum likelihood network orientation (MLNO). We augment TreeMix with an exhaustive search for an MLNO, referring to this approach as OrientAGraph. In evaluations including previously published admixture graphs, OrientAGraph outperformed TreeMix on 4/8 models (there are no differences in the other cases). Overall, OrientAGraph found graphs with higher likelihood scores and topological accuracy while remaining computationally efficient. Lastly, our study reveals several directions for improving maximum likelihood admixture graph estimation.<h4>Availability and implementation</h4>OrientAGraph is available on Github (https://github.com/sriramlab/OrientAGraph) under the GNU General Public License v3.0.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2021,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btab267"
-  },
-  {
-    "id": "10.1093/bioinformatics/btab302",
-    "title": "A variant selection framework for genome graphs",
-    "authors": [
-      "Jain C",
-      "Tavakoli N",
-      "Aluru S"
-    ],
-    "abstract": "<h4>Motivation</h4>Variation graph representations are projected to either replace or supplement conventional single genome references due to their ability to capture population genetic diversity and reduce reference bias. Vast catalogues of genetic variants for many species now exist, and it is natural to ask which among these are crucial to circumvent reference bias during read mapping.<h4>Results</h4>In this work, we propose a novel mathematical framework for variant selection, by casting it in terms of minimizing variation graph size subject to preserving paths of length α with at most δ differences. This framework leads to a rich set of problems based on the types of variants [e.g. single nucleotide polymorphisms (SNPs), indels or structural variants (SVs)], and whether the goal is to minimize the number of positions at which variants are listed or to minimize the total number of variants listed. We classify the computational complexity of these problems and provide efficient algorithms along with their software implementation when feasible. We empirically evaluate the magnitude of graph reduction achieved in human chromosome variation graphs using multiple α and δ parameter values corresponding to short and long-read resequencing characteristics. When our algorithm is run with parameter settings amenable to long-read mapping (α = 10 kbp, δ = 1000), 99.99% SNPs and 73% SVs can be safely excluded from human chromosome 1 variation graph. The graph size reduction can benefit downstream pan-genome analysis.<h4>Availability and implementation</h4>: https://github.com/AT-CG/VF.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2021,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btab302"
-  },
-  {
-    "id": "10.1093/bioinformatics/btab331",
-    "title": "Utilizing image and caption information for biomedical document classification",
-    "authors": [
-      "Li P",
-      "Jiang X",
-      "Zhang G",
-      "Trabucco JT",
-      "Raciti D",
-      "Smith C",
-      "Ringwald M",
-      "Marai GE",
-      "Arighi C",
-      "Shatkay H"
-    ],
-    "abstract": "<h4>Motivation</h4>Biomedical research findings are typically disseminated through publications. To simplify access to domain-specific knowledge while supporting the research community, several biomedical databases devote significant effort to manual curation of the literature-a labor intensive process. The first step toward biocuration requires identifying articles relevant to the specific area on which the database focuses. Thus, automatically identifying publications relevant to a specific topic within a large volume of publications is an important task toward expediting the biocuration process and, in turn, biomedical research. Current methods focus on textual contents, typically extracted from the title-and-abstract. Notably, images and captions are often used in publications to convey pivotal evidence about processes, experiments and results.<h4>Results</h4>We present a new document classification scheme, using both image and caption information, in addition to titles-and-abstracts. To use the image information, we introduce a new image representation, namely Figure-word, based on class labels of subfigures. We use word embeddings for representing captions and titles-and-abstracts. To utilize all three types of information, we introduce two information integration methods. The first combines Figure-words and textual features obtained from captions and titles-and-abstracts into a single larger vector for document representation; the second employs a meta-classification scheme. Our experiments and results demonstrate the usefulness of the newly proposed Figure-words for representing images. Moreover, the results showcase the value of Figure-words, captions and titles-and-abstracts in providing complementary information for document classification; these three sources of information when combined, lead to an overall improved classification performance.<h4>Availability and implementation</h4>Source code and the list of PMIDs of the publications in our datasets are available upon request.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2021,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btab331"
-  },
-  {
-    "id": "10.1093/bioinformatics/btab311",
-    "title": "On the feasibility of deep learning applications using raw mass spectrometry data",
-    "authors": [
-      "Cadow J",
-      "Manica M",
-      "Mathis R",
-      "Guo T",
-      "Aebersold R",
-      "Rodríguez Martínez M"
-    ],
-    "abstract": "<h4>Summary</h4>In recent years, SWATH-MS has become the proteomic method of choice for data-independent-acquisition, as it enables high proteome coverage, accuracy and reproducibility. However, data analysis is convoluted and requires prior information and expert curation. Furthermore, as quantification is limited to a small set of peptides, potentially important biological information may be discarded. Here we demonstrate that deep learning can be used to learn discriminative features directly from raw MS data, eliminating hence the need of elaborate data processing pipelines. Using transfer learning to overcome sample sparsity, we exploit a collection of publicly available deep learning models already trained for the task of natural image classification. These models are used to produce feature vectors from each mass spectrometry (MS) raw image, which are later used as input for a classifier trained to distinguish tumor from normal prostate biopsies. Although the deep learning models were originally trained for a completely different classification task and no additional fine-tuning is performed on them, we achieve a highly remarkable classification performance of 0.876 AUC. We investigate different types of image preprocessing and encoding. We also investigate whether the inclusion of the secondary MS2 spectra improves the classification performance. Throughout all tested models, we use standard protein expression vectors as gold standards. Even with our naïve implementation, our results suggest that the application of deep learning and transfer learning techniques might pave the way to the broader usage of raw mass spectrometry data in real-time diagnosis.<h4>Availability and implementation</h4>The open source code used to generate the results from MS images is available on GitHub: https://ibm.biz/mstransc. The raw MS data underlying this article cannot be shared publicly for the privacy of individuals that participated in the study. Processed data including the MS images, their encodings, classification labels and results can be accessed at the following link: https://ibm.box.com/v/mstc-supplementary.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2021,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btab311"
-  },
-  {
-    "id": "10.1093/bioinformatics/btab315",
-    "title": "Practical selection of representative sets of RNA-seq samples using a hierarchical approach",
-    "authors": [
-      "Tung LH",
-      "Kingsford C"
-    ],
-    "abstract": "<h4>Motivation</h4>Despite numerous RNA-seq samples available at large databases, most RNA-seq analysis tools are evaluated on a limited number of RNA-seq samples. This drives a need for methods to select a representative subset from all available RNA-seq samples to facilitate comprehensive, unbiased evaluation of bioinformatics tools. In sequence-based approaches for representative set selection (e.g. a k-mer counting approach that selects a subset based on k-mer similarities between RNA-seq samples), because of the large numbers of available RNA-seq samples and of k-mers/sequences in each sample, computing the full similarity matrix using k-mers/sequences for the entire set of RNA-seq samples in a large database (e.g. the SRA) has memory and runtime challenges; this makes direct representative set selection infeasible with limited computing resources.<h4>Results</h4>We developed a novel computational method called 'hierarchical representative set selection' to handle this challenge. Hierarchical representative set selection is a divide-and-conquer-like algorithm that breaks representative set selection into sub-selections and hierarchically selects representative samples through multiple levels. We demonstrate that hierarchical representative set selection can achieve summarization quality close to that of direct representative set selection, while largely reducing runtime and memory requirements of computing the full similarity matrix (up to 8.4× runtime reduction and 5.35× memory reduction for 10 000 and 12 000 samples respectively that could be practically run with direct subset selection). We show that hierarchical representative set selection substantially outperforms random sampling on the entire SRA set of RNA-seq samples, making it a practical solution to representative set selection on large databases like the SRA.<h4>Availability and implementation</h4>The code is available at https://github.com/Kingsford-Group/hierrepsetselection and https://github.com/Kingsford-Group/jellyfishsim.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2021,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btab315"
-  },
-  {
-    "id": "10.1093/bioinformatics/btab328",
-    "title": "Gene tree and species tree reconciliation with endosymbiotic gene transfer",
-    "authors": [
-      "Anselmetti Y",
-      "El-Mabrouk N",
-      "Lafond M",
-      "Ouangraoua A"
-    ],
-    "abstract": "<h4>Motivation</h4>It is largely established that all extant mitochondria originated from a unique endosymbiotic event integrating an α-proteobacterial genome into an eukaryotic cell. Subsequently, eukaryote evolution has been marked by episodes of gene transfer, mainly from the mitochondria to the nucleus, resulting in a significant reduction of the mitochondrial genome, eventually completely disappearing in some lineages. However, in other lineages such as in land plants, a high variability in gene repertoire distribution, including genes encoded in both the nuclear and mitochondrial genome, is an indication of an ongoing process of Endosymbiotic Gene Transfer (EGT). Understanding how both nuclear and mitochondrial genomes have been shaped by gene loss, duplication and transfer is expected to shed light on a number of open questions regarding the evolution of eukaryotes, including rooting of the eukaryotic tree.<h4>Results</h4>We address the problem of inferring the evolution of a gene family through duplication, loss and EGT events, the latter considered as a special case of horizontal gene transfer occurring between the mitochondrial and nuclear genomes of the same species (in one direction or the other). We consider both EGT events resulting in maintaining (EGTcopy) or removing (EGTcut) the gene copy in the source genome. We present a linear-time algorithm for computing the DLE (Duplication, Loss and EGT) distance, as well as an optimal reconciled tree, for the unitary cost, and a dynamic programming algorithm allowing to output all optimal reconciliations for an arbitrary cost of operations. We illustrate the application of our EndoRex software and analyze different costs settings parameters on a plant dataset and discuss the resulting reconciled trees.<h4>Availability and implementation</h4>EndoRex implementation and supporting data are available on the GitHub repository via https://github.com/AEVO-lab/EndoRex.",
-    "topic": "",
-    "conference": "ismb",
-    "year": 2021,
-    "paper_url": "https://doi.org/10.1093/bioinformatics/btab328"
-  },
-  {
     "id": "10.1093/bioinformatics/btab305",
     "title": "Haplotype-based membership inference from summary genomic data",
     "authors": [
@@ -453,6 +300,159 @@
     "conference": "ismb",
     "year": 2021,
     "paper_url": "https://doi.org/10.1093/bioinformatics/btab284"
+  },
+  {
+    "id": "10.1093/bioinformatics/btab291",
+    "title": "Asynchronous parallel Bayesian optimization for AI-driven cloud laboratories",
+    "authors": [
+      "Frisby TS",
+      "Gong Z",
+      "Langmead CJ"
+    ],
+    "abstract": "<h4>Motivation</h4>The recent emergence of cloud laboratories-collections of automated wet-lab instruments that are accessed remotely, presents new opportunities to apply Artificial Intelligence and Machine Learning in scientific research. Among these is the challenge of automating the process of optimizing experimental protocols to maximize data quality.<h4>Results</h4>We introduce a new deterministic algorithm, called PaRallel OptimizaTiOn for ClOud Laboratories (PROTOCOL), that improves experimental protocols via asynchronous, parallel Bayesian optimization. The algorithm achieves exponential convergence with respect to simple regret. We demonstrate PROTOCOL in both simulated and real-world cloud labs. In the simulated lab, it outperforms alternative approaches to Bayesian optimization in terms of its ability to find optimal configurations, and the number of experiments required to find the optimum. In the real-world lab, the algorithm makes progress toward the optimal setting.<h4>Data availability and implementation</h4>PROTOCOL is available as both a stand-alone Python library, and as part of a R Shiny application at https://github.com/clangmead/PROTOCOL. Data are available at the same repository.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2021,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btab291"
+  },
+  {
+    "id": "10.1093/bioinformatics/btab292",
+    "title": "Expected 10-anonymity of HyperLogLog sketches for federated queries of clinical data repositories",
+    "authors": [
+      "Tao Z",
+      "Weber GM",
+      "Yu YW"
+    ],
+    "abstract": "<h4>Motivation</h4>The rapid growth in of electronic medical records provide immense potential to researchers, but are often silo-ed at separate hospitals. As a result, federated networks have arisen, which allow simultaneously querying medical databases at a group of connected institutions. The most basic such query is the aggregate count-e.g. How many patients have diabetes? However, depending on the protocol used to estimate that total, there is always a tradeoff in the accuracy of the estimate against the risk of leaking confidential data. Prior work has shown that it is possible to empirically control that tradeoff by using the HyperLogLog (HLL) probabilistic sketch.<h4>Results</h4>In this article, we prove complementary theoretical bounds on the k-anonymity privacy risk of using HLL sketches, as well as exhibit code to efficiently compute those bounds.<h4>Availability and implementation</h4>https://github.com/tzyRachel/K-anonymity-Expectation.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2021,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btab292"
+  },
+  {
+    "id": "10.1093/bioinformatics/btab327",
+    "title": "Statistical approaches for differential expression analysis in metatranscriptomics",
+    "authors": [
+      "Zhang Y",
+      "Thompson KN",
+      "Huttenhower C",
+      "Franzosa EA"
+    ],
+    "abstract": "<h4>Motivation</h4>Metatranscriptomics (MTX) has become an increasingly practical way to profile the functional activity of microbial communities in situ. However, MTX remains underutilized due to experimental and computational limitations. The latter are complicated by non-independent changes in both RNA transcript levels and their underlying genomic DNA copies (as microbes simultaneously change their overall abundance in the population and regulate individual transcripts), genetic plasticity (as whole loci are frequently gained and lost in microbial lineages) and measurement compositionality and zero-inflation. Here, we present a systematic evaluation of and recommendations for differential expression (DE) analysis in MTX.<h4>Results</h4>We designed and assessed six statistical models for DE discovery in MTX that incorporate different combinations of DNA and RNA normalization and assumptions about the underlying changes of gene copies or species abundance within communities. We evaluated these models on multiple simulated and real multi-omic datasets. Models adjusting transcripts relative to their encoding gene copies as a covariate were significantly more accurate in identifying DE from MTX in both simulated and real datasets. Moreover, we show that when paired DNA measurements (metagenomic data) are not available, models normalizing MTX measurements within-species while also adjusting for total-species RNA balance sensitivity, specificity and interpretability of DE detection, as does filtering likely technical zeros. The efficiency and accuracy of these models pave the way for more effective MTX-based DE discovery in microbial communities.<h4>Availability and implementation</h4>The analysis code and synthetic datasets used in this evaluation are available online at http://huttenhower.sph.harvard.edu/mtx2021.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2021,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btab327"
+  },
+  {
+    "id": "10.1093/bioinformatics/btab310",
+    "title": "Disease gene prediction with privileged information and heteroscedastic dropout",
+    "authors": [
+      "Shu J",
+      "Li Y",
+      "Wang S",
+      "Xi B",
+      "Ma J"
+    ],
+    "abstract": "<h4>Motivation</h4>Recently, machine learning models have achieved tremendous success in prioritizing candidate genes for genetic diseases. These models are able to accurately quantify the similarity among disease and genes based on the intuition that similar genes are more likely to be associated with similar diseases. However, the genetic features these methods rely on are often hard to collect due to high experimental cost and various other technical limitations. Existing solutions of this problem significantly increase the risk of overfitting and decrease the generalizability of the models.<h4>Results</h4>In this work, we propose a graph neural network (GNN) version of the Learning under Privileged Information paradigm to predict new disease gene associations. Unlike previous gene prioritization approaches, our model does not require the genetic features to be the same at training and test stages. If a genetic feature is hard to measure and therefore missing at the test stage, our model could still efficiently incorporate its information during the training process. To implement this, we develop a Heteroscedastic Gaussian Dropout algorithm, where the dropout probability of the GNN model is determined by another GNN model with a mirrored GNN architecture. To evaluate our method, we compared our method with four state-of-the-art methods on the Online Mendelian Inheritance in Man dataset to prioritize candidate disease genes. Extensive evaluations show that our model could improve the prediction accuracy when all the features are available compared to other methods. More importantly, our model could make very accurate predictions when >90% of the features are missing at the test stage.<h4>Availability and implementation</h4>Our method is realized with Python 3.7 and Pytorch 1.5.0 and method and data are freely available at: https://github.com/juanshu30/Disease-Gene-Prioritization-with-Privileged-Information-and-Heteroscedastic-Dropout.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2021,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btab310"
+  },
+  {
+    "id": "10.1093/bioinformatics/btab267",
+    "title": "Advancing admixture graph estimation via maximum likelihood network orientation",
+    "authors": [
+      "Molloy EK",
+      "Durvasula A",
+      "Sankararaman S"
+    ],
+    "abstract": "<h4>Motivation</h4>Admixture, the interbreeding between previously distinct populations, is a pervasive force in evolution. The evolutionary history of populations in the presence of admixture can be modeled by augmenting phylogenetic trees with additional nodes that represent admixture events. While enabling a more faithful representation of evolutionary history, admixture graphs present formidable inferential challenges, and there is an increasing need for methods that are accurate, fully automated and computationally efficient. One key challenge arises from the size of the space of admixture graphs. Given that exhaustively evaluating all admixture graphs can be prohibitively expensive, heuristics have been developed to enable efficient search over this space. One heuristic, implemented in the popular method TreeMix, consists of adding edges to a starting tree while optimizing a suitable objective function.<h4>Results</h4>Here, we present a demographic model (with one admixed population incident to a leaf) where TreeMix and any other starting-tree-based maximum likelihood heuristic using its likelihood function is guaranteed to get stuck in a local optimum and return an incorrect network topology. To address this issue, we propose a new search strategy that we term maximum likelihood network orientation (MLNO). We augment TreeMix with an exhaustive search for an MLNO, referring to this approach as OrientAGraph. In evaluations including previously published admixture graphs, OrientAGraph outperformed TreeMix on 4/8 models (there are no differences in the other cases). Overall, OrientAGraph found graphs with higher likelihood scores and topological accuracy while remaining computationally efficient. Lastly, our study reveals several directions for improving maximum likelihood admixture graph estimation.<h4>Availability and implementation</h4>OrientAGraph is available on Github (https://github.com/sriramlab/OrientAGraph) under the GNU General Public License v3.0.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2021,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btab267"
+  },
+  {
+    "id": "10.1093/bioinformatics/btab302",
+    "title": "A variant selection framework for genome graphs",
+    "authors": [
+      "Jain C",
+      "Tavakoli N",
+      "Aluru S"
+    ],
+    "abstract": "<h4>Motivation</h4>Variation graph representations are projected to either replace or supplement conventional single genome references due to their ability to capture population genetic diversity and reduce reference bias. Vast catalogues of genetic variants for many species now exist, and it is natural to ask which among these are crucial to circumvent reference bias during read mapping.<h4>Results</h4>In this work, we propose a novel mathematical framework for variant selection, by casting it in terms of minimizing variation graph size subject to preserving paths of length α with at most δ differences. This framework leads to a rich set of problems based on the types of variants [e.g. single nucleotide polymorphisms (SNPs), indels or structural variants (SVs)], and whether the goal is to minimize the number of positions at which variants are listed or to minimize the total number of variants listed. We classify the computational complexity of these problems and provide efficient algorithms along with their software implementation when feasible. We empirically evaluate the magnitude of graph reduction achieved in human chromosome variation graphs using multiple α and δ parameter values corresponding to short and long-read resequencing characteristics. When our algorithm is run with parameter settings amenable to long-read mapping (α = 10 kbp, δ = 1000), 99.99% SNPs and 73% SVs can be safely excluded from human chromosome 1 variation graph. The graph size reduction can benefit downstream pan-genome analysis.<h4>Availability and implementation</h4>: https://github.com/AT-CG/VF.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2021,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btab302"
+  },
+  {
+    "id": "10.1093/bioinformatics/btab331",
+    "title": "Utilizing image and caption information for biomedical document classification",
+    "authors": [
+      "Li P",
+      "Jiang X",
+      "Zhang G",
+      "Trabucco JT",
+      "Raciti D",
+      "Smith C",
+      "Ringwald M",
+      "Marai GE",
+      "Arighi C",
+      "Shatkay H"
+    ],
+    "abstract": "<h4>Motivation</h4>Biomedical research findings are typically disseminated through publications. To simplify access to domain-specific knowledge while supporting the research community, several biomedical databases devote significant effort to manual curation of the literature-a labor intensive process. The first step toward biocuration requires identifying articles relevant to the specific area on which the database focuses. Thus, automatically identifying publications relevant to a specific topic within a large volume of publications is an important task toward expediting the biocuration process and, in turn, biomedical research. Current methods focus on textual contents, typically extracted from the title-and-abstract. Notably, images and captions are often used in publications to convey pivotal evidence about processes, experiments and results.<h4>Results</h4>We present a new document classification scheme, using both image and caption information, in addition to titles-and-abstracts. To use the image information, we introduce a new image representation, namely Figure-word, based on class labels of subfigures. We use word embeddings for representing captions and titles-and-abstracts. To utilize all three types of information, we introduce two information integration methods. The first combines Figure-words and textual features obtained from captions and titles-and-abstracts into a single larger vector for document representation; the second employs a meta-classification scheme. Our experiments and results demonstrate the usefulness of the newly proposed Figure-words for representing images. Moreover, the results showcase the value of Figure-words, captions and titles-and-abstracts in providing complementary information for document classification; these three sources of information when combined, lead to an overall improved classification performance.<h4>Availability and implementation</h4>Source code and the list of PMIDs of the publications in our datasets are available upon request.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2021,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btab331"
+  },
+  {
+    "id": "10.1093/bioinformatics/btab311",
+    "title": "On the feasibility of deep learning applications using raw mass spectrometry data",
+    "authors": [
+      "Cadow J",
+      "Manica M",
+      "Mathis R",
+      "Guo T",
+      "Aebersold R",
+      "Rodríguez Martínez M"
+    ],
+    "abstract": "<h4>Summary</h4>In recent years, SWATH-MS has become the proteomic method of choice for data-independent-acquisition, as it enables high proteome coverage, accuracy and reproducibility. However, data analysis is convoluted and requires prior information and expert curation. Furthermore, as quantification is limited to a small set of peptides, potentially important biological information may be discarded. Here we demonstrate that deep learning can be used to learn discriminative features directly from raw MS data, eliminating hence the need of elaborate data processing pipelines. Using transfer learning to overcome sample sparsity, we exploit a collection of publicly available deep learning models already trained for the task of natural image classification. These models are used to produce feature vectors from each mass spectrometry (MS) raw image, which are later used as input for a classifier trained to distinguish tumor from normal prostate biopsies. Although the deep learning models were originally trained for a completely different classification task and no additional fine-tuning is performed on them, we achieve a highly remarkable classification performance of 0.876 AUC. We investigate different types of image preprocessing and encoding. We also investigate whether the inclusion of the secondary MS2 spectra improves the classification performance. Throughout all tested models, we use standard protein expression vectors as gold standards. Even with our naïve implementation, our results suggest that the application of deep learning and transfer learning techniques might pave the way to the broader usage of raw mass spectrometry data in real-time diagnosis.<h4>Availability and implementation</h4>The open source code used to generate the results from MS images is available on GitHub: https://ibm.biz/mstransc. The raw MS data underlying this article cannot be shared publicly for the privacy of individuals that participated in the study. Processed data including the MS images, their encodings, classification labels and results can be accessed at the following link: https://ibm.box.com/v/mstc-supplementary.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2021,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btab311"
+  },
+  {
+    "id": "10.1093/bioinformatics/btab315",
+    "title": "Practical selection of representative sets of RNA-seq samples using a hierarchical approach",
+    "authors": [
+      "Tung LH",
+      "Kingsford C"
+    ],
+    "abstract": "<h4>Motivation</h4>Despite numerous RNA-seq samples available at large databases, most RNA-seq analysis tools are evaluated on a limited number of RNA-seq samples. This drives a need for methods to select a representative subset from all available RNA-seq samples to facilitate comprehensive, unbiased evaluation of bioinformatics tools. In sequence-based approaches for representative set selection (e.g. a k-mer counting approach that selects a subset based on k-mer similarities between RNA-seq samples), because of the large numbers of available RNA-seq samples and of k-mers/sequences in each sample, computing the full similarity matrix using k-mers/sequences for the entire set of RNA-seq samples in a large database (e.g. the SRA) has memory and runtime challenges; this makes direct representative set selection infeasible with limited computing resources.<h4>Results</h4>We developed a novel computational method called 'hierarchical representative set selection' to handle this challenge. Hierarchical representative set selection is a divide-and-conquer-like algorithm that breaks representative set selection into sub-selections and hierarchically selects representative samples through multiple levels. We demonstrate that hierarchical representative set selection can achieve summarization quality close to that of direct representative set selection, while largely reducing runtime and memory requirements of computing the full similarity matrix (up to 8.4× runtime reduction and 5.35× memory reduction for 10 000 and 12 000 samples respectively that could be practically run with direct subset selection). We show that hierarchical representative set selection substantially outperforms random sampling on the entire SRA set of RNA-seq samples, making it a practical solution to representative set selection on large databases like the SRA.<h4>Availability and implementation</h4>The code is available at https://github.com/Kingsford-Group/hierrepsetselection and https://github.com/Kingsford-Group/jellyfishsim.<h4>Supplementary information</h4>Supplementary data are available at Bioinformatics online.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2021,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btab315"
+  },
+  {
+    "id": "10.1093/bioinformatics/btab328",
+    "title": "Gene tree and species tree reconciliation with endosymbiotic gene transfer",
+    "authors": [
+      "Anselmetti Y",
+      "El-Mabrouk N",
+      "Lafond M",
+      "Ouangraoua A"
+    ],
+    "abstract": "<h4>Motivation</h4>It is largely established that all extant mitochondria originated from a unique endosymbiotic event integrating an α-proteobacterial genome into an eukaryotic cell. Subsequently, eukaryote evolution has been marked by episodes of gene transfer, mainly from the mitochondria to the nucleus, resulting in a significant reduction of the mitochondrial genome, eventually completely disappearing in some lineages. However, in other lineages such as in land plants, a high variability in gene repertoire distribution, including genes encoded in both the nuclear and mitochondrial genome, is an indication of an ongoing process of Endosymbiotic Gene Transfer (EGT). Understanding how both nuclear and mitochondrial genomes have been shaped by gene loss, duplication and transfer is expected to shed light on a number of open questions regarding the evolution of eukaryotes, including rooting of the eukaryotic tree.<h4>Results</h4>We address the problem of inferring the evolution of a gene family through duplication, loss and EGT events, the latter considered as a special case of horizontal gene transfer occurring between the mitochondrial and nuclear genomes of the same species (in one direction or the other). We consider both EGT events resulting in maintaining (EGTcopy) or removing (EGTcut) the gene copy in the source genome. We present a linear-time algorithm for computing the DLE (Duplication, Loss and EGT) distance, as well as an optimal reconciled tree, for the unitary cost, and a dynamic programming algorithm allowing to output all optimal reconciliations for an arbitrary cost of operations. We illustrate the application of our EndoRex software and analyze different costs settings parameters on a plant dataset and discuss the resulting reconciled trees.<h4>Availability and implementation</h4>EndoRex implementation and supporting data are available on the GitHub repository via https://github.com/AEVO-lab/EndoRex.",
+    "topic": "",
+    "conference": "ismb",
+    "year": 2021,
+    "paper_url": "https://doi.org/10.1093/bioinformatics/btab328"
   },
   {
     "id": "10.1093/bioinformatics/btab300",
